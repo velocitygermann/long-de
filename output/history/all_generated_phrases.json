@@ -32593,7 +32593,399 @@
       "transliteration": "ich BIN beREIT, mit dir nach vorn zu GEHEn",
       "category": "Forgiveness",
       "generated_at": "2026-11-29T15:43:52.663016"
+    },
+    {
+      "english": "I want fewer surprise charges",
+      "german": "Ich will weniger unerwartete Gebühren.",
+      "transliteration": "ikh VILL vEniger unerVARTete gEbueren.",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Can you help me set a limit?",
+      "german": "Kannst du mir helfen, ein Limit einzustellen?",
+      "transliteration": "kannst du mir hElfen, ein liMit einZUstellen?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I’ll check my balance before buying",
+      "german": "Ich prüfe zuerst mein Kontoguthaben.",
+      "transliteration": "ikh Pruefe ZUERST main kon-togUthAben.",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Block suspicious transfers, please",
+      "german": "Bitte sperr verdächtige Überweisungen.",
+      "transliteration": "BITTE sperr vErDAechtige ueberVAISungen.",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I need help with online banking",
+      "german": "Ich brauche Hilfe beim Online-Banking.",
+      "transliteration": "ikh BRAU-che hI lfe beim OHnline-Bank-ing.",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Is there a free withdrawal option?",
+      "german": "Gibt es kostenlose Bargeldabhebungen?",
+      "transliteration": "gibt es koSTEnlose BARgeldAbhe-bungen?",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I want to lower my bank fees",
+      "german": "Ich möchte meine Kontogebühren senken.",
+      "transliteration": "ikh Moech-te meinE kon-togEbueren ZENken.",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Looks like a nice breeze today.",
+      "german": "Sieht nach einer schönen Brise heute aus.",
+      "transliteration": "zeht NACh ei-ner SCHÖ-nen BrEE-ze HEU-te AUS",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Is it going to rain hard?",
+      "german": "Kommt da gleich ein kräftiger Regen?",
+      "transliteration": "KOMMT da GLEICH ein KRÄf-ti-ger RE-gen",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "How's the humidity where you are?",
+      "german": "Wie ist die Luftfeuchtigkeit bei euch?",
+      "transliteration": "VIE ist die LUFT-feuch-tiGKEIT bei OICH",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I can smell wet earth outside.",
+      "german": "Ich rieche den Regen schon in der Luft.",
+      "transliteration": "ich rie-che den RE-gen SCHON in der LUFT",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Will it warm up later today?",
+      "german": "Wird es heute noch deutlich wärmer?",
+      "transliteration": "WIRD es HEU-te noch deut-lich WÄR-mer",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "The clouds are moving fast.",
+      "german": "Die Wolken ziehen gerade schnell durch.",
+      "transliteration": "die WOL-ken zie-hen GE-ra-de SCHNELL durCH",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Should I expect a thunderstorm?",
+      "german": "Gibt es heute Gewitter in der Nähe?",
+      "transliteration": "GIBT es HEU-te GE-wit-ter in der NÄ-he",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "We disagree, and still stay close.",
+      "german": "Wir haben unterschiedliche Meinungen, und trotzdem bleiben wir nah.",
+      "transliteration": "veer HAH-ben UN-ter-schied-lih-che MY-nun-gen, unt TROTZ-dem BLIY-ben veer nah",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "You remind me who I am.",
+      "german": "Du erinnerst mich daran, wer ich bin.",
+      "transliteration": "du in-NEIR-ist mich da-ran, vehr ish bin",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I trust your advice, always.",
+      "german": "Ich vertraue deinem Rat, wirklich immer.",
+      "transliteration": "ikh fer-SHTRAY-uh deym rat, VERM-lich im-mer",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Your friendship feels like home.",
+      "german": "Deine Freundschaft fühlt sich an wie Zuhause.",
+      "transliteration": "DYE-nuh fer-OUNTSH-haft fyhlt zikh an vai TSUH-HAO-zeh",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "You celebrate me, not just my wins.",
+      "german": "Du feierst mich, nicht nur meine Erfolge.",
+      "transliteration": "du FAI-erst mich, niht nur MYE-neh AIR-folge",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "When I fall, you lift me.",
+      "german": "Wenn ich falle, hebst du mich hoch.",
+      "transliteration": "vin ik FAH-leh, HEPSH du mich HOHkh",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "We keep each other growing.",
+      "german": "Wir wachsen zusammen, Schritt für Schritt.",
+      "transliteration": "veer VAKS-en ZOOSM-en, SHritt FEIR SHritt",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I need a doctor for my check-in",
+      "german": "Ich brauche einen Arzt für eine kurze Untersuchung, bitte.",
+      "transliteration": "IKH BRAUche eiNen ARZT FÜR eiNE KURze UNtersuCHUNG, BITTE.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "My pharmacy is asking for insurance",
+      "german": "Meine Apotheke fragt nach meiner Versicherung, was soll ich tun?",
+      "transliteration": "MEINE APOTHEKE FRAGT NACH MEINer VERsicheRUNG, WAS SOLL ICH TUN?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Can you help me find a pharmacy",
+      "german": "Können Sie mir helfen, eine Apotheke in der Nähe zu finden?",
+      "transliteration": "KÖNnen SIE MIR HELfen, eiNE APOTHEKE in der NÄHE zu FINden?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Do I need to fast for this test",
+      "german": "Muss ich vor der Untersuchung nüchtern sein?",
+      "transliteration": "MUSS ich VOR der UNtersuCHUNG NÜCHtern SEIN?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I have a sore throat since yesterday",
+      "german": "Ich habe seit gestern starke Halsschmerzen.",
+      "transliteration": "ICH HAbe seit GESTern STARke HALSschMERzen.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Is there an emergency doctor service",
+      "german": "Gibt es einen ärztlichen Bereitschaftsdienst am Wochenende?",
+      "transliteration": "GIBT es eiNEN ARZtlichen BEreitSCHAFTSdiENST AM WOchenENDE?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Can I get my inhaler replaced",
+      "german": "Mein Inhalator ist leer, können Sie ihn ersetzen?",
+      "transliteration": "MEIN INhaLATOR IST LEER, KÖNnen SIE ihn ERsetzen?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I brought sparkling water, is that okay?",
+      "german": "Ich habe sprudelndes Wasser dabei, ist das okay?",
+      "transliteration": "Ik HABE sprudelndes WAASser dabei, ist das OKAY?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Do we have a birthday countdown?",
+      "german": "Gibt es einen Countdown bis zum Geburtstag?",
+      "transliteration": "GIBT es einen COUNTdown bis zum GEburtstag?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Where can I hang my jacket?",
+      "german": "Wo kann ich meine Jacke aufhängen?",
+      "transliteration": "WO kann ich meine JAKke aufHÄNgen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Should I bring a dessert instead?",
+      "german": "Soll ich lieber einen Nachtisch mitbringen?",
+      "transliteration": "SOLL ich LIEber einen NAchtisch mitBRINGen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Can we play a quick icebreaker?",
+      "german": "Können wir ein kurzes Kennenlernspiel machen?",
+      "transliteration": "KÖnnen wir ein KURzes KENnenlernspiel MAchen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I love this playlist, keep it going!",
+      "german": "Die Playlist ist super, macht bitte weiter!",
+      "transliteration": "di PLAy-list ist SUPer, macht BITte WEIter!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I’ll handle the plates, you relax.",
+      "german": "Ich übernehme die Teller, du kannst dich ausruhen.",
+      "transliteration": "ik ÜBERnehme die TEL-ler, du kannst dich AUSruhen.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "That works for me, honestly.",
+      "german": "Das passt mir, ganz ehrlich.",
+      "transliteration": "Das PASST mir, ganz EH RLICH.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I agree, and I’ll back it.",
+      "german": "Ich bin einverstanden, und ich stehe dahinter.",
+      "transliteration": "ICH BIN ein VERSTANDEN, und ICH STEHE da HIN TER.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Great idea, count me in.",
+      "german": "Gute Idee, ich bin dabei.",
+      "transliteration": "GU TE I DEE, ich BIN da BEI.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I think so too, for once.",
+      "german": "Ich denke auch so, ausnahmsweise.",
+      "transliteration": "Ich DEN KE auch SO, AUS NAHMS WEI SE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Yes, exactly, that’s my view.",
+      "german": "Ja, genau, so sehe ich das.",
+      "transliteration": "JA, GE NAU, SO SE HE ich das.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I’m happy with this arrangement.",
+      "german": "Ich bin mit der Lösung zufrieden.",
+      "transliteration": "ICH bin MIT der LÖ SUNG zu FRIE DEN.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I’m on board, no big changes.",
+      "german": "Ich bin dabei, ohne große Änderungen.",
+      "transliteration": "ICH bin da BEI, OH NE gro ße ÄN DE RUN GEN.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I feel safe with you, always.",
+      "german": "Ich fühle mich bei dir immer sicher.",
+      "transliteration": "Ich fühle mich bei dir IMMER sicher.",
+      "category": "Love",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Your love makes my shoulders relax.",
+      "german": "Deine Liebe lässt meine Schultern entspannen.",
+      "transliteration": "DEINE Liebe lässt meine Schultern entspannen.",
+      "category": "Love",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I want you, not just sometimes.",
+      "german": "Ich will dich, nicht nur manchmal.",
+      "transliteration": "ICH will dich, NICHT nur manchmal.",
+      "category": "Love",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Let’s talk, then kiss, then laugh.",
+      "german": "Lass uns reden, dann küssen, dann lachen.",
+      "transliteration": "LASS uns REDEN, dann KÜSSEN, dann LACHEN.",
+      "category": "Love",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "I choose your presence over distractions.",
+      "german": "Ich wähle deine Nähe statt Ablenkung.",
+      "transliteration": "ICH wähle deine NÄHE statt ABlenkung.",
+      "category": "Love",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "When I’m lost, I find you.",
+      "german": "Wenn ich verloren bin, finde ich dich.",
+      "transliteration": "Wenn ich verLOREN bin, finde ich DICH.",
+      "category": "Love",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "You turn my stress into softness.",
+      "german": "Du verwandelst meinen Stress in Wärme.",
+      "transliteration": "Du verWANdelst meinen STRESS in WÄrme.",
+      "category": "Love",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Start small, ship it today.",
+      "german": "Fang klein an, liefere es heute.",
+      "transliteration": "FANG klein AN, LIEfere es HEUTE.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Change one detail, watch it shift.",
+      "german": "Ändere nur eine Kleinigkeit, und alles wirkt anders.",
+      "transliteration": "ÄNdere NUR eiNE KleiNIGkeit, und ALLES wirkt ANders.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Try a new route for inspiration.",
+      "german": "Geh einen neuen Weg, nur um Ideen zu sammeln.",
+      "transliteration": "GEH eiNEN neuEN WEG, NUR um IDeen zu SAMmeln.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Make it quickly, then make it better.",
+      "german": "Mach es schnell, dann mach es besser.",
+      "transliteration": "mach es SCHNELL, dann MACH es BESser.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Use headphones, think in pictures.",
+      "german": "Mit Kopfhörern, denk in Bildern.",
+      "transliteration": "MIT KOPFhÖrern, denk in BILdern.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Ask, what would I love to see?",
+      "german": "Frag dich, was ich selbst gern sehen würde.",
+      "transliteration": "FRAG dich, WAS ich SELBST gern SEHEN würDE.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T19:30:16.414229"
+    },
+    {
+      "english": "Turn feedback into a design upgrade.",
+      "german": "Nimm Feedback ernst, und baue es ein.",
+      "transliteration": "NIMM FEEDback ERNST, und BAU es EIN.",
+      "category": "Creativity",
+      "generated_at": "2026-11-30T19:30:16.414229"
     }
   ],
-  "last_updated": "2026-11-29T15:43:52.663016"
+  "last_updated": "2026-11-30T19:30:16.414229"
 }
