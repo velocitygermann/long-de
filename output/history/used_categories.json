@@ -775,7 +775,39 @@
     {
       "category": "Ordering Food & Dining",
       "date": "2026-12-02"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-03"
     }
   ],
-  "last_updated": "2026-12-02T02:59:53.431853"
+  "last_updated": "2026-12-03T07:47:25.191548"
 }

@@ -33377,7 +33377,399 @@
       "transliteration": "KANN ich das DESsert zum MITnehmen BEStellen?",
       "category": "Ordering Food & Dining",
       "generated_at": "2026-12-02T02:59:53.404420"
+    },
+    {
+      "english": "Hope is my quiet plan for today.",
+      "german": "Hoffnung ist mein stiller Plan für heute.",
+      "transliteration": "HOFF-nung ist mein STI-LER Plan für HEU-te",
+      "category": "Hope",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I start small, and I hope.",
+      "german": "Ich fange klein an, und ich hoffe.",
+      "transliteration": "ich FAN-ge KLEIN an, und ich HOFFE",
+      "category": "Hope",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "When I feel stuck, I hope.",
+      "german": "Wenn ich feststecke, hoffe ich weiter.",
+      "transliteration": "wenn ich FEST-ste-cke, HOFFE ich WEI-ter",
+      "category": "Hope",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Hope makes the next message easier.",
+      "german": "Hoffnung macht die nächste Nachricht leichter.",
+      "transliteration": "HOFF-nung macht die NACHSTE Nach-RICHT leicht-er",
+      "category": "Hope",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I keep hope when my day falters.",
+      "german": "Ich halte Hoffnung fest, auch wenn der Tag wankt.",
+      "transliteration": "ich HAL-te HOFF-nung FEST, AUCH wenn der TAG wanKT",
+      "category": "Hope",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Hope helps me breathe through uncertainty.",
+      "german": "Hoffnung hilft mir, die Ungewissheit auszuhalten.",
+      "transliteration": "HOFF-nung HILFT mir, die un-ge-WIS-sheit AUS-zu-HAL-ten",
+      "category": "Hope",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I look up, and hope follows.",
+      "german": "Ich schaue nach oben, und die Hoffnung kommt.",
+      "transliteration": "ich SCHAU-e nach O-ben, und die HOFF-nung KOMMT",
+      "category": "Hope",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I cook on weekends, without rushing",
+      "german": "Am Wochenende koche ich, ganz ohne Eile.",
+      "transliteration": "Am WoCHENende koche ich, GANZ ohNE EIle.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I join run clubs, slow is fine",
+      "german": "Ich gehe in Laufgruppen mit, langsam reicht.",
+      "transliteration": "Ich geHE in LAUFgrupPen mit, LAUNGsam REICHT.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I write in a journal at night",
+      "german": "Ich schreibe abends in mein Tagebuch.",
+      "transliteration": "Ich SCHREibe abends in mein TAgebuch.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I play tennis and actually laugh",
+      "german": "Tennis spiele ich gern, und wir lachen viel.",
+      "transliteration": "TENNIS SPIELE ich GERN, und wir LAchEN VIEL.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I take the train just to roam",
+      "german": "Manchmal fahre ich mit der Bahn los, einfach zum Umherstreifen.",
+      "transliteration": "MANchmal FAHRE ich mit der BAHN los, EINfach zum UMherSTREIFen.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I do puzzles when the day feels heavy",
+      "german": "Wenn der Tag schwer war, puzzLE ich.",
+      "transliteration": "Wenn der TAG SCHWER war, PUZZLE ich.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I brew tea and taste different blends",
+      "german": "Ich mache Tee auf, und probiere neue Sorten.",
+      "transliteration": "Ich maCHE Tee AUF, und PRObieRE NEue SORTen.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I celebrate small wins today.",
+      "german": "Ich feiere heute kleine Erfolge.",
+      "transliteration": "ikh FEIERE heute KLEINE ERfolge.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Breathe, then choose a calm response.",
+      "german": "Atme ein, dann wähle eine ruhige Antwort.",
+      "transliteration": "ATME ein, dann WÄHLE eine RUHige ANtwort.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I trust my pace, even slowly.",
+      "german": "Ich vertraue meinem Tempo, auch wenn es langsam ist.",
+      "transliteration": "ikh VERtraue mei-nem TEMpo, AUCH wenn es LANGsam IST.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Today, I do one brave thing.",
+      "german": "Heute mache ich eine mutige Sache.",
+      "transliteration": "HEUTE maCHE ikh ei-ne MUti-ge SACHE.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "My mind can rest without guilt.",
+      "german": "Mein Kopf darf ruhen, ohne Schuldgefühl.",
+      "transliteration": "MEIN kOPF DARRf ruHEN, OHNE SCHULDgeFÜHL.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I turn lessons into light steps.",
+      "german": "Ich mache aus Lektionen helle Schritte.",
+      "transliteration": "ikh maCHE aus LEKtionen HELle SCHRITte.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Grateful thoughts come and go, gently.",
+      "german": "Dankbare Gedanken kommen und gehen, ganz sanft.",
+      "transliteration": "DANKbare GEdanken KOMmen und GEhen, ganz SANFT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I want to propose a date.",
+      "german": "Ich möchte einen Termin vorschlagen.",
+      "transliteration": "ikh MÖCHTE einen TERmin VORSCHLAGen",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Shall we pick a meeting point?",
+      "german": "Wollen wir einen Treffpunkt festlegen?",
+      "transliteration": "VOLLen wir einen TREFFpunkt FESTlegen",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Let me check train times first.",
+      "german": "Ich prüfe erst mal die Zugzeiten.",
+      "transliteration": "ikh PRÜfe ERST mal die tsuKZEITen",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Can we split tasks this week?",
+      "german": "Können wir diese Woche die Aufgaben aufteilen?",
+      "transliteration": "KÖnnen wir DIESE WOCHE die AUFgaben AUFteilen",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I’ll pencil you in for Saturday.",
+      "german": "Ich halte dir Samstag frei.",
+      "transliteration": "ikh HALte dir SAMstag frei",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "We should lock in the route.",
+      "german": "Wir sollten die Route fest einplanen.",
+      "transliteration": "wir SOLLten die ROUTe FEST einPLANen",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "What’s your best time to call?",
+      "german": "Wann passt es dir am besten zum Anrufen?",
+      "transliteration": "VANN PASST es dir am BESTen zum ANrufen",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Can I get a cappuccino, please",
+      "german": "Kann ich bitte einen Cappuccino bekommen?",
+      "transliteration": "Kann ich BITTE einen Cappuccino BEKOMMEN?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I’d like a pastry with fruit",
+      "german": "Ich hätte gern ein Gebäck mit Obst.",
+      "transliteration": "ich HÄTTE gern ein GEbäck mit OBST.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Do you have a fresh blueberry muffin",
+      "german": "Haben Sie heute einen frischen Blaubeer-Muffin?",
+      "transliteration": "haBEN SIE heuTE einen FRISCHEN blauBEER-MUFfin?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "What’s your most popular bread roll",
+      "german": "Welches Brötchen ist bei Ihnen am beliebtesten?",
+      "transliteration": "WELches BRÖTchen ist bei IHnen am BELIEBtesten?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Is the bagel plain or toasted",
+      "german": "Sind die Bagels plain, oder toasten Sie sie?",
+      "transliteration": "sind die BA gels PLAIN, oder TOASTen Sie sie?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Do you have honey for my tea",
+      "german": "Haben Sie Honig für meinen Tee?",
+      "transliteration": "haBEN SIE HONIG für MEINen TEE?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Can I try your almond croissant",
+      "german": "Kann ich Ihren Mandelkroissant probieren?",
+      "transliteration": "kann ich IHRen MANdelkroissant proBIERen?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Should we grab drinks after work?",
+      "german": "Haben wir Lust, nach der Arbeit noch einen Drink zu holen?",
+      "transliteration": "Haben wir LUST, nach der ARBEIT noch einen DRINK zu HOlen?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I like how you listen to me.",
+      "german": "Ich finde toll, wie aufmerksam du mir zuhörst.",
+      "transliteration": "Ich FINde toll, wie AUFmerksam du MIR zuHÖRst.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "You make me feel brave to try.",
+      "german": "Mit dir fühl ich mich stark genug, Neues auszuprobieren.",
+      "transliteration": "Mit dir FÜHL ich mich STARK genug, NEUES auszuPRObieren.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Can I kiss you goodnight?",
+      "german": "Darf ich dich gute Nacht küssen?",
+      "transliteration": "DARF ich DICH guTE NACHT KÜSsen?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Meet me, I’ll bring the playlist.",
+      "german": "Triff mich, ich bring die Playlist mit.",
+      "transliteration": "TRiff mich, ich BRING die PLAYlist MIT.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I keep thinking about your voice.",
+      "german": "Ich denke ständig an deine Stimme.",
+      "transliteration": "Ich DENke STÄndig an DEINE STIMme.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Let’s do something cozy and quiet.",
+      "german": "Lass uns was Kuscheliges machen, ganz ruhig.",
+      "transliteration": "LASS uns WAS KU-scheLIges maCHEN, GANZ RUHig.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "How much is the room per night?",
+      "german": "Wie viel kostet das Zimmer pro Nacht?",
+      "transliteration": "VEE vil KOStet das TSIM-mer pro NAHCHT?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Do you have rooms with a view?",
+      "german": "Haben Sie Zimmer mit Aussicht?",
+      "transliteration": "HA-ben ZIE TSIM-mer mit OW-sicht?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Is there a minibar in the room?",
+      "german": "Gibt es eine Minibar im Zimmer?",
+      "transliteration": "GIBT es EINE mi-NEE-bar im TSIM-mer?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Can I get a quiet room tonight?",
+      "german": "Kann ich heute Abend ein ruhiges Zimmer bekommen?",
+      "transliteration": "KAN ich HUT-tE AH-bend EIN RUH-ih-ges TSIM-mer BEKOM-men?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Is there coffee and tea in the lobby?",
+      "german": "Gibt es Kaffee und Tee in der Lobby?",
+      "transliteration": "GIBT es KAF-fee unt TAY in der LOH-bee?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Could you recommend a good local restaurant?",
+      "german": "Können Sie mir ein gutes Restaurant in der Nähe empfehlen?",
+      "transliteration": "KƏNN-en ZIE mir EIN GUH-tes RES-taur-ANT in der NAE-he EMP-feh-len?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Do you offer breakfast boxes to go?",
+      "german": "Gibt es Frühstück zum Mitnehmen, zum Beispiel als Box?",
+      "transliteration": "GIBT es FRÜH-stück zum MIT-neh-men, zum BEI-spiel als BOKS?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Honestly, that sounds fishy to me",
+      "german": "Ehrlich, das klingt für mich ziemlich sus",
+      "transliteration": "Ehr-lish, das klingt für mich ziem-lich sus",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I m down, let s do it",
+      "german": "Ich bin dabei, lass uns das machen",
+      "transliteration": "Ich bin da-bei, lass uns das ma-chen",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "That s not it, to be real",
+      "german": "Ganz ehrlich, das ist nicht so meins",
+      "transliteration": "Ganz ehr-lich, das ist nicht so mein-s",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Hold on, tell me what happened",
+      "german": "Moment, was ist denn genau passiert",
+      "transliteration": "Mo-ment, was ist denn ge-nau pas-siert",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "I m feeling this, it s my vibe",
+      "german": "Ich fühl das, das ist voll mein Ding",
+      "transliteration": "Ich fühl das, das ist voll mein Ding",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "No way, that s hilarious",
+      "german": "Nee, das ist ja mal komplett witzig",
+      "transliteration": "Nee, das ist ja mal kom-plett witzig",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Let s keep it simple, for real",
+      "german": "Lass uns das easy halten, echt jetzt",
+      "transliteration": "Lass uns das ea-sy hal-ten, echt jetzt",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-03T07:47:25.163306"
     }
   ],
-  "last_updated": "2026-12-02T02:59:53.404420"
+  "last_updated": "2026-12-03T07:47:25.163306"
 }
