@@ -807,7 +807,39 @@
     {
       "category": "Common Native Slang",
       "date": "2026-12-03"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-04"
     }
   ],
-  "last_updated": "2026-12-03T07:47:25.191548"
+  "last_updated": "2026-12-04T15:03:59.737733"
 }

@@ -33769,7 +33769,399 @@
       "transliteration": "Lass uns das ea-sy hal-ten, echt jetzt",
       "category": "Common Native Slang",
       "generated_at": "2026-12-03T07:47:25.163306"
+    },
+    {
+      "english": "Thanks for reminding me to breathe.",
+      "german": "Danke, dass du mich an das Atmen erinnerst.",
+      "transliteration": "Danke, dass DU mich an das A-TMEN erinnerst.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I appreciate your honest check of facts.",
+      "german": "Ich schätze deinen ehrlichen Faktencheck.",
+      "transliteration": "Ich SCHÄTZE deinen EH-RLI-chen FAK-ten-Check.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "You made this feel doable for me.",
+      "german": "Du hast mir geholfen, dass es machbar wirkt.",
+      "transliteration": "DU hast MIR ge-HOL-FEN, dass es MACH-bar wirkt.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Thank you for the kind reality check.",
+      "german": "Danke für deinen freundlichen Realitätscheck.",
+      "transliteration": "Danke für DEIN-en FREUND-li-chen Re-AL-i-täts-check.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I’m grateful for your quick solutions.",
+      "german": "Ich bin dankbar für deine schnellen Lösungen.",
+      "transliteration": "Ich BIN DANkbar für DEI-ne schnel-len LÖ-sun-gen.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Thanks for celebrating my small wins.",
+      "german": "Danke, dass du meine kleinen Erfolge feierst.",
+      "transliteration": "Danke, dass DU mei-ne KLEI-nen ER-FOL-ge fei-erst.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Your support gave me courage today.",
+      "german": "Deine Unterstützung hat mir heute Mut gemacht.",
+      "transliteration": "DEI-ne Un-ter-STÜTZung hat MIR heu-te MUT ge-MACHT.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I can say it, clearly and calmly.",
+      "german": "Ich kann das klar und ruhig sagen.",
+      "transliteration": "ikh KANN das KLAR und RUHig SAGEN",
+      "category": "Strength",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "My nerves don’t run the show.",
+      "german": "Meine Nerven übernehmen nicht das Ruder.",
+      "transliteration": "MEINE NERVEN überNEHMEN nicht das RUder",
+      "category": "Strength",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I breathe, then choose the next step.",
+      "german": "Ich atme ein und wähle dann den nächsten Schritt.",
+      "transliteration": "ikh ATME ein und WÄHle dann den NÄCHsten SCHRITT",
+      "category": "Strength",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I keep promises to myself.",
+      "german": "Ich halte meine Versprechen mir selbst gegenüber.",
+      "transliteration": "ikh HALte MEINE VERsprechen mir SELBST geGENüber",
+      "category": "Strength",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Discomfort is information, not danger.",
+      "german": "Unbehagen ist Information, keine Gefahr.",
+      "transliteration": "unBEHagen IST InFORmation, KEINE GEfahr",
+      "category": "Strength",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I turn setbacks into useful feedback.",
+      "german": "Ich mache aus Rückschlägen hilfreiches Feedback.",
+      "transliteration": "ikh MAche AUS RÜCKschlägen HILfreiches FEEDback",
+      "category": "Strength",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I ask, and I listen with respect.",
+      "german": "Ich frage nach, und ich höre respektvoll zu.",
+      "transliteration": "ikh FRAge naCH, und ikh HÖre RESpektvoll zu",
+      "category": "Strength",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "How do I reach this address?",
+      "german": "Wie komme ich zu dieser Adresse?",
+      "transliteration": "VEE KOH-muh ikh tsu DEE-zer Ahd-rEH-seh?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Which stop should I get off at?",
+      "german": "An welcher Haltestelle muss ich aussteigen?",
+      "transliteration": "AN VEL-cher HAL-tes-teh-le MUSS ikh ous-STIE-gen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Does this bus go near the station?",
+      "german": "Fährt dieser Bus in der Nähe vom Bahnhof?",
+      "transliteration": "FERT disehr BOOS in der NAY-heh vom BAHN-hof?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Can you help me with a shortcut?",
+      "german": "Können Sie mir einen Abkürzungsweg zeigen?",
+      "transliteration": "KERN-en ZEE meer EYE-nen AHP-kyur-tsungs-veg TSIGH-en?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Where is the ticket machine, exactly?",
+      "german": "Wo ist genau der Fahrkartenautomat?",
+      "transliteration": "VO ist GEN-aoo der FAHR-kahr-ten-au-TOH-mat?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Is there an underpass to cross here?",
+      "german": "Gibt es hier eine Unterführung, bitte?",
+      "transliteration": "GIBT es heer EYE-neh OON-ter-FUHR-ung, BIT-teh?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "What landmark is near the entrance?",
+      "german": "Welches Gebäude ist in der Nähe vom Eingang?",
+      "transliteration": "VEL-ches Guh-BOW-deh ist in der NAY-heh fom EIN-gang?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I can slow my attention now.",
+      "german": "Ich kann meine Aufmerksamkeit jetzt verlangsamen.",
+      "transliteration": "ikh KANN meine AUF-merksAM-keit JETZT ver-LAN-samen",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Let my mind rest on one thing.",
+      "german": "Mein Geist darf bei einer Sache ruhen.",
+      "transliteration": "MEIN geist DARF bei EI-ner SA-che RU-hen",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Name it, then breathe with it.",
+      "german": "Ich benenne es, dann atme ich damit.",
+      "transliteration": "ikh BEN-ne-neh es, dann AT-me ikh da-MIT",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I soften my grip on outcomes.",
+      "german": "Ich lasse meinen Griff an Ergebnisse los.",
+      "transliteration": "ikh LAS-se MEIN-en GRIF an ER-geb-NIS-se los",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "What is this urge asking for?",
+      "german": "Wofür steht dieses Bedürfnis gerade?",
+      "transliteration": "wo-für shtEHT die-ses BE-dürf-nis GERA-de",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I choose kindness over control.",
+      "german": "Ich entscheide mich für Freundlichkeit statt Kontrolle.",
+      "transliteration": "ikh ENt-shei-de mich FÜR FREUND-lich-keit statt KON-trol-le",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I notice space in my chest.",
+      "german": "Ich merke die Weite in meiner Brust.",
+      "transliteration": "ikh MER-ke die WAY-te in MEI-ner BRUST",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I practice even when busy today",
+      "german": "Ich übe heute, obwohl ich viel zu tun habe.",
+      "transliteration": "IKh übe HEU-te, ob-WOHL ikh VIL zu TUN ha-be.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Motivation, I make it happen",
+      "german": "Motivation, ich mache sie einfach möglich.",
+      "transliteration": "MO-ti-va-TSION, ikh MA-che sie EIF-ach MÖG-lich.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I start with one easy verb",
+      "german": "Ich starte mit einem einfachen Verb, nur fünf Minuten.",
+      "transliteration": "IKh STAR-te mit EI-nem EIN-fachen VERB, JURT FÜNF MI-nu-ten.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I speak slowly, no perfection needed",
+      "german": "Ich spreche langsam, Perfektion ist heute nicht nötig.",
+      "transliteration": "IKh SPRHE-che LANG-sam, PER-fek-TSION ist HEU-te nicht NÖ-tig.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I turn chores into German practice",
+      "german": "Ich mache meine Aufgaben auf Deutsch, ganz nebenbei.",
+      "transliteration": "IKh MA-che MEIN-e AUF-ga-ben AUF DEUtsch, GANZ ne-ben-BEI.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I use short sentences in real talk",
+      "german": "Kurze Sätze reichen, um heute loszulegen.",
+      "transliteration": "KUR-tsе SÄT-ze REi-chen, UM HEU-te los-ZU-le-gen.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I keep a tiny streak alive",
+      "german": "Ich halte meine kleine Lernkette am Leben.",
+      "transliteration": "IKh HAL-te MEI-ne KLEI-ne LERN-kette AM LE-ben.",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I’m choking, I can’t breathe.",
+      "german": "Ich ersticke, ich kann nicht atmen.",
+      "transliteration": "ich ERSTICKE, ich kann NICHT atmen",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I swallowed something sharp.",
+      "german": "Ich habe etwas Scharfes geschluckt.",
+      "transliteration": "ich habe et-was SCHAR-fes ge-schluckt",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I cut my finger very badly.",
+      "german": "Ich habe mir den Finger ganz schlimm aufgeschnitten.",
+      "transliteration": "ich habe mir den fin-ger GANZ schlimm auf-ge-schnit-ten",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Please clean it and bandage me.",
+      "german": "Bitte reinigen Sie es und verbinden Sie mich.",
+      "transliteration": "bit-te REINigen sie es und VER-BINden sie mich",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "My nose is bleeding nonstop.",
+      "german": "Meine Nase blutet unaufhörlich.",
+      "transliteration": "MEI-ne NA-se blu-tet un-auf-HÖR-lich",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I fell and my ankle hurts.",
+      "german": "Ich bin gestürzt und mein Knöchel tut weh.",
+      "transliteration": "ich bin ge-STÜRZT und mein KNÖ-CHel tut weh",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Could you check my temperature?",
+      "german": "Könnten Sie meine Temperatur messen?",
+      "transliteration": "könN-ten sie MEI-ne tem-pe-ra-tur MES-sen",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Where do I catch tram 3?",
+      "german": "Wo steige ich in die Straßenbahn 3 ein?",
+      "transliteration": "vo STEIGE ich in die STRAßenbahn drei EIN",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Does this bus go to downtown?",
+      "german": "Fährt dieser Bus in die Innenstadt?",
+      "transliteration": "fAhrt dieser BUS in die INnenSTADT",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "How do I pay with cash?",
+      "german": "Kann ich hier mit Bargeld zahlen?",
+      "transliteration": "KANN ich HIER mit BARgeld ZAHlen",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Is my stop near the museum?",
+      "german": "Ist meine Haltestelle nah am Museum?",
+      "transliteration": "IST meiNE HALTEstelle NAH am MU seum",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "When should I get off?",
+      "german": "Wann soll ich aussteigen?",
+      "transliteration": "WAN soll ich AUSsteiGEN",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Is there a conductor on this line?",
+      "german": "Gibt es hier einen Schaffner im Bus?",
+      "transliteration": "GIBT es HIER eiNEN SCHAFfner im BUS",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Is it crowded right now?",
+      "german": "Ist es gerade sehr voll?",
+      "transliteration": "IST es GE RAde sehr VOLL",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I keep going, even when it’s messy.",
+      "german": "Ich mache weiter, auch wenn es chaotisch ist.",
+      "transliteration": "Ich mache WEITER, auch wenn es CHAOTISCH ist.",
+      "category": "Success",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I finish strong, not rushed.",
+      "german": "Ich beende stark, nicht gehetzt.",
+      "transliteration": "Ich beENDE STARK, nicht geHETZT.",
+      "category": "Success",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I learn from feedback, fast.",
+      "german": "Ich lerne schnell aus Feedback, und zwar direkt.",
+      "transliteration": "Ich lerne SCHNELL aus FEEDback, und ZWARe direkt.",
+      "category": "Success",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I choose quality over speed.",
+      "german": "Ich entscheide mich für Qualität statt für Tempo.",
+      "transliteration": "Ich ENTSCHEIDE mich für QUALITÄT statt für TEMPO.",
+      "category": "Success",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I protect my energy, not just time.",
+      "german": "Ich schütze meine Energie, nicht nur meine Zeit.",
+      "transliteration": "Ich SCHÜTZE meine ENERGIE, nicht nur meine ZEIT.",
+      "category": "Success",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "I build systems, then I trust them.",
+      "german": "Ich baue Systeme auf, dann vertraue ich ihnen.",
+      "transliteration": "Ich baue SYSTEme auf, dann VERtraue ich ih­nen.",
+      "category": "Success",
+      "generated_at": "2026-12-04T15:03:59.707741"
+    },
+    {
+      "english": "Small risks lead to big wins.",
+      "german": "Kleine Risiken führen zu großen Erfolgen.",
+      "transliteration": "KLEINE RISIken FÜHren zu GROSSen ERFOLgen.",
+      "category": "Success",
+      "generated_at": "2026-12-04T15:03:59.707741"
     }
   ],
-  "last_updated": "2026-12-03T07:47:25.163306"
+  "last_updated": "2026-12-04T15:03:59.707741"
 }
