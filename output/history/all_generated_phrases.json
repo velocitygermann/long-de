@@ -34553,7 +34553,399 @@
       "transliteration": "Bist du mit FREUNDEN hier oder eher ALLEINE?",
       "category": "Meeting People & Greetings",
       "generated_at": "2026-12-05T15:46:59.373154"
+    },
+    {
+      "english": "I practice, then reflect, then refine.",
+      "german": "Ich übe, dann reflektiere ich, dann verfeinere ich.",
+      "transliteration": "IKH uh-buh, dann REF-lehk-tee-ruh ikh, dann fer-FINE-er-uh ikh.",
+      "category": "Growth",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "My comfort zone can wait.",
+      "german": "Meine Wohlfühlzone kann warten.",
+      "transliteration": "MYE-nuh VOHL-fuhltsoh-neh KAHN kar-ten.",
+      "category": "Growth",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I say yes to small change.",
+      "german": "Ich sage Ja zu kleinen Veränderungen.",
+      "transliteration": "IKH zah-geh YA tsu KLEYE-nen fer-TSYEH-ran-gehn.",
+      "category": "Growth",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I turn setbacks into data.",
+      "german": "Ich mache Rückschläge zu Daten.",
+      "transliteration": "IKH MAKH-uh RUKK-shlah-geh tsu DAH-ten.",
+      "category": "Growth",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I build skills, not just confidence.",
+      "german": "Ich baue Fähigkeiten auf, nicht nur Selbstvertrauen.",
+      "transliteration": "IKH BOW-uh FAIH-gk-ikey-ten owf, nicht nur ZELBST-fer-TROO-en.",
+      "category": "Growth",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I let today be a reset.",
+      "german": "Ich lasse den heutigen Tag ein Neustart sein.",
+      "transliteration": "IKH LAS-seh dehn HOY-tih-jen tahk EIN NOY-stahrt zain.",
+      "category": "Growth",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I notice my energy, then adjust.",
+      "german": "Ich merke meine Energie, dann passe ich an.",
+      "transliteration": "IKH MER-keh MYE-nuh EH-nehr-gee, dann PAS-seh ikh an.",
+      "category": "Growth",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Ask better questions, get better answers.",
+      "german": "Stell klügere Fragen, dann kommen bessere Antworten.",
+      "transliteration": "STELL kluegere FRAgen, dann KOMmen BESsere ANtworten.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Wise people check their motives first.",
+      "german": "Die Weisheit beginnt damit, die eigene Motivation zu prüfen.",
+      "transliteration": "Die WEISheit BEginnt daMIT, die EIgene MOTIVation zu PRUEfen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Choose respect, even in disagreements.",
+      "german": "Entscheide dich für Respekt, auch wenn ihr streitet.",
+      "transliteration": "ENTscheide dich fuer RESpekt, AUCH wenn ihr STREI tet.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Let the lesson, not the ego, lead.",
+      "german": "Lass die Lektion führen, nicht das Ego.",
+      "transliteration": "LASS die LEKtion FUEhren, nicht das EGO.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Slow clarity beats fast confusion.",
+      "german": "Langsame Klarheit schlägt schnelle Verwirrung.",
+      "transliteration": "LANgsame KLARheit SCHLAegt SCHNELle VERwirrung.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Practice saying, I might be wrong.",
+      "german": "Übe zu sagen, ich könnte mich irren.",
+      "transliteration": "UEbe zu SAGEN, ich KOENNte mich IRRen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Turn advice into something you can use.",
+      "german": "Nimm Ratschläge, und mach daraus etwas Umsetzbares.",
+      "transliteration": "NIMM RATschlaege, und MACH daraus ETWAS UMsetzbares.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Where do I check in for this flight?",
+      "german": "Wo kann ich für diesen Flug einchecken?",
+      "transliteration": "Wo KANN ich für DIEsen FLUG EINchecken?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I need to drop off one bag.",
+      "german": "Ich muss einen Koffer abgeben.",
+      "transliteration": "ICH MUSS einen KOFfer ABgeben.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Is there a restroom near my gate?",
+      "german": "Gibt es ein WC in der Nähe meines Gates?",
+      "transliteration": "GIBT es ein Vee Ess in der NÄHE meines GAtes?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "What time does boarding start?",
+      "german": "Um wie viel Uhr beginnt das Boarding?",
+      "transliteration": "Um wie VIEL Uhr BEginnt das BORding?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Do I need to go through passport control?",
+      "german": "Brauche ich auch die Passkontrolle?",
+      "transliteration": "BRAUche ich AUCH die PASSkontrolle?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I have a carry-on only.",
+      "german": "Ich habe nur Handgepäck dabei.",
+      "transliteration": "ICH habe NUR HANDgepäck daBEI.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Can I get a window seat, please?",
+      "german": "Kann ich bitte einen Fensterplatz bekommen?",
+      "transliteration": "KANN ich BITTE einen FENsterplatz beKOMmen?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I can do this imperfectly.",
+      "german": "Ich kann das auch unperfekt schaffen.",
+      "transliteration": "ich KANN das AUCH unPERFEKT schaffen",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I take the first step now.",
+      "german": "Ich mache jetzt den ersten Schritt.",
+      "transliteration": "ich maCHE JEZT den ERSTEN schritt",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I speak before doubt speaks.",
+      "german": "Ich spreche, bevor Zweifel spricht.",
+      "transliteration": "ich SPREche, beVOR zweiFEL spricht",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "My face stays calm, inside.",
+      "german": "Mein Gesicht bleibt ruhig, innerlich.",
+      "transliteration": "mein GESICHT bleibt RUHIG, inNerlich",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I trust my timing.",
+      "german": "Ich vertraue meinem Timing.",
+      "transliteration": "ich VERtraue meiNEM TIMing",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I can ask for clarification.",
+      "german": "Ich darf um Klarheit bitten.",
+      "transliteration": "ich DAFF um KLAHRheit bitTEN",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I handle silence without panicking.",
+      "german": "Ich halte Stille aus, ohne Panik.",
+      "transliteration": "ich HALte STILLE AUS, OHNE paNIK",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Let’s clear the air right now.",
+      "german": "Lass uns die Luft klären, jetzt sofort.",
+      "transliteration": "Lass uns die Luft KLÄRen, jetzt SOFORT.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I won’t punish you for it.",
+      "german": "Ich werde dich dafür nicht bestrafen.",
+      "transliteration": "Ich werDe dich daFÜR nicht BEstrafen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Your apology means something to me.",
+      "german": "Deine Entschuldigung bedeutet mir etwas.",
+      "transliteration": "DeiNe EntSCHULdiGUNG beDEUtet mir ETWAS.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "We can reset, no hard feelings.",
+      "german": "Wir können neu anfangen, ohne harte Gefühle.",
+      "transliteration": "Wir könNen neu ANfanGEN, OHne HARte GEFÜhle.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I’m choosing forgiveness over silence.",
+      "german": "Ich wähle Verzeihung statt Schweigen.",
+      "transliteration": "Ich WÄhle verZEiHUNG statt SCHWEiGen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Tell me how we fix this.",
+      "german": "Sag mir, wie wir das wieder gutmachen.",
+      "transliteration": "Sag mir, wie wir das wieDer GUtmachen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "It’s okay, you can try again.",
+      "german": "Schon gut, du darfst es nochmal versuchen.",
+      "transliteration": "Schon GUT, du DARFst es NOchmal verSUchen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I wait, and I don't chase.",
+      "german": "Ich warte, ohne hinterherzurennen.",
+      "transliteration": "ich WARte, O HNE hinTERherzurennen",
+      "category": "Patience",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I'll give it time to click.",
+      "german": "Ich gebe dem Ganzen Zeit, bis es klickt.",
+      "transliteration": "ich GEBE dem GANzen ZEIT, bis es KLICKt",
+      "category": "Patience",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Calm now, answers can follow.",
+      "german": "Ruhig bleiben, dann kommen die Antworten.",
+      "transliteration": "RUHig BLeiben, dann KOMmen die ANtWORten",
+      "category": "Patience",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I let the next step arrive.",
+      "german": "Ich lasse den nächsten Schritt von selbst kommen.",
+      "transliteration": "ich LASSE den NÄCHsten SCHRITT von SELBST KOMmen",
+      "category": "Patience",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Even if it's messy, I continue.",
+      "german": "Auch wenn es holprig ist, mache ich weiter.",
+      "transliteration": "AUCH wenn es HOLprig ist, maCHE ich WEIter",
+      "category": "Patience",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I pause my brain and listen.",
+      "german": "Ich mache kurz Pause im Kopf, und hör zu.",
+      "transliteration": "ich maCHE kurz PAUse im KOPF, und HÖR zu",
+      "category": "Patience",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Patience is my quiet superpower.",
+      "german": "Geduld ist meine stille Superkraft.",
+      "transliteration": "geDULD ist MEINE stilLE SUPerKRAFT",
+      "category": "Patience",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Joy hits me when I walk outside",
+      "german": "Freude trifft mich beim Rausgehen.",
+      "transliteration": "FROY-de trifft MICH beim RAUS-gehen.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I feel joyful, like my plans align",
+      "german": "Ich fühle Freude, alles passt zusammen.",
+      "transliteration": "ICH FÜH-le FROY-de, AL-les passt ZU-sam-men.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "My worries shrink, and joy expands",
+      "german": "Meine Sorgen schrumpfen, und die Freude wächst.",
+      "transliteration": "MEI-ne ZOR-gen SHRUM-pfen, und die FROY-de WÄCHST.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Today I choose joy, on purpose",
+      "german": "Heute wähle ich die Freude bewusst.",
+      "transliteration": "HEU-te VÄH-le ich die FROY-de be-WUSST.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "A bright calm settles in my chest",
+      "german": "Eine helle Ruhe zieht in meine Brust.",
+      "transliteration": "EI-ne HEL-le RU-he zieht in MEI-ne BRUST.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I hear laughter, and it lifts me",
+      "german": "Wenn ich Lachen höre, hebt es mich hoch.",
+      "transliteration": "WENN ich LA-chen HÖ-re, hebt es MICH hoch.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I feel grateful, and it shows",
+      "german": "Ich bin dankbar, und man merkt es.",
+      "transliteration": "ICH bin DANK-bar, und man MERKT es.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Thank you, that was really considerate.",
+      "german": "Danke, das war wirklich rücksichtsvoll.",
+      "transliteration": "Danke, das war wirklich RÜCKsichtsvoll.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I’m here, no judgment, just support.",
+      "german": "Ich bin hier, ohne Bewertung, einfach Unterstützung.",
+      "transliteration": "Ich bin hier, OHNE BEWERTung, einFACH UNterstützung.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "You deserve patience, not pressure.",
+      "german": "Du verdienst Geduld, keine Hast.",
+      "transliteration": "Du VERdienst GE Duld, KEINE HAST.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Let’s talk like teammates, not rivals.",
+      "german": "Lass uns wie Teamkollegen reden, nicht wie Rivalen.",
+      "transliteration": "Lass uns WIE TEAMkollegen reDEN, nicht WIE RI valen.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I’ll listen first, then we decide.",
+      "german": "Ich höre erst zu, dann entscheiden wir.",
+      "transliteration": "Ich HÖRE erst ZU, dann ENTscheiden wir.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "Your effort matters, I notice it.",
+      "german": "Deine Mühe zählt, ich merke das.",
+      "transliteration": "DEIne Mühe ZÄHLT, ich MERKE das.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I’m sorry. That tone didn’t help.",
+      "german": "Es tut mir leid, der Ton hat nicht geholfen.",
+      "transliteration": "Es tut MIR leid, der TON hat NICHT geholfen.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T15:48:44.283506"
     }
   ],
-  "last_updated": "2026-12-05T15:46:59.373154"
+  "last_updated": "2026-12-06T15:48:44.283506"
 }
