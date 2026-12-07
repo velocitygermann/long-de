@@ -34945,7 +34945,399 @@
       "transliteration": "Es tut MIR leid, der TON hat NICHT geholfen.",
       "category": "Kindness",
       "generated_at": "2026-12-06T15:48:44.283506"
+    },
+    {
+      "english": "I show up, even nervous.",
+      "german": "Ich erscheine, auch wenn ich nervös bin.",
+      "transliteration": "ikh ER-SCHEI-ne, auKH wenn ikh NER-vös bin",
+      "category": "Courage",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I can disagree and stay kind.",
+      "german": "Ich kann widersprechen und trotzdem freundlich bleiben.",
+      "transliteration": "ikh kan WID-er-sprE-khen und TROTZ-dem FREUND-lich BLI-ben",
+      "category": "Courage",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Today I start, even with doubts.",
+      "german": "Heute fange ich an, auch mit Zweifeln.",
+      "transliteration": "HOO-te fan-ge ikh AN, auKH mit TSWI-feln",
+      "category": "Courage",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I ask for clarity, right now.",
+      "german": "Ich frage jetzt nach Klarheit.",
+      "transliteration": "ikh FRAH-ge jetzt nakh KHAR-heit",
+      "category": "Courage",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I tell the truth, gently.",
+      "german": "Ich sage die Wahrheit, sanft.",
+      "transliteration": "ikh zay-ge dee WAHHR-heit, SAHNT",
+      "category": "Courage",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I move forward with imperfect words.",
+      "german": "Ich gehe weiter, mit unvollkommenen Worten.",
+      "transliteration": "ikh geh-eh VAY-ter, mit un-FOL-koh-me-nen WORT-en",
+      "category": "Courage",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I can pause, then choose.",
+      "german": "Ich kann kurz innehalten, dann entscheide ich.",
+      "transliteration": "ikh kan KWURTS IN-ne-hal-ten, dann enTSCHEI-de ikh",
+      "category": "Courage",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Learn, then rest, then try again",
+      "german": "Lern, dann ruh dich aus, dann probier nochmal.",
+      "transliteration": "Lern, dann RUH dich AU S, dann PROBIER nochmal.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Make today easier with one habit",
+      "german": "Mach es dir heute leichter mit einer kleinen Gewohnheit.",
+      "transliteration": "Mach es dir HEUTE LEICHter mit eiNER kleiNEN GeWOHNheit.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Practice saying what you need",
+      "german": "Übe, klar zu sagen, was du brauchst.",
+      "transliteration": "ÜBE, klar zu saGEN, was du BRAUCHst.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Replace perfection with progress today",
+      "german": "Tausche Perfektion gegen Fortschritt, heute.",
+      "transliteration": "Tausche PerFekTION gegen FORtschritt, HEUte.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Write one sentence, start moving",
+      "german": "Schreib einen Satz, dann komm sofort in Bewegung.",
+      "transliteration": "SCHREIB eiNEN SATZ, dann KOMM SOFORT in BEWEgung.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Do the hard part first, gently",
+      "german": "Mach den schweren Teil zuerst, aber freundlich zu dir.",
+      "transliteration": "Mach den SCHWEren TEIL zuERST, aBER FREUNDlich zu dir.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Celebrate effort, not just outcomes",
+      "german": "Feier deinen Einsatz, auch wenn das Ergebnis noch fehlt.",
+      "transliteration": "FEIER deiNEN EINsatz, AUCH wenn das ERgebNIS noch FEHLt.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "You never judge, you listen.",
+      "german": "Du verurteilst nie, du hörst zu.",
+      "transliteration": "Du VERURTEILST nie, du HÖRST zu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "You remind me to breathe.",
+      "german": "Du erinnerst mich daran, durchzuatmen.",
+      "transliteration": "Du erINnerst mich DAran, DURCHzuatmen.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Your kindness shows up in details.",
+      "german": "Deine Freundlichkeit zeigt sich in kleinen Dingen.",
+      "transliteration": "Deine FREundlichkeit zeigt sich in KLEinen DinGEN.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "You call me out, gently.",
+      "german": "Du stellst mich zur Rede, ganz sanft.",
+      "transliteration": "Du stellst mich zur REde, GANZ sanft.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I feel safer with you around.",
+      "german": "Mit dir in der Nähe fühle ich mich sicher.",
+      "transliteration": "Mit DIR in der NÄhe fühle ich mich SIcher.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "We build each other up.",
+      "german": "Wir stärken uns gegenseitig.",
+      "transliteration": "Wir STÄrken uns geGEnseitig.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Even your silence says something good.",
+      "german": "Sogar deine Stille sagt etwas Gutes.",
+      "transliteration": "SOGAR deine STILle sagt etWAS GUTES.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "That sounds right to me.",
+      "german": "Das klingt für mich richtig.",
+      "transliteration": "das klingt für mich RICHTIG",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I’m with you, on the main point.",
+      "german": "Ich bin bei dir, im Kern.",
+      "transliteration": "ich BIN bei dir, im KERN",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I like that direction, honestly.",
+      "german": "Ich mag diese Richtung, ehrlich gesagt.",
+      "transliteration": "ich MAG diese RICHTUNG, EHlich gesagt",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Yes, and it fits our goals.",
+      "german": "Ja, und es passt zu unseren Zielen.",
+      "transliteration": "ja, und es PASST zu unSERN ZIElen",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I agree, but slightly different approach.",
+      "german": "Einverstanden, aber ich würde es anders angehen.",
+      "transliteration": "einVERstanDEN, aber ich WÜRde es ANDERS anGEhen",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "That works for me, no problem.",
+      "german": "Das passt für mich, ohne Probleme.",
+      "transliteration": "das PASST für mich, OHNE PRObleme",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I’m not against it, just cautious.",
+      "german": "Ich bin nicht dagegen, aber ich bin vorsichtig.",
+      "transliteration": "ich BIN nicht DAgegen, aber ich BIN VORsichtig",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I need urgent help, please.",
+      "german": "Ich brauche dringend Hilfe, bitte.",
+      "transliteration": "Ich BRAUCHE dringend HILFE, BITTE.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Can you check my medication list?",
+      "german": "Können Sie meine Medikation prüfen?",
+      "transliteration": "KÖNNEN Sie MEINE MediKAYSHon PRÜFEN?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Do I take this after meals?",
+      "german": "Nehme ich das nach dem Essen?",
+      "transliteration": "NEHME ich das NACH dem ESsen?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I have pain in my stomach.",
+      "german": "Ich habe Schmerzen im Bauch.",
+      "transliteration": "ich HABE SCHMERZEN im BAUCH.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "My medication makes me dizzy.",
+      "german": "Mein Medikament macht mir schwindelig.",
+      "transliteration": "MEIN MediKAMENT MACHT mir SCHWINdeLIG.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Do you have a cheaper alternative?",
+      "german": "Gibt es eine günstigere Alternative?",
+      "transliteration": "GIBT es eine GÜNSTigere ALTERNATIVE?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I need a refill for my pills.",
+      "german": "Ich brauche eine Nachbestellung für meine Tabletten.",
+      "transliteration": "Ich BRAUCHE eine nachBEStellung für MEINE TABletten.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Is it getting brighter out there?",
+      "german": "Wird es gerade heller da draußen?",
+      "transliteration": "wird es GERADE heller da DRAUSSEN?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "That wind feels surprisingly strong.",
+      "german": "Der Wind fühlt sich überraschend stark an.",
+      "transliteration": "der WIND fühlt sich ÜBERRASCHEND stark AN",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "How’s the visibility this morning?",
+      "german": "Wie ist die Sicht heute Morgen?",
+      "transliteration": "wie IST die SICHT heute MORgen",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Did the rain stop already?",
+      "german": "Hat der Regen schon aufgehört?",
+      "transliteration": "hat der REGEN schon AUFgehört",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I think it’s going to drizzle.",
+      "german": "Ich glaube, es wird gleich Nieselregen geben.",
+      "transliteration": "ich GLAUBE, es WIRD gleich NIESELregen GEben",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Is the air still fresh?",
+      "german": "Ist die Luft noch frisch?",
+      "transliteration": "ist die LUFT noch FRISCH",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "It’s a bit muggy today, huh?",
+      "german": "Es ist heute etwas schwül, oder?",
+      "transliteration": "es IST heute ETWAS SCHWÜL, ODER",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I want to budget in plain terms.",
+      "german": "Ich möchte mein Budget ganz einfach machen.",
+      "transliteration": "ikh MÖCH-te mein BUDg-et GANS ein-fakh ma-chen",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Can you show me my last payments?",
+      "german": "Können Sie mir meine letzten Zahlungen zeigen?",
+      "transliteration": "kön-nen Sie mir MEI-ne LETZ-ten zah-lun-gen ZEIG-en",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I think I was double-charged.",
+      "german": "Ich glaube, ich wurde doppelt abgebucht.",
+      "transliteration": "ikh GLAU-be, ikh WUR-de DOP-pelt AB-gebuKHT",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "How do I change my overdraft limit?",
+      "german": "Wie ändere ich mein Dispo-Limit?",
+      "transliteration": "vi ÄN-de-re ikh mein DIS-po-LIM-it",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Is there a free transfer between banks?",
+      "german": "Gibt es kostenlose Überweisungen zwischen Banken?",
+      "transliteration": "gibt es KOSt-en-lo-se ü-ber-VAIS-un-gen ZWI-schen BAN-ken",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Please explain compound interest, simply.",
+      "german": "Bitte erklären Sie Zinseszinsen, ganz einfach.",
+      "transliteration": "BIT-te ER-klä-ren Sie ZINS-es-ZIN-sen GANS ein-fakh",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "I need to confirm my IBAN is correct.",
+      "german": "Ich muss prüfen, ob mein IBAN stimmt.",
+      "transliteration": "ikh MUSS PRÜ-fen, ob mein I-ban STIMMT",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Sketch your idea before you explain it",
+      "german": "Skizziere deine Idee, bevor du sie erklärst.",
+      "transliteration": "SKIZziere deine IDee, bevor du sie ERKLärst.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Swap roles with a teammate today",
+      "german": "Tausch heute die Rollen mit einer Kollegin.",
+      "transliteration": "TAUSCH heute die ROLLen mit eiNER KOLLEgin.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Make it playful, then make it useful",
+      "german": "Mach es zuerst spielerisch, dann praktisch.",
+      "transliteration": "Mach es zuERST SPIElerisch, dann PRAKtisch.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Turn one sentence into a story",
+      "german": "Mach aus einem Satz eine kleine Geschichte.",
+      "transliteration": "Mach aus eiNEM Satz eiNE KLEiNE GEschichTe.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Create with constraints, not with fear",
+      "german": "Gestalte mit Grenzen, nicht aus Angst.",
+      "transliteration": "GEsTALte mit GRENzen, nicht AUS Angst.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Give your idea a bold deadline",
+      "german": "Gib deiner Idee eine mutige Deadline.",
+      "transliteration": "GIB deiNER IDEE eiNE MUtige DEAdline.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Start with a sketch, not a plan",
+      "german": "Starte mit einer Skizze, nicht mit dem Plan.",
+      "transliteration": "STARte mit eiNER SKIZze, nicht mit dem PLAN.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T19:54:59.172535"
     }
   ],
-  "last_updated": "2026-12-06T15:48:44.283506"
+  "last_updated": "2026-12-07T19:54:59.172535"
 }
