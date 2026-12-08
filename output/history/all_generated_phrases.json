@@ -35337,7 +35337,399 @@
       "transliteration": "STARte mit eiNER SKIZze, nicht mit dem PLAN.",
       "category": "Creativity",
       "generated_at": "2026-12-07T19:54:59.172535"
+    },
+    {
+      "english": "Should I RSVP by tomorrow?",
+      "german": "Soll ich bis morgen zusagen?",
+      "transliteration": "Soll ich bis MOR-gen zusagen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Where can we park for the party?",
+      "german": "Wo können wir für die Party parken?",
+      "transliteration": "Wo KÖnnen wir für die PAR-ty PAR-ken?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Can I help set up the room?",
+      "german": "Kann ich beim Raumaufbau helfen?",
+      "transliteration": "Kann ich beim RAUM-auf-bau HEL-fen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Do we have a backup plan for rain?",
+      "german": "Gibt es einen Plan B für Regen?",
+      "transliteration": "Gibt es ei-nen PLAN B für RE-gen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "What time does the cake come out?",
+      "german": "Wann kommt die Torte raus?",
+      "transliteration": "WANN kommt die TOR-te raus?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I brought homemade lemonade for everyone.",
+      "german": "Ich bringe selbstgemachte Limonade mit.",
+      "transliteration": "Ich BRIN-ge SELBST-ge-MACHT-e LI-mo-na-de mit.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Is there a kids area, too?",
+      "german": "Gibt es auch einen Bereich für Kinder?",
+      "transliteration": "Gibt es AUCH ei-nen BE-reich für KIN-der?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I love the way you listen",
+      "german": "Ich liebe, wie du zuhörst.",
+      "transliteration": "Ih LIEBE, WIE DU ZUHORST.",
+      "category": "Love",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Your hand in mine feels right",
+      "german": "Deine Hand in meiner ist genau richtig.",
+      "transliteration": "DEINE HAND IN MEINER IST GENAU RICHTIG.",
+      "category": "Love",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "We fit, like quiet and music",
+      "german": "Wir passen zusammen, wie Ruhe und Musik.",
+      "transliteration": "WIR PASSEN ZUSAMMEN, WIE RUHE UND MUSIK.",
+      "category": "Love",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "You make my worries shrink",
+      "german": "Du lässt meine Sorgen kleiner werden.",
+      "transliteration": "DU LÄSST MEINE SORGEN KLEINER WERDEN.",
+      "category": "Love",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I want your dreams, too",
+      "german": "Ich will deine Träume mit dir teilen.",
+      "transliteration": "ICH WILL DEINE TRÄUME MIT DIR TEILEN.",
+      "category": "Love",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Let me care for you tonight",
+      "german": "Lass mich heute Nacht für dich sorgen.",
+      "transliteration": "LASS MICH HEUTE NACHT FÜR DICH SORGEN.",
+      "category": "Love",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Your love turns nights into home",
+      "german": "Deine Liebe macht aus Nächten Heimat.",
+      "transliteration": "DEINE LIEBE MACHT AUS NÄCHTEN HEIMAT.",
+      "category": "Love",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I wake up, stretch, and breathe.",
+      "german": "Ich wache auf, strecke mich aus und atme durch.",
+      "transliteration": "Ich WA-che auf, STRECKE mich AUS und atme DURCH.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I lock the door and smile.",
+      "german": "Ich schließe ab, und lächle kurz.",
+      "transliteration": "Ich SCHLIEßE ab, und LÄCHLE kurz.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I make breakfast, then enjoy slowly.",
+      "german": "Ich mache Frühstück, und genieße es langsam.",
+      "transliteration": "Ich MA-che FRÜH-stück, und geNIE-sse es LANG-sam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I grab a banana, no rush.",
+      "german": "Ich nehme schnell eine Banane mit.",
+      "transliteration": "Ich NEH-me schnell ei-ne BA-na-ne MIT.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I check my calendar before leaving.",
+      "german": "Ich werfe kurz einen Blick in den Kalender.",
+      "transliteration": "Ich WER-fe kurz ei-nen BLICK in den Kalen-der.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I refill my water bottle now.",
+      "german": "Ich fülle meine Wasserflasche nach.",
+      "transliteration": "Ich FÜL-le MEINE WAS-ser-FLA-sche nach.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I listen to music while getting ready.",
+      "german": "Ich höre Musik, während ich mich fertig mache.",
+      "transliteration": "Ich HÖ-re MU-sik, wähRÄND ich mich FERTIG ma-che.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Can I get it to go?",
+      "german": "Kann ich das bitte zum Mitnehmen haben?",
+      "transliteration": "Kann ich das BITTE zum MitNEHMEN HABEN?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I want it without any cheese.",
+      "german": "Ich hätte es bitte ohne Käse.",
+      "transliteration": "Ich HÄTTE es BITTE ohne KÄ-se.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Do you have lactose-free milk?",
+      "german": "Haben Sie laktosefreie Milch?",
+      "transliteration": "HAben Sie LAK-to-se-freie Milch?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Is there a seafood option?",
+      "german": "Gibt es auch Gerichte mit Fisch oder Meeresfrüchten?",
+      "transliteration": "GIBT es AUCH GE-rich-te mit FISCH oder MEEResfrüchten?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "How spicy is this dish?",
+      "german": "Wie scharf ist dieses Gericht?",
+      "transliteration": "Wie SCHARF ist DIE-ses GE-richt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Can I add mushrooms to my meal?",
+      "german": "Kann ich Pilze dazu bestellen?",
+      "transliteration": "Kann ich PIL-ze DAZU beSTEL-len?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Do you have a kids meal?",
+      "german": "Haben Sie ein Kindergericht?",
+      "transliteration": "HAben Sie ein KIN-der-GE-richt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "How do I check my heart rate?",
+      "german": "Wie kann ich meine Herzfrequenz messen?",
+      "transliteration": "ViE kann ich meine HERZ-freuenz MEssen?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Do you have free weights near here?",
+      "german": "Gibt es in der Nähe Hanteln?",
+      "transliteration": "Gibt es in der NÄhe HAN-teln?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Is it busy at 6 pm?",
+      "german": "Ist es um sechs Uhr abends voll?",
+      "transliteration": "Ist es um SECHS UHR abends VOLL?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Where can I do core exercises?",
+      "german": "Wo kann ich mein Core trainieren?",
+      "transliteration": "WO kann ich mein KOR traiNieren?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I want to learn proper deadlifts.",
+      "german": "Ich möchte das Kreuzheben richtig lernen.",
+      "transliteration": "ich MÖCHte das KREUZ-heben rich-tig LERnen.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Can I borrow a foam roller here?",
+      "german": "Kann ich hier eine Faszienrolle ausleihen?",
+      "transliteration": "Kann ich HIER eine FAZI-en-rol-le AUF-leihen?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Do you offer towel service for classes?",
+      "german": "Gibt es Handtücher für die Kurse?",
+      "transliteration": "gibt es HAND-tü-cher für die KUR-se?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I need this for the client meeting.",
+      "german": "Ich brauche das für das Kundengespräch.",
+      "transliteration": "ik BRUCH-e das fUR das KUNTS-ges-prech",
+      "category": "Work & Office",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Could you book a room for us?",
+      "german": "Kannst du einen Besprechungsraum für uns buchen?",
+      "transliteration": "KANNS-du EI-nen BE-sprech-ungs-raum fYuR uns BUH-kən",
+      "category": "Work & Office",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I’m stuck, can you unblock this?",
+      "german": "Ich komme nicht weiter, kannst du mir helfen?",
+      "transliteration": "ik KOH-me nIcht VAY-ter, KANNst du mir HEl-fən",
+      "category": "Work & Office",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Let’s send a quick status check.",
+      "german": "Lass uns kurz den Status abgleichen.",
+      "transliteration": "LAS uns kurts den STA-tus ab-GLEEK-en",
+      "category": "Work & Office",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Please remind me about this task.",
+      "german": "Bitte erinnere mich an diese Aufgabe.",
+      "transliteration": "BIT-te e-RIN-ne-ree miCH an DISS-ə AUF-gah-be",
+      "category": "Work & Office",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I’m waiting on your feedback.",
+      "german": "Ich warte auf dein Feedback.",
+      "transliteration": "ik VAR-te auf dain FEED-bak",
+      "category": "Work & Office",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Can we discuss budget options today?",
+      "german": "Können wir heute die Budgetoptionen besprechen?",
+      "transliteration": "KON-nen vir HOY-te dee BUH-dget-op-TION-en be-SHpreh-chen",
+      "category": "Work & Office",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I’m anxious about tomorrow’s interview.",
+      "german": "Ich bin unsicher wegen des Vorstellungsgesprächs morgen.",
+      "transliteration": "Ich bin UNSICHER wegen des VorstellungsgeSPRECHS morgen.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "That news made me shock-freeze.",
+      "german": "Die Nachricht hat mich wie gelähmt.",
+      "transliteration": "Die NAChr Richtung hat mich wie geLÄHMT.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I feel content with small progress.",
+      "german": "Ich bin zufrieden, weil es langsam besser wird.",
+      "transliteration": "Ich bin zuFRIEDEN, weil es LANGSAM besser wird.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I’m trying not to panic right now.",
+      "german": "Ich versuche, nicht in Panik zu geraten.",
+      "transliteration": "Ich verSUche, nicht in PAnik zu GEratEN.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I’m warmed by your honest words.",
+      "german": "Ihre ehrlichen Worte haben mich wirklich aufgewärmt.",
+      "transliteration": "IhRE eHRlichen WORTE haben mich wirkLICH aufGErWÄRMT.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I can’t stop thinking about it.",
+      "german": "Ich kann nicht aufhören, daran zu denken.",
+      "transliteration": "Ich kann nicht aufHÖren, daRAN zu DENken.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "I feel proud when I finish on time.",
+      "german": "Ich bin stolz, wenn ich pünktlich fertig bin.",
+      "transliteration": "Ich bin STOLZ, wenn ich PÜNktlich FERTIG bin.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Tell your mind, you’re safe now",
+      "german": "Sag deinem Kopf, du bist jetzt sicher",
+      "transliteration": "Sag deinem KOPF, du bist JEZT siCHer",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Let compliments land, not bounce off",
+      "german": "Lass Komplimente an dir ankommen",
+      "transliteration": "Lass KomPLImente an dir anKOMmen",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Make room for laughter today",
+      "german": "Schaffe Platz für ein bisschen Lachen",
+      "transliteration": "SCHaffe PLATZ für ein bisSchen LAchen",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Give yourself five minutes of rest",
+      "german": "Gönn dir fünf Minuten Pause",
+      "transliteration": "GÖnn dir FÜNF MInuTEN PauSE",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Enjoy the first sip, really taste it",
+      "german": "Genieß den ersten Schluck, spür ihn",
+      "transliteration": "GeniESS den ERSTen SCHLUCK, spür ihn",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Choose calm answers over quick replies",
+      "german": "Antworte ruhig, bevor du dich aufregst",
+      "transliteration": "ANtWORTE RUhig, beVOR du dich AUfregst",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Step outside and watch the light",
+      "german": "Geh raus, und schau dem Licht zu",
+      "transliteration": "Geh RAUS, und SCHAU dem LICHT zu",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T18:47:32.277010"
     }
   ],
-  "last_updated": "2026-12-07T19:54:59.172535"
+  "last_updated": "2026-12-08T18:47:32.277010"
 }
