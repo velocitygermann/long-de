@@ -35729,7 +35729,399 @@
       "transliteration": "Geh RAUS, und SCHAU dem LICHT zu",
       "category": "Happiness",
       "generated_at": "2026-12-08T18:47:32.277010"
+    },
+    {
+      "english": "Let it settle, then decide.",
+      "german": "Lass es sich setzen, dann entscheidest du.",
+      "transliteration": "Lass es sich SETZEN, dann entscheidest du.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Feet grounded, shoulders loose, breathe.",
+      "german": "Füße fest, Schultern locker, atme.",
+      "transliteration": "Füße FEST, Schultern LOCKER, atme.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Check in, not just push on.",
+      "german": "Check kurz ein, nicht nur durchziehen.",
+      "transliteration": "CHECK kurz ein, nicht nur DURCHZIEHEN.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Balance screen time with real light.",
+      "german": "Balanciere Bildschirmzeit mit echtem Tageslicht.",
+      "transliteration": "BALANCIERE Bildschirmzeit mit echtem TagesLICHT.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Keep your day gentle, not perfect.",
+      "german": "Mach den Tag sanft, nicht perfekt.",
+      "transliteration": "Mach den Tag SANFT, nicht PERFEKT.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Slow glance away from the screen.",
+      "german": "Schau kurz weg vom Bildschirm, ganz langsam.",
+      "transliteration": "SCHAU kurz weg vom Bildschirm, ganz LANGSAM.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Balance intensity with small, steady steps.",
+      "german": "Halte die Intensität hoch, aber in kleinen Schritten.",
+      "transliteration": "HALTE die INTENSITÄT hoch, aber in kleinen SCHRITTEN.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "What are your opening hours today?",
+      "german": "Wann habt ihr heute geöffnet?",
+      "transliteration": "Wann HABET ihr HEUTE GEÖFFNET?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Where can I find the reduced section?",
+      "german": "Wo finde ich die Rabatt-Ecke?",
+      "transliteration": "Wo FINde ich die RABATT-Ecke?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Do you have price reductions on bread?",
+      "german": "Gibt es Rabatte auf Brot?",
+      "transliteration": "GIBT es RABATTE auf BROT?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Is this price valid for everyone?",
+      "german": "Gilt dieser Preis für alle?",
+      "transliteration": "Gilt DIEser PREIS für ALLE?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Do you offer a warranty for electronics?",
+      "german": "Bietet ihr eine Garantie für Elektronik?",
+      "transliteration": "BIEtet ihr eine GA-RAN-tie für E-lektronik?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Is there a minimum purchase amount?",
+      "german": "Gibt es einen Mindestbestellwert?",
+      "transliteration": "GIBT es einen MINdestbestellWERT?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Do you have multibuys for this item?",
+      "german": "Gibt es bei dem Artikel Aktionen mit mehreren?",
+      "transliteration": "GIBT es bei dem ARTIkel AKtio-nen mit MEHREREN?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "What bakery treats are fresh right now?",
+      "german": "Welche Backwaren sind gerade frisch?",
+      "transliteration": "Wel-che BACK-wa-ren sind GE-ra-de frisch?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Do you have a decaf coffee today?",
+      "german": "Haben Sie heute auch koffeinfreien Kaffee?",
+      "transliteration": "HA-ben Sie heu-te AUCH koffe-in-frei-en KAF-fee?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Is the bread made in-house?",
+      "german": "Wird das Brot bei Ihnen selbst gemacht?",
+      "transliteration": "WIRD das BROT bei Ih-nen SELBST ge-macht?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Can I try your chocolate cake slice?",
+      "german": "Darf ich ein Stück Schokoladenkuchen probieren?",
+      "transliteration": "Darf ich ein STÜCK Scho-ko-la-den-KU-chen pro-bie-ren?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Do you have something cinnamon-free?",
+      "german": "Haben Sie etwas ohne Zimt?",
+      "transliteration": "HA-ben Sie ET-was OH-ne ZIMT?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "What’s your quickest breakfast option?",
+      "german": "Was ist bei Ihnen das schnellste Frühstück?",
+      "transliteration": "Was ist bei Ih-nen das SCHNELL-ste FRÜH-stück?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Could I get a croissant with jam?",
+      "german": "Kann ich ein Croissant mit Marmelade haben?",
+      "transliteration": "Kann ich ein CROIS-sant mit mar-ME-la-de HA-ben?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Name it, then let it pass.",
+      "german": "Benenn es, dann lass es weiterziehen.",
+      "transliteration": "BENENN es, dann LASS es WEITERZIEHEN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Keep your promises, then be human.",
+      "german": "Halte dich an deine Pläne, und sei trotzdem freundlich mit dir.",
+      "transliteration": "HALTE dich an DEINE PLÄNE, und SEI TROTZDEM FREUNDLICH MIT dir.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Choose a calmer pace for tonight.",
+      "german": "Wähle heute Abend einen ruhigeren Rhythmus.",
+      "transliteration": "WÄHLE HEUTE ABEND einen RUHIGEREN RHYTHMUS.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Ask for help, you deserve it.",
+      "german": "Frag um Hilfe, du verdienst das.",
+      "transliteration": "FRAG UM HILFE, du VERDIENST das.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Turn conflict into a kind conversation.",
+      "german": "Mach aus Konflikten ein freundliches Gespräch.",
+      "transliteration": "MACH AU S KONFLIKTEN ein FREUNDLICHES GESPRÄCH.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Tell yourself, I am learning.",
+      "german": "Sag dir, ich lerne gerade.",
+      "transliteration": "SAG dir, ICH LERNE GERADE.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Let your home feel safe and light.",
+      "german": "Mach dein Zuhause leichter, eine Ecke nach der anderen.",
+      "transliteration": "MACH DEIN ZUHAUSE LEICHTER, eine ECKE NACH der ANDEREN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Can we trade playlists sometime?",
+      "german": "Können wir irgendwann unsere Playlists tauschen?",
+      "transliteration": "KÖNnen wir ICHtWANN unSere PLAYlists TAuSchen?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I love flirting with you, quietly.",
+      "german": "Ich liebe es, mit dir ganz leise zu flirten.",
+      "transliteration": "ICH LIEbe es, mit dir GANZ leIse zu FLIRTEN.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Do you want to grab tacos later?",
+      "german": "Willst du später noch Tacos essen gehen?",
+      "transliteration": "WILLST du SPÄter noch TAKos ESsen GEHEn?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "We should watch the stars together.",
+      "german": "Wir sollten zusammen die Sterne anschauen.",
+      "transliteration": "WIR SOLlten ZUSAmmen die STERne anSCHAUen.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I’m free after 8, if you are.",
+      "german": "Ich bin nach acht frei, wenn du auch Zeit hast.",
+      "transliteration": "ICH bin NACH acht FREI, WENN du AUCH ZEIT hast.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Tell me what you’re craving right now.",
+      "german": "Sag mir, wonach dir gerade der Sinn steht.",
+      "transliteration": "SAG mir, WOnach dir GERAde der SINN steht.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Can I steal you for a date?",
+      "german": "Darf ich dich für ein Date kurz abholen?",
+      "transliteration": "DARF ich dich für ein DAte KURZ abHOlen?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Hope, even on bad days.",
+      "german": "Hoffnung, auch an schlechten Tagen.",
+      "transliteration": "Hoffnung, auch an SCHLECHTEN Tagen.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I can hope and still rest.",
+      "german": "Ich kann Hoffnung haben und trotzdem ruhen.",
+      "transliteration": "Ich kann HOFFNUNG haben und TROTZDEM ruhen.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I message, then I release outcomes.",
+      "german": "Ich schreibe, und dann lasse ich das Ergebnis los.",
+      "transliteration": "Ich SCHREIBE, und dann LASSE ich das ERGEBNIS los.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Today, I choose one hopeful thing.",
+      "german": "Heute wähle ich eine hoffnungsvolle Sache.",
+      "transliteration": "HEUTE wähle ich eine hoffnungsVOLLE Sache.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Hope grows when I act gently.",
+      "german": "Hoffnung wächst, wenn ich sanft handle.",
+      "transliteration": "Hoffnung WÄCHST, wenn ich SAnft handle.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I wait, but I don’t freeze.",
+      "german": "Ich warte, aber ich erstarre nicht.",
+      "transliteration": "Ich WARTE, aber ich ERSTARRE nicht.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Hope whispers, and I listen.",
+      "german": "Hoffnung flüstert, und ich höre hin.",
+      "transliteration": "Hoffnung FLÜSTERT, und ich HÖRE hin.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Let’s set a clear deadline.",
+      "german": "Lasst uns eine klare Frist festlegen.",
+      "transliteration": "LASS-t uns eine KLA-RE FRIST FEST-legen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I’ll send options by tonight.",
+      "german": "Ich schicke dir bis heute Abend ein paar Optionen.",
+      "transliteration": "ICH SCHIC-ke dir bis HEU-te AB-end ein PAAR OP-TSIO-nen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Do we need a backup plan?",
+      "german": "Brauchen wir wirklich einen Plan B, falls etwas schiefgeht?",
+      "transliteration": "BRAU-chen wir WIRK-lich ei-nen PLAN be, falls ET-was schief-GEHT?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Let’s book it as soon as possible.",
+      "german": "Wir sollten es so früh wie möglich buchen.",
+      "transliteration": "wir SÖL-lten es so FRÜH wie MÖG-lich BU-chen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "Can you confirm the meeting time?",
+      "german": "Kannst du die Uhrzeit bitte noch mal bestätigen?",
+      "transliteration": "KANNst du die UHR-zeit BIT-te noch mal BE-STÄTI-gen?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I want to check costs first.",
+      "german": "Ich möchte die Kosten zuerst prüfen.",
+      "transliteration": "ICH MÖCH-te die KOS-ten ZUERST PRÜF-en.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "We should decide on the venue.",
+      "german": "Wir sollten uns auf den Ort einigen.",
+      "transliteration": "wir SÖL-lten uns AUF den ORT EINi-gen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I go to open-mic nights.",
+      "german": "Ich gehe zu Open-Mic-Abenden.",
+      "transliteration": "ikh geh-eh TSOO OOPEN-MIK-abenden",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I teach myself basic origami.",
+      "german": "Ich lerne einfache Origami-Schritte.",
+      "transliteration": "ikh LER-ne ein-FAH-khe ORI-gah-mi SHRI-te",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I play with Lego, surprisingly calming.",
+      "german": "Ich bau mit Lego, das ist richtig beruhigend.",
+      "transliteration": "ikh bow AU b mit LEGO, das ist RICHT-ig beru-hi-gend",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I listen to audiobooks while cleaning.",
+      "german": "Beim Putzen höre ich Hörbücher.",
+      "transliteration": "beim POOT-sen HÖ-re ikh HÖR-bü-kher",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I try street food and rate it.",
+      "german": "Ich probiere Streetfood und bewerte es.",
+      "transliteration": "ikh PRO-beer EE STREET-fud und BE-wert-eh es",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I dance in my kitchen for fun.",
+      "german": "Ich tanze einfach in meiner Küche.",
+      "transliteration": "ikh TAN-tsə EINF-ach in MEY-ner KUH-che",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I practice German with chat partners.",
+      "german": "Ich übe Deutsch mit Sprachpartnern online.",
+      "transliteration": "ikh ÜE-beh DEUTSCH mit SHPRAHK-part-nern ON-lin",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T21:23:36.994099"
     }
   ],
-  "last_updated": "2026-12-08T18:47:32.277010"
+  "last_updated": "2026-12-09T21:23:36.994099"
 }
