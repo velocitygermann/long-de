@@ -999,7 +999,39 @@
     {
       "category": "Hobbies & Free Time",
       "date": "2026-12-09"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-09T21:23:37.017405"
+  "last_updated": "2026-12-10T23:04:22.258026"
 }

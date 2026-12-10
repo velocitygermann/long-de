@@ -36121,7 +36121,399 @@
       "transliteration": "ikh ÜE-beh DEUTSCH mit SHPRAHK-part-nern ON-lin",
       "category": "Hobbies & Free Time",
       "generated_at": "2026-12-09T21:23:36.994099"
+    },
+    {
+      "english": "I m straight up, I m confused",
+      "german": "Ich sag s dir ganz ehrlich, ich bin verwirrt.",
+      "transliteration": "Ich sag s dir GANZ ehrlich, ich bin verWIRRT.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Chill, it s not that serious",
+      "german": "Ey, chill mal, das ist nicht so wild.",
+      "transliteration": "Ey, CHILL mal, das ist nicht so WILD.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Let me handle it, for real",
+      "german": "Ich kümmer mich drum, ganz ehrlich.",
+      "transliteration": "ich KÜMMER mich DRUM, ganz EHResch.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I m lowkey impressed, not gonna lie",
+      "german": "Ich bin irgendwie echt beeindruckt, muss ich sagen.",
+      "transliteration": "ich bin irgendWIE echt beEINDruckt, MUSS ich SAGen.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "That s a pass for me, today",
+      "german": "Das ist für mich heute ein No-Go.",
+      "transliteration": "das ist für mich HEUTE ein no-go.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "We ll see, no pressure",
+      "german": "Mal schauen, ohne Druck.",
+      "transliteration": "mal SCHAUen, ohne DRUCK.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Why you acting like that?",
+      "german": "Warum tust du so, als wär nichts?",
+      "transliteration": "WARUM tuSt du SO, als wär NICHTS?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Is there a safe in the room?",
+      "german": "Gibt es einen Safe im Zimmer?",
+      "transliteration": "Gibt es EINen SAFe im ZIMmer?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Can I book a room now?",
+      "german": "Kann ich jetzt ein Zimmer buchen?",
+      "transliteration": "Kann ich JETZT ein ZIMmer buCHEN?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Do you accept credit cards here?",
+      "german": "Akzeptieren Sie hier Kreditkarten?",
+      "transliteration": "AKZepTIEren Sie HIER KReDITkarTen?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "How do I pay for parking?",
+      "german": "Wie bezahle ich hier fürs Parken?",
+      "transliteration": "Wie beZAHle ich HIER fürs PARken?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Is late check-in possible tonight?",
+      "german": "Ist heute Abend ein später Check-in möglich?",
+      "transliteration": "Ist heuTE ABend ein SPÄter CHECK-in MÖGlich?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Can I change my room, please?",
+      "german": "Kann ich mein Zimmer bitte wechseln?",
+      "transliteration": "Kann ich mein ZIMmer BITte WECHseln?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Is the Wi-Fi free for guests?",
+      "german": "Ist das WLAN für Gäste kostenlos?",
+      "transliteration": "Ist das WLAN für GÄS-te KOStenLOS?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I have sudden shortness of breath",
+      "german": "Ich habe plötzlich starke Atemnot.",
+      "transliteration": "ich HABE plötzliche STARKE Atem-not",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "My skin is itchy all over",
+      "german": "Meine Haut juckt überall.",
+      "transliteration": "MEINE Haut JUcKt ÜBERALL",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Do you know where the pharmacy is?",
+      "german": "Weißt du, wo die Apotheke ist?",
+      "transliteration": "wEIST du, WO die apOTHEke ist",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Please check my blood pressure",
+      "german": "Können Sie bitte meinen Blutdruck messen?",
+      "transliteration": "kÖnnen sie BItte MEINEN BLUTdruck MESsen",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "My throat feels swollen and tight",
+      "german": "Mein Hals fühlt sich geschwollen an.",
+      "transliteration": "meIn HALS FÜHLT sich geschWOLlen an",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I took medicine, but it didn't help",
+      "german": "Ich habe das Medikament genommen, aber es hilft nicht.",
+      "transliteration": "ich HAbE das MEdiKament GENOMmen, aber es HILFT nicht",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Can I lie down here for a minute?",
+      "german": "Kann ich mich hier kurz hinlegen?",
+      "transliteration": "kANN ich mich HIER kurz hINlegen",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I can be firm and friendly.",
+      "german": "Ich kann bestimmt sein und trotzdem freundlich.",
+      "transliteration": "ikh KANN bEHstimT sein UND TROTZdem FREUNdlich.",
+      "category": "Strength",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I stay calm under pressure.",
+      "german": "Ich bleibe ruhig unter Druck.",
+      "transliteration": "ikh BLEIbe RUHig UNter D RUCK.",
+      "category": "Strength",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I own my choices, fully.",
+      "german": "Ich stehe zu meinen Entscheidungen.",
+      "transliteration": "ikh STEH e zu MEINen ENtscheiDUNgen.",
+      "category": "Strength",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I speak up before it builds.",
+      "german": "Ich spreche rechtzeitig, bevor es wächst.",
+      "transliteration": "ikh SPRE-che RECHTzei-tig, beVOR es WÄCHST.",
+      "category": "Strength",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I do the next right thing.",
+      "german": "Ich mache einfach den nächsten richtigen Schritt.",
+      "transliteration": "ikh MA-kh e EINfach den NÄCHsten RICHTigen SHritt.",
+      "category": "Strength",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "No drama, just direct effort.",
+      "german": "Weniger Drama, mehr klare Handlung.",
+      "transliteration": "VENiger DRARma, mehr KLAR e HAndlung.",
+      "category": "Strength",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I let my body lead today.",
+      "german": "Heute lasse ich meinen Körper führen.",
+      "transliteration": "HEUte LASse ikh MEINen KÖRper FÜHren.",
+      "category": "Strength",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Thank you for showing up for me",
+      "german": "Danke, dass du für mich da warst.",
+      "transliteration": "Danke, dass du FÜR mich da WARST.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I’m grateful you took my feelings seriously",
+      "german": "Danke, dass du meine Gefühle ernst genommen hast.",
+      "transliteration": "Danke, dass du MEINE GEFÜHLE ERNST genomMEN hast.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Thanks for helping me feel less alone",
+      "german": "Danke, dass du mir das Gefühl gegeben hast, nicht allein zu sein.",
+      "transliteration": "Danke, dass du MIR das GEFÜHL geGEBEN hast, nicht ALLEIN zu sein.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I appreciate your kindness, it really landed",
+      "german": "Ich schätze deine Freundlichkeit, die hat wirklich getroffen.",
+      "transliteration": "ICH schätze DEINE FREUNDlichKEIT, die hat WIRKlich getrofFen.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Thanks for being so reliable",
+      "german": "Danke, dass du so verlässlich bist.",
+      "transliteration": "Danke, dass du so VERLÄSSlich bist.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I’m thankful for your clear direction",
+      "german": "Danke, dass du mir so klare Richtung gegeben hast.",
+      "transliteration": "DANKE, dass du MIR so KLARE RICHtung geGEBEN hast.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Thanks for keeping it calm and kind",
+      "german": "Danke, dass du es ruhig und freundlich gehalten hast.",
+      "transliteration": "Danke, dass du es RUHIG und FREUNDlich geHALTEN hast.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Relax your tongue, let it rest.",
+      "german": "Entspanne deine Zunge, lass sie ruhen.",
+      "transliteration": "ent-SPAN-ne dei-ne ZUN-ge, lass sie RU-hen",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Feel your breath move through nostrils.",
+      "german": "Spüre, wie der Atem durch die Nasenlöcher geht.",
+      "transliteration": "SPÜ-re, wie der A-tem DURCH die NA-seN-LÖ-cher geht",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Unnoticed tension, I welcome you gently.",
+      "german": "Unbemerkte Spannung, ich heiße dich willkommen, ganz sanft.",
+      "transliteration": "un-be-MERK-te SPAN-nung, ich HEIS-se dich WILL-kom-men, ganz SANFT",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Soften your belly, even for one minute.",
+      "german": "Lass deinen Bauch weich werden, nur für eine Minute.",
+      "transliteration": "lass dei-nen BAUCH weich wer-den, nur FÜR ei-ne MI-nu-te",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Let your jaw unclench, then smile.",
+      "german": "Entspanne den Kiefer, dann lass ein Lächeln zu.",
+      "transliteration": "ent-SPAN-ne den KIE-fer, dann lass ein LÄ-cheln zu",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Observe what you hear, without judging.",
+      "german": "Beobachte, was du hörst, ohne es zu bewerten.",
+      "transliteration": "be-OBAch-te, WAS du HÖRST, OH-ne es zu be-WER-ten",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Notice your screen glare, adjust if needed.",
+      "german": "Spür den Blick ins Display, und richte ihn behutsam aus.",
+      "transliteration": "spür den BLICK ins dis-PLAY, UND rich-te ihn BE-Hutsam aus",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "How do I transfer to tram?",
+      "german": "Wie wechsle ich hier auf die Straßenbahn?",
+      "transliteration": "VIE Vechsle ich HIER auf die STRASSENbahn",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Is there a discounted senior ticket?",
+      "german": "Gibt es hier eine Ermäßigung für Senioren?",
+      "transliteration": "GIBT es HIER eine ERMÄSSigung für SENIOren",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Do I need a ticket for kids?",
+      "german": "Brauche ich für Kinder auch eine Fahrkarte?",
+      "transliteration": "BRAUche ich für KINder auch EINE fahrKARte",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Can I pay contactless on board?",
+      "german": "Kann man im Bus kontaktlos bezahlen?",
+      "transliteration": "KANN man im BUS KONTAKTLOS BEZAHLEN",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Does this line run all day?",
+      "german": "Fährt diese Linie den ganzen Tag?",
+      "transliteration": "FÄHRT diese LINIE den GANzen TAG",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "What time does the last tram arrive?",
+      "german": "Wann kommt die letzte Straßenbahn an?",
+      "transliteration": "WANN KOMMT die LETZTE STRASSENbahn AN",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Is there a direct connection to Hauptbahnhof?",
+      "german": "Gibt es eine direkte Verbindung zum Hauptbahnhof?",
+      "transliteration": "GIBT es eiNE DIREKte VERbinDUNG zum HAUPTbahnhof",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "How do I get to the station?",
+      "german": "Wie komme ich zum Bahnhof, bitte?",
+      "transliteration": "Vee KOM-me ich zum BA-hnhof BIT-te?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Is there a pharmacy around here?",
+      "german": "Gibt es hier in der Nähe eine Apotheke?",
+      "transliteration": "Gibt es hier in der NÄ-he ai-ne AP-o-the-ke?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Which direction is the library?",
+      "german": "In welche Richtung ist die Bibliothek?",
+      "transliteration": "In WEL-che RICH-tung ist die BIB-lee-ot-HEK?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Can you direct me to the hospital?",
+      "german": "Können Sie mich ins Krankenhaus weisen?",
+      "transliteration": "KÖN-nen zee mich ins Kran-ken-HAUS weisen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I need to find the post office.",
+      "german": "Ich suche das Postamt, können Sie helfen?",
+      "transliteration": "Ish SHU-che das POST-amt, KÖN-nen zee HEL-fen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Do I walk under the bridge here?",
+      "german": "Muss ich hier unter der Brücke durchgehen?",
+      "transliteration": "MUSS ish hier UN-ter der BRÜCK-e durch-GEH-en?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "Which stop is closest to City Hall?",
+      "german": "Welche Haltestelle ist am nächsten am Rathaus?",
+      "transliteration": "VEL-che HAL-te-stel-le ist am NÄ-chsten am RAT-haus?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-10T23:04:22.232809"
     }
   ],
-  "last_updated": "2026-12-09T21:23:36.994099"
+  "last_updated": "2026-12-10T23:04:22.232809"
 }
