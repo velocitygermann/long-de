@@ -36513,7 +36513,399 @@
       "transliteration": "VEL-che HAL-te-stel-le ist am NÄ-chsten am RAT-haus?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-10T23:04:22.232809"
+    },
+    {
+      "english": "I ship one useful thing today.",
+      "german": "Ich liefere heute eine hilfreiche Sache.",
+      "transliteration": "ich LIE-fer-e HEUTE ei-ne HILF-rei-che sa-che",
+      "category": "Success",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I practice, then I get feedback.",
+      "german": "Ich übe, dann hole ich Feedback ein.",
+      "transliteration": "ich Ü-be, dann HO-le ich FEED-back EIN",
+      "category": "Success",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Clarity beats chaos, I simplify now.",
+      "german": "Klarheit schlägt Chaos, ich mache es einfacher.",
+      "transliteration": "Klar-heit SCHLÄGT cha-os, ich ma-che es EIN-fa-cher",
+      "category": "Success",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I turn deadlines into steady progress.",
+      "german": "Ich mache aus Deadlines stetigen Fortschritt.",
+      "transliteration": "ich MA-che aUS DE-ed-lains STE-ti-gen FORT-schritt",
+      "category": "Success",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Today I start with the next action.",
+      "german": "Heute beginne ich mit der nächsten Handlung.",
+      "transliteration": "HEU-te be-GIN-ne ich mit der NÄCH-sten HAND-lung",
+      "category": "Success",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I say yes to what matters most.",
+      "german": "Ich sage Ja zu dem, was wirklich zählt.",
+      "transliteration": "ich SA-ge JAA zu dem, WAS wirk-lich ZÄHLT",
+      "category": "Success",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I keep my promises, even small ones.",
+      "german": "Ich halte meine Versprechen, auch die kleinen.",
+      "transliteration": "ich HAL-te MEI-ne ver-spRE-chen, AUCH die KLEi-nen",
+      "category": "Success",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I want to make progress, not perfect.",
+      "german": "Ich will Fortschritt, nicht Perfektion.",
+      "transliteration": "ikh vilt FORT-schritt, nicht PER-FEK-tsi-ON.",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I pick a task and just begin.",
+      "german": "Ich wähle eine Aufgabe und lege los.",
+      "transliteration": "ikh VÄH-le ei-ne AUF-ga-be und LEH-ge los.",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Today I learn one useful sentence.",
+      "german": "Heute lerne ich einen nützlichen Satz.",
+      "transliteration": "HOY-te LER-ne ikh ei-nen NÜTZ-li-chen ZATS.",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Small steps count, even on weekends.",
+      "german": "Kleine Schritte zählen auch am Wochenende.",
+      "transliteration": "KLEi-ne SHRIH-te zäh-len AUCH am WOH-chen-EN-de.",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I practice between meetings, no big plan.",
+      "german": "Ich übe zwischen Meetings, ohne großen Plan.",
+      "transliteration": "ikh YOO-be ZWI-schen MEET-ingz, OH-ne GROH-sen plan.",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I keep a list of words I need.",
+      "german": "Ich führe eine Liste mit Wörtern, die ich brauche.",
+      "transliteration": "ikh FÜH-re ei-ne LIS-te mit WER-torn, di-eh ikh BRAU-che.",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "When I feel lost, I simplify.",
+      "german": "Wenn ich mich verliere, mache ich es einfacher.",
+      "transliteration": "VENn ikh mich fer-LI-eh-re, ma-khe ikh es EIN-fach-er.",
+      "category": "Motivation",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I’ll do bath, you read.",
+      "german": "Ich übernehme das Bad, du liest vor.",
+      "transliteration": "ihh ÜBERNEHME das Bad, du LIEST vor",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Can we have a family movie night?",
+      "german": "Können wir heute einen Familienfilm machen?",
+      "transliteration": "KÖnnen wir HEUTE einen FAMilienfilm machen",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Let’s air out the rooms, please.",
+      "german": "Lass uns die Räume lüften, bitte.",
+      "transliteration": "lass uns die RÄUme LÜFTEN, BITte",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Trash first, then we relax.",
+      "german": "Erst der Müll, dann entspannen wir.",
+      "transliteration": "ERST der MÜLL, dann entSPANNen wir",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I’m making tea, want some?",
+      "german": "Ich mache Tee, möchtest du auch einen?",
+      "transliteration": "ich maCHE TEe, MÖCHtest du AUCH eiNen",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Your socks are on the chair.",
+      "german": "Deine Socken liegen auf dem Stuhl.",
+      "transliteration": "DEINE SOCKen lieGEN auf dem STUHL",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Can we set one ground rule?",
+      "german": "Können wir eine gemeinsame Regel festlegen?",
+      "transliteration": "KÖnnen wir eiNE geMEINsame REGel FEStleGEN",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I take one bold breath in German.",
+      "german": "Ich atme einmal mutig auf, auf Deutsch.",
+      "transliteration": "ich AT-me ein-mal mu-tig AUF, AUF deutsch",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "My courage grows when I speak anyway.",
+      "german": "Mein Mut wächst, wenn ich trotzdem spreche.",
+      "transliteration": "mein MUT WÄCHST, wenn ich TROTZdem SPRE-che",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Today I ask, even if I stumble.",
+      "german": "Heute frage ich, auch wenn ich stolpere.",
+      "transliteration": "HEU-te FRA-ge ich, AUCH wenn ich stol-per-e",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Kind feedback inspires my next sentence.",
+      "german": "Freundliches Feedback inspiriert meinen nächsten Satz.",
+      "transliteration": "FREUND-li-ches FEED-back in-spi-Ri-ert MEI-nen NÄCHs-ten SATZ",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I greet first, then let joy lead.",
+      "german": "Ich grüße zuerst, dann darf die Freude führen.",
+      "transliteration": "ich GRÜ-ße zu-erst, dann DARF die FREU-de FÜH-ren",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I practice with strangers, safely and calmly.",
+      "german": "Ich übe mit Fremden, ganz ruhig und sicher.",
+      "transliteration": "ich Ü-be mit FREMD-en, ganz RU-hig und SI-cher",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "One small compliment can change my mood.",
+      "german": "Ein kleines Kompliment kann meine Stimmung ändern.",
+      "transliteration": "EIN KLEI-nes KOMP-li-ment kann MEI-ne STIMM-ung ÄN-dern",
+      "category": "Inspiration",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I breathe in, I exhale slower.",
+      "german": "Ich atme ein, und ich atme langsamer aus.",
+      "transliteration": "Ich ATme EIN, und ich atME langSAMer AUS.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I choose one small step forward.",
+      "german": "Ich wähle einen kleinen Schritt nach vorn.",
+      "transliteration": "Ich WÄHle eiNen KLeinen SCHRITT nach VORN.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "In this pause, I listen deeper.",
+      "german": "In dieser Pause höre ich genauer hin.",
+      "transliteration": "In DIeser PAuse HÖre ich GENAuer hin.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I untangle my mind, gently.",
+      "german": "Ich löse meinen Kopf, ganz sanft.",
+      "transliteration": "Ich LÖse meiNen KOPF, ganz SANFT.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "My body leads, not my worries.",
+      "german": "Mein Körper führt, nicht meine Sorgen.",
+      "transliteration": "MEin KÖrper FÜHRT, nicht MEinE SORgen.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I soften, without losing my boundaries.",
+      "german": "Ich werde weicher, ohne meine Grenzen zu verlieren.",
+      "transliteration": "Ich WERde WEiher, OHne meiNE GRENzen zu VERlieRen.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I let feelings be, not instructions.",
+      "german": "Ich lasse Gefühle da sein, als wären es keine Befehle.",
+      "transliteration": "Ich LASse GEfÜhle da sein, als WÄRen es KEIne BEFehle.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Hi, I’m happy to see you.",
+      "german": "Hey, ich freue mich, dich zu sehen.",
+      "transliteration": "Hey, ich FREU mich, dich zu SEE-en.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Thanks for reaching out, it means a lot.",
+      "german": "Danke, dass du dich meldest, das bedeutet mir viel.",
+      "transliteration": "DA nke, dass du dich MEL dest, das be deu tet mir VIEL.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Before we start, how do you feel?",
+      "german": "Bevor wir starten, wie geht es dir gerade?",
+      "transliteration": "BE-VOR wir STAR-ten, wie geht es dir GE-RA-de?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I don’t bite, promise, I’m friendly.",
+      "german": "Ich beiße nicht, versprochen, ich bin freundlich.",
+      "transliteration": "Ich BIE-ße nicht, ver-SPRO-chen, ich BIN FREUND-lich.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "What brought you in from the cold?",
+      "german": "Was hat dich heute hergebracht, trotz des Wetters?",
+      "transliteration": "Was hat dich HEU-te her- GE-bracht, TROTZ des WE-terS?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Let’s keep it light, what do you enjoy?",
+      "german": "Lass uns locker bleiben, was macht dir Spaß?",
+      "transliteration": "LASS uns LOO-ker Blei-ben, WAS macht dir SPASS?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Quick question, what’s your role here?",
+      "german": "Kurze Frage, was ist deine Rolle hier?",
+      "transliteration": "KUR-ze FRA-ge, WAS ist dei-ne RO-le hier?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Can we reschedule this call?",
+      "german": "Können wir den Anruf verschieben, bitte?",
+      "transliteration": "KÖnnen wir den ANruf VERSCHIEben, BITte?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I can't talk right now, sorry.",
+      "german": "Ich kann gerade nicht sprechen, tut mir leid.",
+      "transliteration": "ICH kann GERAde nicht SPREchen, TUT mir LEID.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "What time will you call me?",
+      "german": "Um wie viel Uhr rufst du mich an?",
+      "transliteration": "UM wie VIEL UHR RUFST du MICH an?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Please call when you are free.",
+      "german": "Ruf mich bitte an, wenn du Zeit hast.",
+      "transliteration": "RUF mich BITte an, WENN du ZEIT hast.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "I didn't see your last message.",
+      "german": "Ich habe deine letzte Nachricht nicht gesehen.",
+      "transliteration": "ICH habe DEINE LETZte NACHricht nicht GESEHEN.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Should I call or write instead?",
+      "german": "Soll ich anrufen oder lieber schreiben?",
+      "transliteration": "SOLL ich ANrufen oder LIEber SCHREiben?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Do you have my number saved?",
+      "german": "Hast du meine Nummer schon gespeichert?",
+      "transliteration": "HAST du MEINE NUMmer schon GESPEICHert?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "How do you celebrate that here?",
+      "german": "Wie feiert man das hier?",
+      "transliteration": "vi feiert man das hier",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "What happens first at the event?",
+      "german": "Was passiert als Erstes bei euch?",
+      "transliteration": "was passiert als ERSTes bei euch",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Is there a customary greeting?",
+      "german": "Gibt es eine feste Begrüßung?",
+      "transliteration": "gibt es eine FESTE BEgruessung",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Do people bring flowers or candles?",
+      "german": "Bringt man hier Blumen oder Kerzen mit?",
+      "transliteration": "bringt man hier BLUmen oder KERzen mit",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Should I take my shoes off indoors?",
+      "german": "Soll ich drinnen die Schuhe ausziehen?",
+      "transliteration": "soll ich DRINnen die SCHUHE ausziehen",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Do you eat together, or separately?",
+      "german": "Macht ihr das gemeinsam beim Essen?",
+      "transliteration": "macht ihr das GEmeinsam beim ESsen",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T23:44:01.221500"
+    },
+    {
+      "english": "Is there a traditional drink I can try?",
+      "german": "Gibt es ein traditionelles Getränk zum Probieren?",
+      "transliteration": "gibt es ein traditioNELles GEtraenk zum proBIERen",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-11T23:44:01.221500"
     }
   ],
-  "last_updated": "2026-12-10T23:04:22.232809"
+  "last_updated": "2026-12-11T23:44:01.221500"
 }
