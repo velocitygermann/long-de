@@ -37297,7 +37297,399 @@
       "transliteration": "ich LASse MÜhe SPREchen, BEvor ERgebNISse KOMmen",
       "category": "Growth",
       "generated_at": "2026-12-12T22:27:53.978392"
+    },
+    {
+      "english": "Where is the nearest restroom, please?",
+      "german": "Wo ist die nächste Toilette, bitte?",
+      "transliteration": "wo IST die NÄCHSTE toi-LET-te, BIT-te?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I have an aisle seat, right?",
+      "german": "Ich habe einen Sitz am Gang, oder?",
+      "transliteration": "ich HAbe EInen SITZ am GANG, ODer?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Can I get priority boarding, please?",
+      "german": "Kann ich bitte Priority Boarding bekommen?",
+      "transliteration": "kann ich BIT-te Pri-O-ri-ty BORD-ing BEkom-men?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Is there a place to sit nearby?",
+      "german": "Gibt es hier in der Nähe einen Sitzplatz?",
+      "transliteration": "gibt es HIER in der NÄhe EINen SITZ-plATZ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "How late can check-in be?",
+      "german": "Bis wann ist der Check-in möglich?",
+      "transliteration": "bis WANN ist der CHECK-in MÖG-lich?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Do you scan my passport now?",
+      "german": "Scannen Sie jetzt meinen Pass?",
+      "transliteration": "SCAN-nen Sie JETZT mei-nen PASS?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I need to buy a new charger.",
+      "german": "Ich muss ein neues Ladegerät kaufen.",
+      "transliteration": "ich MUSS ein NOY-es LA-de-GErät KAU-fen",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I forgive you, really, let’s heal",
+      "german": "Ich verzeihe dir wirklich, lass uns heilen.",
+      "transliteration": "ich verZEIHE dir WIRKlich, lass uns HEILen",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Let it go, I’m not holding back",
+      "german": "Lass uns das loslassen, ich halte nichts mehr fest.",
+      "transliteration": "lass uns das losLASSen, ich HALte nichts mehr FEST",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I accept what happened, and move on",
+      "german": "Ich akzeptiere, was passiert ist, und gehe weiter.",
+      "transliteration": "ich akZEPTiere, WAS pasSIERT ist, und GEHE weiTER",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Your apology helps, thank you",
+      "german": "Deine Entschuldigung hilft mir, danke dir.",
+      "transliteration": "DEIne ENTschuldigung HILFT mir, DANKE dir",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "You can come closer again, slowly",
+      "german": "Du darfst wieder näherkommen, ganz langsam.",
+      "transliteration": "du DARFST wieDER NÄHERkommeN, GANZ langsam",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I’m choosing trust over suspicion today",
+      "german": "Ich entscheide mich heute für Vertrauen statt Misstrauen.",
+      "transliteration": "ich ENTscheide mich HEUte für VERtrauen STATT MISStRauen",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Let’s make things right, together",
+      "german": "Lass uns das gemeinsam wieder in Ordnung bringen.",
+      "transliteration": "lass uns das geMEINsam wieDER in ORDNUNG BRINgen",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "You understand me without explaining.",
+      "german": "Du verstehst mich, ohne dass ich was erklären muss.",
+      "transliteration": "du VERSTEHST mich, OHNE dass ich was erKLÄREN MUSS",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "We can be awkward, still okay.",
+      "german": "Wir dürfen auch mal peinlich sein, und es ist trotzdem gut.",
+      "transliteration": "wir DÜRFEN auch mal PEINLICH sein, und es IST trotzdem gut",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Your texts make my day brighter.",
+      "german": "Deine Nachrichten machen meinen Tag heller.",
+      "transliteration": "dei­ne NAchrichten maCHEN meinen TAG helLER",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Thanks for choosing my side.",
+      "german": "Danke, dass du immer auf meiner Seite stehst.",
+      "transliteration": "danKE, dass du imMER auf meiNER SEITE stehst",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "You make time feel worth it.",
+      "german": "Mit dir fühlt sich Zeit immer sinnvoll an.",
+      "transliteration": "mit DIR fühlt sich ZEIT imMER SINNVOLL an",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "You call, not just text.",
+      "german": "Du meldest dich auch mal mit einem Anruf, nicht nur per Nachricht.",
+      "transliteration": "du MELDEST dich AUCH mal mit eiNEM A nRUF, nicht nur per NAchricht",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "We celebrate each other’s courage.",
+      "german": "Wir feiern deinen Mut, auch wenn’s klein anfängt.",
+      "transliteration": "wir FEIern deinen MUT, auch wenn’s KLEIN anFÄNGT",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "It’s a beautiful morning, isn’t it?",
+      "german": "Es ist ein wunderschöner Morgen, nicht wahr?",
+      "transliteration": "Es IST ein wunderschöner MOR-gen, nicht WAHR?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Do you hear that rain on the roof?",
+      "german": "Hörst du den Regen auf dem Dach?",
+      "transliteration": "HÖRST du den RE-gen auf dem DACH?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Clouds are hanging around, huh.",
+      "german": "Die Wolken hängen immer noch rum, oder?",
+      "transliteration": "die WOL-ken HÄN-gen IM-mer noch RUM, ODER?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I feel a cool breeze on my face.",
+      "german": "Ich spüre eine kühle Brise im Gesicht.",
+      "transliteration": "ICH spü-re ei-ne KÜH-le BRIS-e im GE-SICHT.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Is there a chance of sunshine later?",
+      "german": "Gibt es später vielleicht noch Sonne?",
+      "transliteration": "GIBT es SPÄ-ter viel-leicht noch SON-ne?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "It’s hotter than yesterday, wow.",
+      "german": "Es ist heißer als gestern, unglaublich.",
+      "transliteration": "ES ist HEISS-er als GES-tern, un-glauB-LICH.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Do you think the rain will pass quickly?",
+      "german": "Meinst du, der Regen zieht schnell vorbei?",
+      "transliteration": "MEINST du, der RE-gen zieht schnell VOR-BEI?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Turn one idea into many versions.",
+      "german": "Mach aus einer Idee viele Varianten.",
+      "transliteration": "Mach aus EINer Idee VIEle VARianten.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Draft a joke, then improve it.",
+      "german": "Schreib zuerst einen Witz, dann feile daran.",
+      "transliteration": "SCHREIB zuerst EINen WITZ, dann FEILE DAn dran.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Use bad ideas to find good ones.",
+      "german": "Nimm schlechte Ideen, um gute zu entdecken.",
+      "transliteration": "NIMM SCHLECHte IDEen, um GUTE zu ENtdecken.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Change the audience, change the message.",
+      "german": "Wechsle das Publikum, wechsle die Botschaft.",
+      "transliteration": "WECHELSle das PUBliKUM, WECHELSle die BOTSchaft.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Make it strange, then make it clear.",
+      "german": "Mach es erst ungewöhnlich, dann erklär es klar.",
+      "transliteration": "Mach es ERST unGErWÖhnlich, dann ERKLÄR es KLAR.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Try a headline contest with yourself.",
+      "german": "Mach mit dir selbst einen Headline-Wettbewerb.",
+      "transliteration": "Mach MIT dir SELBST einen HEADline-WETTbeWERB.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Flip the order, see what emerges.",
+      "german": "Vertausche die Reihenfolge, und schau, was entsteht.",
+      "transliteration": "VERtausche die REihenFOLge, und SCHAU, was ENTsteht.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Absolutely, that matches my experience.",
+      "german": "Ganz genau, das entspricht meiner Erfahrung.",
+      "transliteration": "Ganz GENAU, das ENTSpricht meiner ERFAHRung.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I’m with you, but not fully.",
+      "german": "Ich bin bei dir, aber nicht ganz.",
+      "transliteration": "Ich BIN bei DIR, aber nicht GANZ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I like it, though we need details.",
+      "german": "Ich finde das gut, aber wir brauchen Details.",
+      "transliteration": "Ich FINde das GUT, aber wir BRAuchen deTAILS.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "That sounds tempting, but I’m cautious.",
+      "german": "Das klingt verlockend, aber ich bin vorsichtig.",
+      "transliteration": "Das KLINgt verLOCKend, aber ich bin VORSICHTig.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I see your point, still I doubt it.",
+      "german": "Ich verstehe deinen Punkt, trotzdem zweifle ich.",
+      "transliteration": "Ich VERstehe deiNEN Punkt, TROTZdem ZWEIFle ich.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Yes, and I’d add one more reason.",
+      "german": "Ja, und ich hätte noch einen Grund.",
+      "transliteration": "Ja, und ich HÄTte noch EINen GRUND.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I’m not sure, but let’s try anyway.",
+      "german": "Ich bin nicht sicher, aber wir können es probieren.",
+      "transliteration": "Ich bin nicht SIcher, aber wir KÖnnen es PRObieren.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Morning reset, breathe and choose one focus",
+      "german": "Morgens kurz durchatmen und nur ein Ziel wählen.",
+      "transliteration": "MORgens kurz DURchAtmen und NUR ein ZIEL wähLEN.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Say yes to progress, not comfort",
+      "german": "Sag Ja zu Fortschritt, nicht zu Komfort.",
+      "transliteration": "Sag JA zu FORTschritt, nicht zu KOMfort.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Shrink the task, start with two minutes",
+      "german": "Mach die Aufgabe klein, beginne mit zwei Minuten.",
+      "transliteration": "Mach die AUFgabe KLEIN, beGINne mit ZWEI MINUTen.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Put your phone away while you work",
+      "german": "Leg das Handy weg, während du arbeitest.",
+      "transliteration": "Leg das HANdy WEG, wähREN der du ARbeitest.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Reward effort with something small and kind",
+      "german": "Belohne deinen Einsatz, mit etwas Kleinem und Freundlichem.",
+      "transliteration": "BElohne deiNen EINsatz, mit etWAS KLEInem und FREUNDlichem.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Track one bad habit trigger today",
+      "german": "Notier heute, was deinen Impuls auslöst.",
+      "transliteration": "NOtier HEUte, was deiNen imPULS AUSlöst.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Replace irritation with curiosity, right now",
+      "german": "Tausche Ärger gegen Neugier, gleich jetzt.",
+      "transliteration": "Tausche ÄRger GEgen NEuGIER, gleich JEZt.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I want a new, safer password.",
+      "german": "Ich möchte ein neues, sicheres Passwort.",
+      "transliteration": "ich MÖCHTE ein NEUES, SICHERES PASSWORT",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "How do I avoid overdraft fees?",
+      "german": "Wie kann ich Überziehungsgebühren vermeiden?",
+      "transliteration": "VIE kann ich ÜBERZIEHUNGSgebühren VErMEIDEN",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Set my savings goal, please.",
+      "german": "Richten Sie bitte mein Sparziel ein.",
+      "transliteration": "RICH-ten SIE BITte mein SPARziel EIN",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Is there a grace period on loans?",
+      "german": "Gibt es eine zinsfreie Schonfrist bei Krediten?",
+      "transliteration": "GIBT es eiNE ZINSfreie SCHONfrist bei KREDiten",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Can you lower my card interest?",
+      "german": "Können Sie den Zinssatz für meine Karte senken?",
+      "transliteration": "KÖNNen SIE den ZINSsatz für MEINE karte senken",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I’d like a standing order instead.",
+      "german": "Ich möchte lieber einen Dauerauftrag einrichten.",
+      "transliteration": "ich MÖCHTE LIEber eiNEN DAUERauftrag EINrichten",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "Show me the exchange rate first.",
+      "german": "Bitte zeigen Sie mir zuerst den Wechselkurs.",
+      "transliteration": "BITte ZEIGen SIE MIR zuERST den WECHELSkurs",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-13T21:55:41.398741"
     }
   ],
-  "last_updated": "2026-12-12T22:27:53.978392"
+  "last_updated": "2026-12-13T21:55:41.398741"
 }
