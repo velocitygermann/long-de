@@ -37689,7 +37689,399 @@
       "transliteration": "BITte ZEIGen SIE MIR zuERST den WECHELSkurs",
       "category": "Banking & Money",
       "generated_at": "2026-12-13T21:55:41.398741"
+    },
+    {
+      "english": "I make room for my courage",
+      "german": "Ich mache Platz für meinen Mut.",
+      "transliteration": "IK mah-cheh PLATS fuhr MEIN-en Moot",
+      "category": "Courage",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I go anyway, even scared",
+      "german": "Ich gehe trotzdem, auch wenn ich Angst habe.",
+      "transliteration": "IK geh-eh TROHDem, OUKH wenn IK ANGST hah-beh",
+      "category": "Courage",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Today I choose brave honesty",
+      "german": "Heute wähle ich mutige Ehrlichkeit.",
+      "transliteration": "HOY-teh Väh-leh IK MOO-tih geh EHR-lich-kait",
+      "category": "Courage",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I speak first, then check myself",
+      "german": "Ich rede zuerst, dann prüfe ich mich.",
+      "transliteration": "IK ray-deh ZU-oerst, dann PROY-feh IK mich",
+      "category": "Courage",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I can handle being misunderstood",
+      "german": "Ich kann damit leben, missverstanden zu werden.",
+      "transliteration": "IK KAHN dam-it LEH-ben, miss-ver-SHTAN-den tsu VEr-den",
+      "category": "Courage",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I stay calm while I disagree",
+      "german": "Ich bleibe ruhig, auch wenn ich widerspreche.",
+      "transliteration": "IK BLIE-beh roo-ig, OUKH wenn IK WID-er-spray-cheh",
+      "category": "Courage",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I try the hard thing first",
+      "german": "Ich fange mit dem Schwierigsten an.",
+      "transliteration": "IK FAN-geh mit dehm SHWYEE-rihst-en AHN",
+      "category": "Courage",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "My symptoms started two days ago",
+      "german": "Meine Beschwerden haben vor zwei Tagen angefangen.",
+      "transliteration": "MY-ne Beschwer-den ha-ben vor ZWEI Ta-gen an-ge-fan-gen.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Do you offer same-day appointments?",
+      "german": "Haben Sie heute noch Termine frei?",
+      "transliteration": "HA-ben Sie HU-te noch TER-mi-ne frei?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I need to talk to a pharmacist",
+      "german": "Ich möchte kurz mit der Apotheke sprechen.",
+      "transliteration": "ICH MÖCH-te kurz mit der AP-o-the-ke spre-chen.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Is this medicine safe for pregnancy?",
+      "german": "Ist dieses Medikament in der Schwangerschaft sicher?",
+      "transliteration": "IST DIE-ses ME-di-ka-ment in der SCHWANG-er-schaft si-cher?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Can you check drug interactions?",
+      "german": "Können Sie Wechselwirkungen mit meinen Medikamenten prüfen?",
+      "transliteration": "KÖN-nen Sie WECH-sel-wir-kun-gen mit MEI-nen ME-di-ka-men-ten prü-fen?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I brought my prescription, please",
+      "german": "Ich habe mein Rezept dabei, bitte.",
+      "transliteration": "ICH HA-be mein RE-ze pt da-bei, BIT-te.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Do I need to fast for blood work?",
+      "german": "Muss ich für Blutuntersuchungen nüchtern sein?",
+      "transliteration": "MUSS ich für BLUT-un-ter-su-chun-gen NÜCH-tern sein?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I need a water bottle refill",
+      "german": "Ich brauche eine Wasser-Nachfüllung, bitte.",
+      "transliteration": "Ih BRAU-che eine WAS-ser NACH-Füllung, BIT-te.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Where is the safe cardio area?",
+      "german": "Wo ist der sichere Cardio-Bereich, bitte?",
+      "transliteration": "Wo ist der SI-chere CAR-dio-be-reich, BIT-te?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Can I try a treadmill incline?",
+      "german": "Kann ich eine Laufband-Neigung ausprobieren?",
+      "transliteration": "Kann ich ei-ne LAUF-bahn NEI-gung AUS-pro-bie-ren?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "How long should my cooldown be?",
+      "german": "Wie lange sollte mein Cooldown sein?",
+      "transliteration": "Wie LAN-ge SOLL-te mein COOL-down sein?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I want to work on my mobility",
+      "german": "Ich möchte an meiner Beweglichkeit arbeiten.",
+      "transliteration": "Ich MÖch-te an MEI-ner BE-wEG-lich-keit AR-bei-ten.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Do you have a sauna after training?",
+      "german": "Gibt es hier eine Sauna nach dem Training?",
+      "transliteration": "Gibt es HIer ei-ne SAU-na nach dem TRAI-ning?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "My knee hurts, what should I do?",
+      "german": "Mein Knie tut weh, was soll ich tun?",
+      "transliteration": "MEIN Knie tut weh, WAS soll ich TUN?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Do you accept card payments here?",
+      "german": "Nehmen Sie hier Kartenzahlung an?",
+      "transliteration": "NEhmen Sie hier KARtenZAHlung an?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Is there a lunch set with soup?",
+      "german": "Gibt es ein Mittagsmenü mit Suppe?",
+      "transliteration": "GIBt es ein MITtagsMENü mit SUPpe?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Could I have water without gas?",
+      "german": "Könnte ich bitte Wasser ohne Kohlensäure bekommen?",
+      "transliteration": "KÖnnte ich bitte WASser OHne KOhlenSÄUre BEkommen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Do you have any fresh bread today?",
+      "german": "Haben Sie heute frisches Brot?",
+      "transliteration": "HABen Sie HEute FRISches BROT?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Can I get my order in English?",
+      "german": "Kann ich meine Bestellung auf Englisch aufgeben?",
+      "transliteration": "Kann ich MEine BEstelLUNG auf ENglisch AUFgeben?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I’d like it without sauce, please.",
+      "german": "Ich hätte es gern ohne Soße.",
+      "transliteration": "Ich HÄtte es GERN OHne SOße.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Is the bread included with meals?",
+      "german": "Ist das Brot im Preis inbegriffen?",
+      "transliteration": "IST das BROt im PREIS inBEgriffen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Start with one deep breath now.",
+      "german": "Starte mit einem tiefen Atemzug, jetzt.",
+      "transliteration": "SHAR-te mit AI-nem TI-fen AHT-em-tsug, YETST.",
+      "category": "Happiness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Let your shoulders drop, gently.",
+      "german": "Lass die Schultern sinken, ganz sanft.",
+      "transliteration": "LAS die SHUL-tern SIN-ken, GANZ sanft.",
+      "category": "Happiness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Say thank you to yourself too.",
+      "german": "Sag auch dir selbst danke, ganz ehrlich.",
+      "transliteration": "SAG AUCH dir SELBST dan-ke, GANZ eh-rlich.",
+      "category": "Happiness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Put your phone face down, please.",
+      "german": "Leg das Handy mit dem Display nach unten.",
+      "transliteration": "LEG das HAN-dee mit dem DIS-plei nach OON-ten.",
+      "category": "Happiness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Open your curtains, hello morning light.",
+      "german": "Mach die Vorhänge auf, hallo Tageslicht.",
+      "transliteration": "MACH die FOR-henge owf, HAL-lo TAH-geS-licht.",
+      "category": "Happiness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Choose one small comfort over hustle.",
+      "german": "Wähle eine kleine Bequemlichkeit statt Hektik.",
+      "transliteration": "VÄH-le AI-ne KLEI-ne be-KVEHM-lich-kait statt HEK-tik.",
+      "category": "Happiness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Take a slow walk, no rush.",
+      "german": "Geh langsam spazieren, ohne Eile.",
+      "transliteration": "GEH LAHM spaz-ee-ren, OH-ne AI-le.",
+      "category": "Happiness",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I wash my face and moisturize.",
+      "german": "Ich wasche mir das Gesicht, dann cre‘me ich mich ein.",
+      "transliteration": "ikh vAS-shuh mir das GE-sicht, dann kreeme ikh mish EIN",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I grab my phone charger first.",
+      "german": "Ich nehme zuerst mein Handy-Ladegerät.",
+      "transliteration": "ikh NEH-muh ZUERST myne HAN-dee-LA-deh-geraet",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I take the trash out quickly.",
+      "german": "Ich bringe schnell den Müll raus.",
+      "transliteration": "ikh BRING-uh shnell dehn myl raus",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I fill my kettle and start coffee.",
+      "german": "Ich fülle den Wasserkocher und starte den Kaffee.",
+      "transliteration": "ikh FEULL-uh dehn VASS-er-koKHer und STAR-tuhn kAF-feh",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I eat eggs, slowly, then smile.",
+      "german": "Ich esse Eier, ganz in Ruhe, und lächle.",
+      "transliteration": "ikh ES-uh ai-ər, gant in RUH-uh, und LEX-uhl",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I check my bus pass before leaving.",
+      "german": "Ich prüfe noch schnell mein Ticket für den Bus.",
+      "transliteration": "ikh PRUE-feh nokh shnell mein TIK-et fyur den boos",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I buy a coffee at the corner.",
+      "german": "Ich hole mir einen Kaffee an der Ecke.",
+      "transliteration": "ikh HOH-le mir ai-nen KAF-feh an der EH-keh",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I feel brave taking this step",
+      "german": "Ich fühle mich mutig, diesen Schritt zu gehen.",
+      "transliteration": "ich FÜHLE mich MU-tig, diesen SCHRITT zu GEH-en",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I’m annoyed by constant interruptions",
+      "german": "Mich stört es, wenn ständig etwas dazwischenfunkt.",
+      "transliteration": "mich STÖRT es, WENN stÄN-dig et-was DA-zwischenfunkt",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I’m impressed by your patience",
+      "german": "Ich bin echt beeindruckt von deiner Geduld.",
+      "transliteration": "ich bin echt im-PRE-s-sio-niERT von dei-ner GE-duld",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "That joke cracked me up",
+      "german": "Dieses Gespräch hat mich richtig zum Lachen gebracht.",
+      "transliteration": "die-SES GE-sprÄCH hat mich RICH-tig zum LA-chen ge-BRACHT",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I feel hopeful, even today",
+      "german": "Trotz allem fühle ich Hoffnung, auch heute.",
+      "transliteration": "TROTZ al-LEM füh-le ich HOFF-nung, AUCH HEU-te",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I’m getting calmer as time passes",
+      "german": "Langsam werde ich ruhiger, während es läuft.",
+      "transliteration": "LAN-gsam WER-de ich ru-hi-ger, WÄH-rend es LÄUFT",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I feel hurt when I’m ignored",
+      "german": "Ich bin verletzt, wenn man mich einfach übergeht.",
+      "transliteration": "ich bin VER-letzt, WENN man mich ein-fach Ü-bEGeht",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Can you confirm receipt, please?",
+      "german": "Kannst du bitte den Empfang bestätigen, ja?",
+      "transliteration": "Kannst du BITTE den EMPFANG bestätigen, ja?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I need to log my hours today.",
+      "german": "Ich muss meine Stunden heute erfassen.",
+      "transliteration": "Ich MUSS meine STUNDEN HEUTE erfassen.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Where is the shared drive folder?",
+      "german": "Wo finde ich den Ordner im Team-Laufwerk?",
+      "transliteration": "WO finde ich den ORDNER im TEAM-LAUFWerk?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I sent a follow-up this morning.",
+      "german": "Ich habe dir heute Morgen nochmal nachgehakt.",
+      "transliteration": "Ich HABE dir HEUTE MORGEN nochmal nachgeHAKT.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Can we get this prioritized for Monday?",
+      "german": "Können wir das bitte für Montag priorisieren?",
+      "transliteration": "KÖnnen wir das BITTE für MONTAG PRIOrisieren?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "Please archive these emails after reading.",
+      "german": "Bitte archivier diese E-Mails nach dem Lesen.",
+      "transliteration": "BITTE archivier diese E-Mails nach dem LEsen.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-15T02:07:25.193692"
+    },
+    {
+      "english": "I’m swamped, but I’ll reply later.",
+      "german": "Ich bin gerade komplett ausgelastet, ich melde mich später.",
+      "transliteration": "Ich BIN gerade KOMplett AUSgelastet, ich MELde mich SPÄter.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-15T02:07:25.193692"
     }
   ],
-  "last_updated": "2026-12-13T21:55:41.398741"
+  "last_updated": "2026-12-15T02:07:25.193692"
 }
