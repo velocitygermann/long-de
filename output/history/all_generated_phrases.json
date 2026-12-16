@@ -38473,7 +38473,399 @@
       "transliteration": "GIBt es HEU-teh I-neh HERZ-haf-te KHIK-hə",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-12-16T02:29:57.555836"
+    },
+    {
+      "english": "I hold on to tomorrow’s light",
+      "german": "Ich halte an das Licht von morgen fest.",
+      "transliteration": "ich HALTE an das LICHT von MORgen FEST",
+      "category": "Hope",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Hope, even with messy feelings",
+      "german": "Hoffnung trägt mich, auch wenn alles knirscht.",
+      "transliteration": "hoffNUNG TRÄGT mich, AUCH wenn ALLES KNIRSCHT",
+      "category": "Hope",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I can begin again, quietly",
+      "german": "Ich kann ganz ruhig von vorn anfangen, mit Hoffnung.",
+      "transliteration": "ich KANN ganz RUHIG von VORN ANFANGEN, mit hoffNUNG",
+      "category": "Hope",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I text, and I expect something good",
+      "german": "Ich schreibe, und ich rechne mit etwas Gutes.",
+      "transliteration": "ich SCHREIBE, und ich RECHNE mit ETWAS GUTES",
+      "category": "Hope",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I keep hope in my body",
+      "german": "Ich spüre Hoffnung im Bauch, Schritt für Schritt.",
+      "transliteration": "ich SPÜRE hoffNUNG im BAUCH, SCHRITT für SCHRITT",
+      "category": "Hope",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Tonight I choose hopeful rest",
+      "german": "Heute Abend gönne ich mir Hoffnung und Ruhe.",
+      "transliteration": "HEUTE ABEND gönne ich mir hoffNUNG und RUUHE",
+      "category": "Hope",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Hope helps me ask for help",
+      "german": "Hoffnung macht es leichter, um Hilfe zu bitten.",
+      "transliteration": "hoffNUNG macht es LEICHTER, UM hilfe zu BITTEN",
+      "category": "Hope",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I speak kindly, even to me",
+      "german": "Ich rede freundlich, auch mit mir selbst.",
+      "transliteration": "Ich rede FREUNDlich, AUCH mit mir SELBST.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Today, I release what I can’t control",
+      "german": "Heute lasse ich los, was ich nicht kontrollieren kann.",
+      "transliteration": "HEUTE lasse ich LOS, was ich nicht kon-TROl-lie-ren KANN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I create one small win right now",
+      "german": "Ich schaffe jetzt einen kleinen Sieg.",
+      "transliteration": "Ich schaffe JETZT ei-nen KLEi-nen SIEG.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "My inner voice can be patient",
+      "german": "Meine innere Stimme darf geduldig sein.",
+      "transliteration": "MEI-ne IN-ne-re STIMme DARF GE-duld-ig SEIN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I choose to look for solutions",
+      "german": "Ich entscheide mich für Lösungen, nicht nur für Probleme.",
+      "transliteration": "Ich ent-SCHEi-de mich für LÖ-sun-gen, NICHT nur für PRO-bleme.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I drink water, and my body thanks me",
+      "german": "Ich trinke Wasser, und mein Körper sagt danke.",
+      "transliteration": "Ich TRIN-ke WAS-ser, und mein KÖR-per sagt DAN-ke.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I let rest be productive too",
+      "german": "Erholung zählt genauso wie alles andere.",
+      "transliteration": "Er-HO-lung ZÄHLT gE-NAU so wie AL-les AN-de-re.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Do you have any rooms available now?",
+      "german": "Haben Sie gerade noch Zimmer frei?",
+      "transliteration": "HABen SIe GERAde noch ZIMmer frei",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Is breakfast included in the rate?",
+      "german": "Ist das Frühstück im Preis inbegriffen?",
+      "transliteration": "IST das FRÜHstück im PREIS in- BEGRIFfen",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "What time does breakfast start?",
+      "german": "Um wie viel Uhr fängt das Frühstück an?",
+      "transliteration": "UM wie VIEL UHR fängt das FRÜHstück an",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Can I store my suitcase after checkout?",
+      "german": "Kann ich mein Gepäck nach dem Check-out noch aufbewahren?",
+      "transliteration": "Kann ich MEIN GePÄCK NACH dem CHECK-out noch AUFbewahren",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Do you have an iron in the room?",
+      "german": "Gibt es im Zimmer ein Bügeleisen?",
+      "transliteration": "GIBt es im ZIMmer ein BÜgelei sen",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Is there a hairdryer available?",
+      "german": "Gibt es einen Föhn, den ich nutzen kann?",
+      "transliteration": "GIBt es EINen FÖHN, den ich NUTzen kann",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Could we get an extra blanket?",
+      "german": "Könnten Sie uns noch eine Extra-Decke geben?",
+      "transliteration": "KÖnnten SIe uns noch EINE EXtra DECKE GEben",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "How do I get to the airport?",
+      "german": "Wie komme ich zum Flughafen?",
+      "transliteration": "Wie KOMME ich zum FLUGHafen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Where is the closest taxi stand?",
+      "german": "Wo ist der nächste Taxistand?",
+      "transliteration": "Wo ist der NÄCHSTE TAXIstand?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Is it safe to walk this way?",
+      "german": "Ist es hier sicher zu Fuß?",
+      "transliteration": "Ist es HIER sicher zu FUß?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Which tram line goes that way?",
+      "german": "Welche Straßenbahn fährt in die Richtung?",
+      "transliteration": "WELCHE STRAßenbahn FÄHRT in die RICHTung?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Do I take the same bus back?",
+      "german": "Fahre ich mit demselben Bus zurück?",
+      "transliteration": "Fahre ich mit DEMselben Bus zurück?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Could you tell me the street name?",
+      "german": "Wie heißt die Straße hier genau?",
+      "transliteration": "Wie HEIßt die STRAße hier GENAU?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Are there stairs or an elevator?",
+      "german": "Gibt es Treppen oder einen Aufzug?",
+      "transliteration": "Gibt es TREppen oder eiNEN AUFzug?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "My skin feels hot, help.",
+      "german": "Meine Haut fühlt sich heiß an, bitte helfen Sie.",
+      "transliteration": "MEIne HOUT fühlt sich HAIS an, BITte HElfen ZIE",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Can you get me some water?",
+      "german": "Können Sie mir bitte etwas Wasser holen?",
+      "transliteration": "KEENen ZIE mir BITte EINSwas VASSer HOLen",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I’m very thirsty and dizzy.",
+      "german": "Ich bin total durstig und schwindlig.",
+      "transliteration": "ikh bin TOTAL durstig und SCHWIN-dlihG",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Is my blood sugar okay?",
+      "german": "Ist mein Blutzucker in Ordnung?",
+      "transliteration": "IST mein BLUT-tsuk-er in ORd-nung",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I’m sweating cold, something is wrong.",
+      "german": "Ich schwitze kalt, da stimmt was nicht.",
+      "transliteration": "ikh SCHWIT-ze KALT, da STIMT vass nicht",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "My headache is sudden and severe.",
+      "german": "Mein Kopfschmerz ist plötzlich und sehr stark.",
+      "transliteration": "MEIN KOHPF-SHMERTS ist PLÖTZ-likh und ZAIR shtark",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I feel confused, stay with me.",
+      "german": "Ich bin verwirrt, bleiben Sie bei mir.",
+      "transliteration": "ikh bin fer-VIRrt, BLEIben ZIE bai mir",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Thanks for being patient with me.",
+      "german": "Danke, dass du geduldig mit mir bist.",
+      "transliteration": "dan-ke, dass du GE-DÜL-dig mit mir bist",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I truly needed your kindness today.",
+      "german": "Ich brauchte deine Freundlichkeit heute wirklich.",
+      "transliteration": "ich BRAUCH-te dei-ne FREUND-lich-keit HEUTE wirk-lich",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Thank you for your steady encouragement.",
+      "german": "Danke für deine beständige Ermutigung.",
+      "transliteration": "dan-ke für DEI-ne BES-TÄN-di-ge eR-mu-ti-gung",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I feel safer because of you.",
+      "german": "Ich fühle mich sicher, weil du da bist.",
+      "transliteration": "ich FÜH-le mich SI-chER, weil du da bist",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Thanks for noticing what I needed.",
+      "german": "Danke, dass du gesehen hast, was ich brauche.",
+      "transliteration": "dan-ke, dass du GE-SEHEN hast, WAS ich BRAU-che",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Your support made hard moments lighter.",
+      "german": "Dein Beistand hat schwere Momente leichter gemacht.",
+      "transliteration": "deiN BEI-stand hat SCHWE-re mo-men-te LICH-ter ge-MACHT",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "I appreciate how you calm my worry.",
+      "german": "Ich schätze es, wie du meine Sorgen beruhigst.",
+      "transliteration": "ich SCHÄT-ze es, wie du MEI-ne SOR-gen be-RU-higst",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Can I buy a ticket at the machine?",
+      "german": "Kann ich hier am Automaten ein Ticket kaufen?",
+      "transliteration": "Kann ikh hee am AU-to-ma-ten ayn TICK-et kau-fen?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Is there a luggage rack here?",
+      "german": "Gibt es hier Gepäckablagen?",
+      "transliteration": "Gibt es hee GE-pack-a-bla-gen?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Where can I sit near the front?",
+      "german": "Wo kann ich vorne gut sitzen?",
+      "transliteration": "Vo kann ich VOR-ne gut sit-sen?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Does this line stop at Hauptbahnhof?",
+      "german": "Hält diese Linie am Hauptbahnhof?",
+      "transliteration": "Hält DIE-se LIN-ee am HAUPT-bahn-hof?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "What time does the service start?",
+      "german": "Wann fährt der erste Bus los?",
+      "transliteration": "VANN fehrt der ER-ste BUS los?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Is there a rerouting right now?",
+      "german": "Fährt der Bus gerade umgeleitet?",
+      "transliteration": "Fehrt der BUS ge-ra-de um-gə-lei-tet?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Which ticket is valid for this trip?",
+      "german": "Welches Ticket gilt für diese Fahrt?",
+      "transliteration": "VELL-chəs TICK-et gilt fer DI-e-se FAhrt?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Let your breath be unforced",
+      "german": "Lass deinen Atem einfach sein, ohne Druck.",
+      "transliteration": "LASS DEINEN ATEM EINFACH SEIN, OHNE DRUCK.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Notice your posture, right now",
+      "german": "Spür die Haltung, wie sie gerade ist.",
+      "transliteration": "SPUER DIE HALTUNG, WIE SIE GERADE IST.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Feel your feet, then your calves",
+      "german": "Spür zuerst die Füße, dann die Waden.",
+      "transliteration": "SPUER ZUERST DIE FUeSSE, DANN DIE WAden.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Uncross your legs, slowly",
+      "german": "Richte deine Beine aus, ganz langsam.",
+      "transliteration": "RICHTE DEINE BEINE AUS, GANZ LANGSAM.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Soften your belly when you notice it",
+      "german": "Wenn der Bauch anspannt, lass ihn weich werden.",
+      "transliteration": "WENN DER BAUCH ANSPANNT, LASS IHN WEICH WERDEN.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Exhale longer than you inhale",
+      "german": "Atme aus, länger als du einatmest.",
+      "transliteration": "ATME AUS, LAENGER ALS DU EINATMest.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T17:25:54.983247"
+    },
+    {
+      "english": "Relax your eyes, blink gently",
+      "german": "Lass die Augen ruhiger werden, blinzele weich.",
+      "transliteration": "LASS DIE AUGEN RUIHGER WERDEN, BLINZELE WEICH.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T17:25:54.983247"
     }
   ],
-  "last_updated": "2026-12-16T02:29:57.555836"
+  "last_updated": "2026-12-16T17:25:54.983247"
 }
