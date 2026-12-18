@@ -39257,7 +39257,399 @@
       "transliteration": "HOY-te MAH-khe ikh es MAKH-bar, shtritt FEHR shtritt.",
       "category": "Motivation",
       "generated_at": "2026-12-17T13:26:20.639118"
+    },
+    {
+      "english": "Hey, I’m really glad you’re here.",
+      "german": "Hey, ich freue mich wirklich, dass du da bist.",
+      "transliteration": "Hey, ich FREUE mich wirklich, dass du DA bist.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Hi! Want to meet for a quick chat?",
+      "german": "Hi, willst du dich kurz mit mir unterhalten?",
+      "transliteration": "Hi, willst du dich KURZ mit mir UNTERHALTEN?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "What’s the best way to start?",
+      "german": "Wie starten wir am besten, sag mal?",
+      "transliteration": "Wie STARTEN wir am BESTEN, sag mal?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I don’t know you yet, but hi!",
+      "german": "Ich kenne dich noch nicht, aber hey!",
+      "transliteration": "Ich KENNE dich noch NICHT, aber HEY!",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Thanks for taking a moment to talk.",
+      "german": "Danke, dass du dir kurz Zeit nimmst.",
+      "transliteration": "DANKE, dass du dir KURZ Zeit NIMMST.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I’m looking forward to connecting with you.",
+      "german": "Ich freue mich darauf, dich kennenzulernen.",
+      "transliteration": "Ich FREUE mich DARAUF, dich KENNenzulernen.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "That’s a great outfit, by the way.",
+      "german": "Übrigens, das Outfit steht dir richtig gut.",
+      "transliteration": "ÜBriGEnS, das AUtfIT steht dir RICHtig gut.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Family meeting, can we talk now?",
+      "german": "Familientreffen, können wir jetzt reden?",
+      "transliteration": "FamiLIEn-treffen, KÖNnen wir jetzt reDEN?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Keys in the bowl, please.",
+      "german": "Die Schlüssel in die Schale, bitte.",
+      "transliteration": "die SCHLÜssel in die scha-le, BITte.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Dinner smells great, I’m hungry.",
+      "german": "Das Abendessen riecht toll, ich bin hungrig.",
+      "transliteration": "das ABenD-essen RIEcht TOLL, ich bin HUNgrig.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I’ll pack lunches while you relax.",
+      "german": "Ich packe die Brotdosen, während du dich ausruhst.",
+      "transliteration": "ich PACKe die Brot-do-sen, WÄH-rend du dich AUSruhst.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Do you want help, or space?",
+      "german": "Willst du Hilfe, oder lieber Ruhe?",
+      "transliteration": "willst du HILfe, ODer lie-ber RUhe?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Let’s fill the water bottle station.",
+      "german": "Wir füllen die Wasserflaschen nach, okay?",
+      "transliteration": "wir FÜllen die WAS-ser-flaschen nACH, o-kay?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Shoes off, cozy socks on.",
+      "german": "Schuhe aus, gemütliche Socken an.",
+      "transliteration": "SCHUhe aus, geMÜTliche SOCKen an.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Thanks for meeting me halfway.",
+      "german": "Danke, dass du mir entgegenkommst.",
+      "transliteration": "DAHN-keh, dass do MEHN-gegen-KOMMST.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I appreciate your kindness today.",
+      "german": "Danke für deine Freundlichkeit heute.",
+      "transliteration": "DAHN-keh fyoor DEI-nuh FREUNd-lich-kite hoy-tuh.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "That was gentle of you.",
+      "german": "Das war sehr rücksichtsvoll von dir.",
+      "transliteration": "DAS var zehr RUEK-sikhtsfool fon dir.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I feel heard, thank you.",
+      "german": "Ich fühle mich verstanden, danke.",
+      "transliteration": "IHKh FYOO-leh mikh fer-SHTAN-den, DAHN-keh.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "You handled that with care.",
+      "german": "Du hast das mit Sorgfalt gemacht.",
+      "transliteration": "doo HAHST das mit ZORG-fahlt gemacht.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Let’s keep it respectful.",
+      "german": "Lasst uns respektvoll bleiben.",
+      "transliteration": "LASST oons rres-pekt-fool BLEEP-ben.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I won’t take it personally.",
+      "german": "Ich nehme das nicht persönlich.",
+      "transliteration": "IHKh NEH-muh das nikt PER-son-likh.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I can pause and reset my focus.",
+      "german": "Ich kann kurz pausieren, und meinen Fokus neu setzen.",
+      "transliteration": "ikh can kurts paUziRen, und mynen FO-kus neu SE-tsen.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Slow is fine, I stay steady.",
+      "german": "Langsam ist okay, ich bleibe ruhig und beständig.",
+      "transliteration": "LANG-sam ist oh-kai, ikh BLEI-be ru-ikh und bes-TS TAN-dig.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I let practice take as long as needed.",
+      "german": "Ich lasse das Üben so lange dauern, wie es braucht.",
+      "transliteration": "ikh LAS-se das Ue-ben so LANG dau-ern, vai es BRAUCHT.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I handle delays without losing my calm.",
+      "german": "Ich meiste­re Verzögerungen, ohne mein Ruhe zu verlieren.",
+      "transliteration": "ikh meis-te-re ver-ZOE-ge-run-gen, OH-ne mein ROO-he tsu ver-LIE-ren.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I don’t need instant results, really.",
+      "german": "Ich muss nicht sofort Ergebnisse haben, ehrlich.",
+      "transliteration": "ikh muss nisht SOFORT ER-geB-nis-se ha-ben, eh-r-likh.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "One deep breath, then continue.",
+      "german": "Ein tiefer Atemzug, dann mache ich weiter.",
+      "transliteration": "ain TAI-fer A-tehm-tsook, dann ma-khe ikh VAI-ter.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I stay kind to myself today.",
+      "german": "Ich bleibe heute freundlich zu mir selbst.",
+      "transliteration": "ikh Blei-be HOO-te freund-lich tsu mir zelf.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Joy is in my voice today.",
+      "german": "Die Freude steckt in meiner Stimme heute.",
+      "transliteration": "di FREU-de steckt in MEI-ner STIM-me HEU-teh",
+      "category": "Joy",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I catch myself humming a happy tune.",
+      "german": "Ich ertappe mich dabei, eine fröhliche Melodie zu summen.",
+      "transliteration": "ich ERtAPP mich daBEI, ei-ne FRÖH-liche meh-LOH-dee tsu SUM-men",
+      "category": "Joy",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "My face feels relaxed and bright.",
+      "german": "Mein Gesicht wirkt ganz entspannt und hell.",
+      "transliteration": "mein GE-sicht wirks GANZ enTSPANNt und HELL",
+      "category": "Joy",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I’m celebrating small kindnesses today.",
+      "german": "Ich feiere heute kleine Freundlichkeiten.",
+      "transliteration": "ich fEI-er-uh HEU-teh KLEI-ne FREUNd-lich-kyy-ten",
+      "category": "Joy",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "A warm gratitude wave just hit me.",
+      "german": "Eine Welle warmer Dankbarkeit hat mich gerade erwischt.",
+      "transliteration": "EI-ne VEH-le war-mer DANK-bar-kait hat mich GRA-deh er-VIScht",
+      "category": "Joy",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I feel joy when my day opens up.",
+      "german": "Ich spüre Freude, wenn sich der Tag öffnet.",
+      "transliteration": "ich SPÜ-re FREU-de, vEnn zikh der tag ÖF-fnet",
+      "category": "Joy",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Something good sparkles in the background.",
+      "german": "Irgendwas Gutes schimmert im Hintergrund.",
+      "transliteration": "ir-GEND-vahs GOO-tes SHIM-mert im HIN-ter-grund",
+      "category": "Joy",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I do this to feel grounded.",
+      "german": "Ich mache das, um mich geerdet zu fühlen.",
+      "transliteration": "ich MACHE das, um mich GEERDET zu FÜHLEN",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "This helps me stay on track.",
+      "german": "Das hilft mir, auf Kurs zu bleiben.",
+      "transliteration": "das HILFT mir, AUF KURS zu BLEIBEN",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I need a reason that energizes.",
+      "german": "Ich brauche einen Grund, der mich antreibt.",
+      "transliteration": "ich BRAUCHE einen GRUND, der mich ANtreibt",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I choose this for real-life impact.",
+      "german": "Ich wähle das, weil es im Alltag etwas bewirkt.",
+      "transliteration": "ich WÄHLE das, weil es im ALLtag ETWAS BEWIRKT",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I’m building habits, not just plans.",
+      "german": "Ich baue Gewohnheiten auf, nicht nur Pläne.",
+      "transliteration": "ich BAUE GEWOHNHEITEN auf, NICHT nur PLÄNE",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I want my effort to matter.",
+      "german": "Ich möchte, dass meine Mühe Sinn ergibt.",
+      "transliteration": "ich MÖCHTE, dass MEINE MÜHE SINN erGIBT",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I do it to reduce stress.",
+      "german": "Ich mache das, um weniger Stress zu haben.",
+      "transliteration": "ich MACHE das, UM weNIGER stress zu HABEN",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Make decisions with your future self.",
+      "german": "Triff Entscheidungen für dein zukünftiges Ich.",
+      "transliteration": "TRIFF eNTSCHEIDUNGEN für dein ZUKÜNFTIGES ich",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Take one step, then reassess kindly.",
+      "german": "Mach einen Schritt, und schau dann freundlich nach vorn.",
+      "transliteration": "mach eiNEN SCHRITT, und SCHAU dann FREUNDlich nach VORN",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Choose what you can maintain daily.",
+      "german": "Wähle etwas, das du jeden Tag tragen kannst.",
+      "transliteration": "WÄHLE etWAS, das du JEden TAG TRAgen KANNST",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Let your habits be your quiet allies.",
+      "german": "Lass deine Gewohnheiten deine stillen Verbündeten sein.",
+      "transliteration": "LASS deIne GЕWOHNHEITEN deIne STILLEN verBÜNdeten sein",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Trust the process, not the hype.",
+      "german": "Vertraue dem Prozess, nicht dem Hype.",
+      "transliteration": "VERtraue dem PROZess, NICH dem HIpe",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "Say less, and mean it more.",
+      "german": "Sag weniger, und mein es mehr.",
+      "transliteration": "SAG WENIGER, und MEIN es MEHR",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "When stuck, ask what you’re avoiding.",
+      "german": "Wenn du feststeckst, frag dich, was du vermeidest.",
+      "transliteration": "WENN du FESTsteCKST, FRAG dich, WAS du verMEIDest",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I grow by doing it scared",
+      "german": "Ich wachse, indem ich es auch mit Angst tue.",
+      "transliteration": "Ich WACHSE, indEM ich es AUCH mit ANGST tue.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I practice one thing daily, quietly",
+      "german": "Ich übe jeden Tag nur eine Sache, ganz ruhig.",
+      "transliteration": "Ich ÜBE jeDEN Tag nur EIne SAche, GANZ RUHIG.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I ask better questions each week",
+      "german": "Ich stelle mir jede Woche bessere Fragen.",
+      "transliteration": "Ich STELLe mir jeDE Woche BESSere FRAGEN.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "My progress shows in small choices",
+      "german": "Man sieht mein Wachstum an kleinen Entscheidungen.",
+      "transliteration": "Man SIEHT mein WACHSTUM an KLEINen ENtSCHEiDUNgen.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I choose growth over quick comfort",
+      "german": "Ich entscheide mich für Wachstum, nicht für bequeme Ausreden.",
+      "transliteration": "Ich ENTscheide mich FÜR WACHSTUM, NICHT für BEQueME AUSreden.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I learn from what actually happens",
+      "german": "Ich lerne aus dem, was wirklich passiert.",
+      "transliteration": "Ich LERNE aus dem, WAS WIRKlich PASSiert.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I turn overwhelm into one next step",
+      "german": "Ich mache aus Überforderung den nächsten kleinen Schritt.",
+      "transliteration": "Ich maCHE aus ÜBERfordeRUNG den NÄCHsten KLEINen SCHRITT.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T13:00:01.606973"
     }
   ],
-  "last_updated": "2026-12-17T13:26:20.639118"
+  "last_updated": "2026-12-18T13:00:01.606973"
 }
