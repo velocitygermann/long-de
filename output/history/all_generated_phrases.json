@@ -39649,7 +39649,399 @@
       "transliteration": "Ich maCHE aus ÜBERfordeRUNG den NÄCHsten KLEINen SCHRITT.",
       "category": "Growth",
       "generated_at": "2026-12-18T13:00:01.606973"
+    },
+    {
+      "english": "I keep my pace, I don’t stop.",
+      "german": "Ich halte mein Tempo, ich hör nicht auf.",
+      "transliteration": "ik halte mein TEM-po, ik hör nt auf",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I finish the minute, then decide.",
+      "german": "Ich schaffe die Minute, dann entscheide ich.",
+      "transliteration": "ik scha-fe die MI-nu-te, dann ent-schei-de ik",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Small friction, big commitment.",
+      "german": "Kleine Reibung, großer Einsatz.",
+      "transliteration": "Kli-ne RÖi-bung, GRÖ-ser EIN-sats",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I show up late, not never.",
+      "german": "Ich komme auch spät, aber nicht nie.",
+      "transliteration": "ik KOmm-e auch SPÄT, a-ber nicht NIE",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I don’t quit mid-sentence.",
+      "german": "Ich geb nicht mitten im Satz auf.",
+      "transliteration": "ik gepp nicht MIt-ten im Satz auf",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I make it easier, not stop.",
+      "german": "Ich mache es leichter, aber ich höre nicht auf.",
+      "transliteration": "ik ma-che es LEich-ter, a-ber ik hÖ-re nicht auf",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "When I fall, I get back up.",
+      "german": "Wenn ich hinfalle, stehe ich wieder auf.",
+      "transliteration": "venn ikh hin-FAL-le, STEH-e ik wie-der AUF",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I can begin, even nervous.",
+      "german": "Ich kann anfangen, auch wenn ich nervös bin.",
+      "transliteration": "Ich KANN ANFANGEN, auch WENN ich NER-VOES bin.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I don’t need to be perfect.",
+      "german": "Ich muss nicht perfekt sein.",
+      "transliteration": "Ich MUSS nicht PERFEKT sein.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I breathe, then I choose action.",
+      "german": "Ich atme ein, dann entscheide ich mich für Handeln.",
+      "transliteration": "Ich A-TME EIN, dann ENT-SCHEI-DE ich mich fuer HAN-DELN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "My inner voice is on my side.",
+      "german": "Meine innere Stimme ist auf meiner Seite.",
+      "transliteration": "MEINE IN-ne-re STIM-me ist AUF MEI-ner SEI-te.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I can say no without guilt.",
+      "german": "Ich kann Nein sagen, ohne mich schuldig zu fühlen.",
+      "transliteration": "Ich KANN NEIN sa-gen, OHNE mich SCHU-LDIG zu FUEh-len.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I make space for my doubts.",
+      "german": "Ich lasse Zweifel da, und trotzdem handle ich.",
+      "transliteration": "Ich LASSE ZWEI-fel da, und TROTZ-dem HAN-dele ich.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I stand up for my needs.",
+      "german": "Ich stehe für meine Bedürfnisse ein.",
+      "transliteration": "Ich STE-he fuer mei-ne BE-DUERF-nis-se EIN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Is it windy where you are?",
+      "german": "Ist es bei dir windig?",
+      "transliteration": "Ist es BEI dir WINdig?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "How cold does it feel right now?",
+      "german": "Wie kalt fühlt es sich gerade an?",
+      "transliteration": "Wie KALT fühlt es sich GEraDe an?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Looks like clear weather for a walk.",
+      "german": "Sieht nach gutem Wetter für einen Spaziergang aus.",
+      "transliteration": "SIEht nach guTEM WetTER für EInen SPAziergang aus.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Do you need a jacket today?",
+      "german": "Braucht man heute eine Jacke?",
+      "transliteration": "BrauchT man HEUte eiNE JAcke?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I hear it might rain, actually.",
+      "german": "Ich hab gehört, es soll doch regnen.",
+      "transliteration": "Ich hab GEHÖRT, es soll doch REgnen.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Is the air getting warmer today?",
+      "german": "Wird es heute wärmer?",
+      "transliteration": "Wird es HEUte WÄrmer?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "What time does the temperature drop?",
+      "german": "Um wie viel Uhr wird es kühler?",
+      "transliteration": "Um wie VIEL UHR wird es KÜHler?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I pick one priority, right now.",
+      "german": "Ich wähle JETZT eine Priorität.",
+      "transliteration": "ich WÄHLE JETZT eine prio-RI-ÄTÄT",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Turn guilt into a repair call.",
+      "german": "Verwandle Schuld in einen Reparatur-Anruf.",
+      "transliteration": "ver-WAND-le SHULD in einen re-pa-RATUR an-ruf",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Clear one old task from your list.",
+      "german": "Streiche eine alte Aufgabe von deiner Liste.",
+      "transliteration": "STREICHE ei-ne AL-te AUF-ga-be von dei-ner LI-ste",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Do a 10-minute comeback to yourself.",
+      "german": "Mach ein 10-Minuten-Comeback für dich.",
+      "transliteration": "mach ein zehn-MI-nu-ten KOM-bak für dich",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Practice calm by naming what you need.",
+      "german": "Übe Ruhe, indem du sagst, was du brauchst.",
+      "transliteration": "ÜBE RU-he, in-dem du sagst, WAS du BRAUCH-st",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Make your next message kinder.",
+      "german": "Formuliere deine nächste Nachricht freundlicher.",
+      "transliteration": "FOR-mu-lie-re dei-ne NÄCH-ste nach-RICHT freund- LI-cher",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Keep it simple, then repeat.",
+      "german": "Halte es einfach, und wiederhole es.",
+      "transliteration": "HAL-te es EIN-fach, und wie-der-ho-le es",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Where is the baggage claim area?",
+      "german": "Wo ist der Bereich für das Gepäckband?",
+      "transliteration": "wo IST der BE-reich für das GE-päck-band",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "My bag looks damaged, sorry.",
+      "german": "Mein Koffer sieht beschädigt aus, Entschuldigung.",
+      "transliteration": "mein KOFFER sieht BE-schaDIGT aus, enTSCHULdiGUNG",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I need to report lost luggage.",
+      "german": "Ich möchte verlorenes Gepäck melden.",
+      "transliteration": "ich MÖCH-te verLOR-nes GEPÄCK mel-den",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Can I take this onboard?",
+      "german": "Kann ich das mit in die Kabine nehmen?",
+      "transliteration": "kann ich das MIT in die KA-bine NEH-men",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I’m looking for my airline check-in.",
+      "german": "Ich suche den Schalter meiner Airline.",
+      "transliteration": "ich SU-che den SCHAL-ter MEIN-er AIR-line",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "How can I reach the gate fast?",
+      "german": "Wie komme ich am schnellsten zum Gate?",
+      "transliteration": "wie KOM-me ich am SCHNELS-ten zum GEIT",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Is there Wi‑Fi in the terminal?",
+      "german": "Gibt es WLAN im Terminal?",
+      "transliteration": "gibt es V-LAN im TER-mi-nal",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "How much did I pay today?",
+      "german": "Wie viel habe ich heute gezahlt, bitte?",
+      "transliteration": "VIE viel habe ich HEUTE geZAHLT, BITte?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Is my card payment pending?",
+      "german": "Steht meine Kartenzahlung noch aus?",
+      "transliteration": "STEHT meine KARtenZAHlung noch AUS?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Why was my balance adjusted?",
+      "german": "Warum wurde mein Kontostand angepasst?",
+      "transliteration": "WARUM wurde mein KONtostAND ANgepasst?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Can you set up a spending alert?",
+      "german": "Können Sie mir eine Ausgabenwarnung einrichten?",
+      "transliteration": "KÖNnen Sie mir eiNE AUSgabenWARNung einRICHTen?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "What fees apply when I withdraw?",
+      "german": "Welche Gebühren fallen beim Abheben an?",
+      "transliteration": "WELche GEbühren FAl len beim AB heben AN?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "How do I deposit cash safely?",
+      "german": "Wie kann ich Bargeld sicher einzahlen?",
+      "transliteration": "WIE kann ich BARgeld SI cher EINZAHlen?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Can I change my direct debit date?",
+      "german": "Kann ich den Termin für meine Lastschrift ändern?",
+      "transliteration": "KANN ich den TERmin für MEINe LASTschrift ÄNdern?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Forgive me too, I meant well.",
+      "german": "Verzeih mir auch, ich meinte es gut.",
+      "transliteration": "FERC-zyh mir auch, ich MEIN-te es GUT.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I was hurt, and I forgive.",
+      "german": "Ich war verletzt, und ich verzeihe.",
+      "transliteration": "ICH war VER-let, und ich fer-TSIH-e.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Let’s stop replaying that argument.",
+      "german": "Lass uns aufhören, das Ganze immer wieder abzuspielen.",
+      "transliteration": "LASS uns AUF-hören, das GEN-ze im-mer Wie-der ab-ZU-spie-len.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I forgive, but I need space.",
+      "german": "Ich vergebe, aber ich brauche etwas Abstand.",
+      "transliteration": "ICH ver-GE-be, aber ich BRAU-che et-was AB-stand.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "We can be gentle from now.",
+      "german": "Wir können von jetzt an sanft miteinander umgehen.",
+      "transliteration": "VIR KÖN-nen von JEZ-t an SANTFT MIT-ein-AN-der UM-ge-hen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Thank you for owning your part.",
+      "german": "Danke, dass du deinen Teil übernimmst.",
+      "transliteration": "DAN-ke, dass du dei-nen TEIL über-NIMMST.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I accept it, and I’m letting go.",
+      "german": "Ich akzeptiere es, und ich lasse los.",
+      "transliteration": "ICH aKZEP-tie-re es, und ich LAS-se los.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Yes, that feels right to me.",
+      "german": "Ja, das fühlt sich für mich richtig an.",
+      "transliteration": "Ja, das FUeHLT sich fuEr mich RICHtig an.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I can support it, but not blindly.",
+      "german": "Da kann ich zustimmen, aber nicht blind.",
+      "transliteration": "Da KANN ich zuSTIMmen, aber nicht BLIND.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I don’t buy it, sorry.",
+      "german": "Das kann ich so nicht akzeptieren, tut mir leid.",
+      "transliteration": "Das KANN ich so nicht akZEPTieren, tut mir LEID.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "That makes sense, go ahead.",
+      "german": "Das ergibt Sinn, machen wir das.",
+      "transliteration": "Das ERGIBT Sinn, maCHEN wir das.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "I’m with you, but the timing matters.",
+      "german": "Ich bin dabei, aber die Zeitplanung ist entscheidend.",
+      "transliteration": "Ich bin DAbei, aber die ZEITplaNUNG ist ENTScheidend.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "Okay, I’ll accept the compromise.",
+      "german": "Gut, dann akzeptiere ich den Kompromiss.",
+      "transliteration": "Gut, dann akZEPTiere ich den KOMproMISS.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "That’s a bit off for me.",
+      "german": "Das ist mir ein bisschen zu schief.",
+      "transliteration": "Das IST mir ein BISSchen zu SHIEF.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T22:51:45.185540"
     }
   ],
-  "last_updated": "2026-12-18T13:00:01.606973"
+  "last_updated": "2026-12-18T22:51:45.185540"
 }
