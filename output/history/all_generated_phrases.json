@@ -40041,7 +40041,399 @@
       "transliteration": "Das IST mir ein BISSchen zu SHIEF.",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-18T22:51:45.185540"
+    },
+    {
+      "english": "You text, and I exhale.",
+      "german": "Du schreibst mir, und ich atme aus.",
+      "transliteration": "Du SCHREIBST mir, und ich atme AUS.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "You listen first, then you help.",
+      "german": "Du hörst erst zu, dann hilfst du.",
+      "transliteration": "Du HÖRST erst zu, dann HILFST du.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "We laugh until the day softens.",
+      "german": "Wir lachen, bis der Tag weicher wird.",
+      "transliteration": "Wir LACHEN, bis der TAG WEICHER wird.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "You call me, even when busy.",
+      "german": "Du rufst mich an, auch wenn du viel zu tun hast.",
+      "transliteration": "Du RUFST mich AN, auch wenn du VIEL zu tun hast.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Your friendship makes risks feel safer.",
+      "german": "Mit deiner Freundschaft fühlt sich Mut leichter an.",
+      "transliteration": "Mit DEINER Freundschaft FÜHLT sich Mut LEICHTER an.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "We keep showing up for each other.",
+      "german": "Wir zeigen füreinander immer wieder Präsenz.",
+      "transliteration": "Wir ZEIGEN füreinander imMER wieDER PRÄSENZ.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "You bring calm when I spiral.",
+      "german": "Du bringst Ruhe, wenn ich abdrifte.",
+      "transliteration": "Du BRINGST Ruhe, wenn ich ABdrifte.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Name the problem, then play",
+      "german": "Nenn das Problem, dann spiel damit",
+      "transliteration": "Nenn das PROBLEM, dann SPIEL damit",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Turn silence into a voice",
+      "german": "Mach aus Stille eine Stimme",
+      "transliteration": "Mach aus STILle eine STIMme",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Interview yourself like a coach",
+      "german": "Frag dich selbst, wie ein Coach",
+      "transliteration": "Frag dich SELBST, wie ein COACH",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Let one tiny detail lead",
+      "german": "Lass ein kleines Detail den Weg weisen",
+      "transliteration": "Lass ein KLEINES DeTAIL den WEG weisen",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Create a mood board in minutes",
+      "german": "Bau ein Moodboard in Minuten",
+      "transliteration": "BAU ein MOODboard in MINutEN",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Use color to change the story",
+      "german": "Wechsle Farben, und die Geschichte kippt",
+      "transliteration": "WechSLE FARben, und die GESCHichte KIPPT",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Swap medium, keep the message",
+      "german": "Wechsle das Medium, behalte die Botschaft",
+      "transliteration": "WechSLE das MEdiUM, beHALte die BOTschaft",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I can't access that folder",
+      "german": "Ich kann auf diesen Ordner nicht zugreifen.",
+      "transliteration": "ICh kann auf diesen ORdner NICHT zugreifen.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Can you add me to it?",
+      "german": "Kannst du mich dazu hinzufügen?",
+      "transliteration": "KANNST du mich DAZU hinzufügen?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "What's the latest on this?",
+      "german": "Was ist der neueste Stand dazu?",
+      "transliteration": "WAS ist der NEUESTE Stand DAZU?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Please update the task status",
+      "german": "Bitte aktualisiere den Status der Aufgabe.",
+      "transliteration": "BITTE aktualisiere den STA tus der AUFGABE.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I need to book my travel",
+      "german": "Ich muss meine Reise buchen.",
+      "transliteration": "ICh MUSS meine REISE buchen.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Where do I submit invoices?",
+      "german": "Wo reiche ich Rechnungen ein?",
+      "transliteration": "Wo REICHE ich REchnungen EIN?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Can we review this draft today?",
+      "german": "Können wir das Draft heute durchgehen?",
+      "transliteration": "KÖNNEN wir das Draft HEUTE durchgehen?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I shower, then change into fresh clothes.",
+      "german": "Ich dusche, dann ziehe ich frische Kleidung an.",
+      "transliteration": "Ich DUSChe, dann ZIEHE ich FRISche KLEI dung AN.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I make lunch for later today.",
+      "german": "Ich mache mir heute schon mein Lunch.",
+      "transliteration": "Ich MAche mir HEUTE schon MEIN Lunch.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I set my smartwatch for tomorrow.",
+      "german": "Ich stelle meine Smartwatch für morgen ein.",
+      "transliteration": "Ich STE LLE mei ne SMART watch für MOR gen EIN.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I drink sparkling water, it feels great.",
+      "german": "Ich trinke Sprudelwasser, das tut gut.",
+      "transliteration": "Ich TRINKE SPRU del wass er, das TUT gut.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I stand by the window, a minute.",
+      "german": "Ich stehe am Fenster, einen Moment.",
+      "transliteration": "Ich STE he AM FENS ter, ei nen MOMent.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I take a short coffee stroll break.",
+      "german": "Ich gehe kurz raus, hole mir Kaffee.",
+      "transliteration": "Ich GE he KURZ RAUS, HOLE mir KAF fee.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I grab my lunchbox, not forgetting it.",
+      "german": "Ich nehme meine Lunchbox mit.",
+      "transliteration": "Ich NEHme mei ne LUNCH box MIT.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Where do I find drinking water?",
+      "german": "Wo kann ich Wasser zum Trinken bekommen?",
+      "transliteration": "vo kann ich VAS-ser zum TRIN-ken BEKOM-men",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "What are the opening hours today?",
+      "german": "Bis wann ist das Studio heute geöffnet?",
+      "transliteration": "bis wann IST das STU-di-o HEU-te ge-ÖFF-net",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Do I need shoes for the gym?",
+      "german": "Muss ich Sportschuhe im Studio tragen?",
+      "transliteration": "muss ich SPORT-schu-he im STU-di-o TRAr-gen",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Can you show me how to use this?",
+      "german": "Können Sie mir zeigen, wie man das benutzt?",
+      "transliteration": "KÖN-nen Sie MIR zei-gen, wie man das BENUtzt",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Is personal training available here?",
+      "german": "Bieten Sie Personal Training an?",
+      "transliteration": "BIE-ten Sie PER-son-al TRAIN-ing AN",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "How much does a single session cost?",
+      "german": "Was kostet eine einzelne Trainingseinheit?",
+      "transliteration": "was KOS-tet ei-ne EIN-zel-ne TRAIN-ings-ein-HEIT",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I want a strength circuit, please.",
+      "german": "Ich hätte gern einen Kraft- Zirkel.",
+      "transliteration": "ich HÄT-te gern ei-nen KRAFT ZIR-kel",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Smile once, it changes everything",
+      "german": "Ein Lächeln, und alles fühlt sich leichter an",
+      "transliteration": "EIN Lä-cheln, und AL-les fühlt sich LEICH-ter an",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Say yes to a warm cup",
+      "german": "Nimm dir einen warmen Becher Tee, und genieß ihn",
+      "transliteration": "NIMM dir EI-nen warm-en BE-cher Tee, und GENIESS ihn",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Put on music and walk slower",
+      "german": "Mach Musik an, und geh einen Tick langsamer",
+      "transliteration": "Mach MU-sik an, und GEH einen TICK LANG-sa-mer",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Text I appreciate you today",
+      "german": "Schreib heute, dass du ihn oder sie schätzt",
+      "transliteration": "SCHREIB heu-te, dass du ihn OH-der sie SCHÄTZT",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Make one task smaller, easier",
+      "german": "Teile die Aufgabe in einen Mini-Schritt, jetzt sofort",
+      "transliteration": "TEI-le die AUF-ga-be in ei-nen MI-ni-Schritt, jetzt SOFORT",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Choose kindness toward your own thoughts",
+      "german": "Rede freundlich mit dir selbst, auch im Kopf",
+      "transliteration": "RE-DE freund-lich mit dir SELBST, AUCH im KOPF",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Let yourself start messy, just begin",
+      "german": "Erlaub dir den Anfang, auch wenn es noch nicht perfekt ist",
+      "transliteration": "ER-LAUBe dir den AN-fang, auch wenn es noch NICHT per-FEKT ist",
+      "category": "Happiness",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I can do this, even today.",
+      "german": "Ich kann das, auch heute.",
+      "transliteration": "Ich KANn das, auch HEUTE.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I will not ghost my own needs.",
+      "german": "Ich verschwinde nicht, wenn ich etwas brauche.",
+      "transliteration": "Ich VER-schwinde nicht, wenn ich was BRAU-che.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I’ll ask directly, no hinting.",
+      "german": "Ich frage direkt, ohne Andeutungen.",
+      "transliteration": "Ich FRA-ge DI-rekt, OH-ne AN-deu-tun-gen.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I admit it when I'm scared.",
+      "german": "Ich sage ehrlich, wenn ich Angst habe.",
+      "transliteration": "Ich SA-ge EH-rlich, wenn ich ANGST ha-be.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I can start again without shame.",
+      "german": "Ich fange wieder an, ohne mich dafür zu schämen.",
+      "transliteration": "Ich FAN-ge wie-der an, OH-ne mich da-für zu SCHÄ-men.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I choose honesty over being liked.",
+      "german": "Ich entscheide mich für Ehrlichkeit, nicht für gefallen wollen.",
+      "transliteration": "Ich ENt-schei-de mich für EH-rlich-keit, nicht für GEfal-len wol-len.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I can hold the line, slowly.",
+      "german": "Ich halte die Linie, langsam aber sicher.",
+      "transliteration": "Ich HAL-te die LI-nie, LANG-sam a-ber SI-cher.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "What comes with the burger?",
+      "german": "Was ist in dem Burger dabei?",
+      "transliteration": "Vas ist in dem BUR-ger da-bei?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Can I get it medium rare?",
+      "german": "Kann ich es mittelgar bestellen?",
+      "transliteration": "Kann ich es MIT-tel-gar be-stel-len?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Do you have vegetarian pasta?",
+      "german": "Habt ihr vegetarische Pasta?",
+      "transliteration": "Habt ihr veg-e-ta-ri-sche PAS-ta?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I’m allergic to peanuts.",
+      "german": "Ich bin allergisch gegen Erdnüsse.",
+      "transliteration": "Ich bin al-ler-gisch GE-gen ERD-nüs-se.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Is there anything sugar-free?",
+      "german": "Gibt es etwas ohne Zucker?",
+      "transliteration": "Gibt es et-was OH-ne Zu-cker?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "Can we add extra cheese?",
+      "german": "Kann man extra Käse dazu bestellen?",
+      "transliteration": "Kann man EX-tra KÄ-se da-zu be-stel-len?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I’ll take the chef’s special.",
+      "german": "Ich nehme die Empfehlung des Kochs.",
+      "transliteration": "Ich neh-me die Emp-feh-lung des KOCHS.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T12:29:49.546343"
     }
   ],
-  "last_updated": "2026-12-18T22:51:45.185540"
+  "last_updated": "2026-12-19T12:29:49.546343"
 }
