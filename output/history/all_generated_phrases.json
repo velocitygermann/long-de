@@ -40433,7 +40433,399 @@
       "transliteration": "Ich neh-me die Emp-feh-lung des KOCHS.",
       "category": "Ordering Food & Dining",
       "generated_at": "2026-12-19T12:29:49.546343"
+    },
+    {
+      "english": "I need a prescription renewal",
+      "german": "Ich brauche eine ärztliche Verlängerung.",
+      "transliteration": "Ich BRAUCH-e eine ARZT-liche VER-Län-ger-ung.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Where is the pharmacy counter?",
+      "german": "Wo ist die Apotheke am Schalter?",
+      "transliteration": "WO ist die AP-o-the-ke am SCHAL-ter?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I’d like to ask about dosage",
+      "german": "Ich möchte die Dosierung kurz besprechen.",
+      "transliteration": "ICH MÖCH-te die DO-sie-rung KURZ be-SPRE-chen.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Is there anything non-drowsy?",
+      "german": "Gibt es etwas, das nicht müde macht?",
+      "transliteration": "GIBT es ET-was, das nicht MÜ-de macht?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Do you have home delivery?",
+      "german": "Liefern Sie auch nach Hause?",
+      "transliteration": "LIE-Fern Sie AUCH nach HAU-se?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I need help understanding this label",
+      "german": "Können Sie mir das Etikett erklären?",
+      "transliteration": "KÖN-nen Sie MIR das E-ti-kett ER-Klä-ren?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "My skin reaction is getting worse",
+      "german": "Meine Hautreaktion wird schlimmer.",
+      "transliteration": "MEI-ne HAUT-re-ak-ti-on wird SCHLIM-mer.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I feel calm before the meeting.",
+      "german": "Ich bin ruhig, bevor das Meeting beginnt.",
+      "transliteration": "Ich BIN RUHIG, BEVOR das MEET-ing beginnt.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "That song made me nostalgic.",
+      "german": "Der Song bringt mir sofort Nostalgie.",
+      "transliteration": "Der SONG bringt MIR soFORT NOSTALgie.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I’m disappointed, but I’ll try again.",
+      "german": "Ich bin enttäuscht, aber ich versuche es nochmal.",
+      "transliteration": "Ich bin ENT-TÄUSCHT, aber ich VER-SU-che es NOCHMAL.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I feel relieved I locked the door.",
+      "german": "Ich bin erleichtert, dass ich die Tür abgeschlossen habe.",
+      "transliteration": "Ich bin ER-LEICHT-ert, DASS ich die TÜR ab-GE-schlos-sen HA-be.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I’m embarrassed about my messy room.",
+      "german": "Ich schäme mich für mein unordentliches Zimmer.",
+      "transliteration": "Ich SCHÄME mich für mein un-ORD-ent-liches ZIM-mer.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I get defensive when you criticize me.",
+      "german": "Ich werde schnell defensiv, wenn du mich kritisierst.",
+      "transliteration": "Ich wer-de SCHNELL de-FEN-siv, wenn du mich kri-TI-sierst.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I’m feeling grateful for this moment.",
+      "german": "Ich bin dankbar für diesen Moment, wirklich.",
+      "transliteration": "Ich bin DANKbar für DIE-sen MO-ment, wirk-lich.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Do you have cinnamon rolls today?",
+      "german": "Habt ihr heute Zimtschnecken?",
+      "transliteration": "HABt ihr heu-te ZIMSchne-cken?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Can I get a plain croissant?",
+      "german": "Kann ich bitte ein normales Croissant bekommen?",
+      "transliteration": "KANn ich bit-te ein NOR-ma-les KROAs-san bekom-men?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Is your bread good for toast?",
+      "german": "Ist euer Brot auch für Toast geeignet?",
+      "transliteration": "IST eu-er BROT auch für TOAST ge-EIG-net?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Do you sell whole wheat rolls?",
+      "german": "Verkauft ihr Dinkelbrötchen oder Vollkornbrötchen?",
+      "transliteration": "VER-kauft ihr DIN-kelbröt-chen oder VOLL-kornbröt-chen?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Any butter and jam for my toast?",
+      "german": "Gibt es Butter und Marmelade zum Toast?",
+      "transliteration": "GIBt es BUT-ter und MAR-me-la-de zum TOAST?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "What flavors are your macaroons?",
+      "german": "Welche Sorten haben eure Macarons?",
+      "transliteration": "WEL-che Sor-ten HA-ben eu-re MA-ka-RONS?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Do you offer a sandwich on baguette?",
+      "german": "Habt ihr Sandwiches im Baguette?",
+      "transliteration": "HABt ihr SANd-wiCHES im BA-guet-te?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Let’s agree on a deadline today.",
+      "german": "Lass uns heute eine klare Frist festlegen.",
+      "transliteration": "Lass uns HEUTE eine KLARE Frist festlegen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I want to map the next steps.",
+      "german": "Ich möchte die nächsten Schritte durchgehen.",
+      "transliteration": "Ich möchte die NÄCHSTEN Schritte durchgehen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "What time slot is easiest for you?",
+      "german": "Welcher Zeitfenster passt dir am besten?",
+      "transliteration": "Welcher ZEITfenster passt dir AM besten?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Let’s plan around your busy hours.",
+      "german": "Lass uns um deine vollen Zeiten herum planen.",
+      "transliteration": "Lass uns um DEINE vollen ZEITEN herum PLANen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Can we confirm the contact person?",
+      "german": "Können wir die zuständige Person festmachen?",
+      "transliteration": "KÖnnen wir die ZUSTÄNDIGE Person festmachen?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I’ll bring ideas for the itinerary.",
+      "german": "Ich bring Ideen für die Route mit.",
+      "transliteration": "Ich bring IDEEN für die ROUte mit.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "We should choose a comfortable meeting spot.",
+      "german": "Wir sollten einen guten Treffpunkt wählen.",
+      "transliteration": "Wir sollten einen GUTen TREFFpunkt wählen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "What’s the best deal right now?",
+      "german": "Was ist gerade das beste Angebot?",
+      "transliteration": "vaS IST GERADE das beste ANGEBOT",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Can I pay contactless here?",
+      "german": "Kann ich hier kontaktlos bezahlen?",
+      "transliteration": "kann ich HIER konTaktlos beZAHLEN",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Do you take cash or card?",
+      "german": "Nehmen Sie Bargeld oder Karte?",
+      "transliteration": "nehmen sie BARgeld oder KARte",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Can I return this if it breaks?",
+      "german": "Kann ich das zurückgeben, wenn es kaputtgeht?",
+      "transliteration": "kann ich das ZURÜCKgeben, WENN es KAPUTTgeht",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Do you have price drops this week?",
+      "german": "Gibt es diese Woche Rabatte auf bestimmte Produkte?",
+      "transliteration": "GIBT es diEse WOche raBATte auf beSTIMMte PRODUKte",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "How much is the small size?",
+      "german": "Wie viel kostet die kleine Größe?",
+      "transliteration": "wie VIEL KOStet die KLEine GRÖße",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Is this on sale today, please?",
+      "german": "Ist das heute im Angebot, bitte?",
+      "transliteration": "ist das HEUte IM ANgebot, BITte",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Text me when you’re free?",
+      "german": "Schreib mir, wenn du Zeit hast.",
+      "transliteration": "SHREIB mir, wenn DU ZEIT hast.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I saved your spot for coffee.",
+      "german": "Ich hab dir schon einen Platz für Kaffee reserviert.",
+      "transliteration": "ICH hab dir SCHON einen PLATZ für KAF-EE re-ser-VIERT.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Meet me outside, I’ll be quick.",
+      "german": "Triff mich draußen, ich bin gleich da.",
+      "transliteration": "TRIFF mich DRAUSSEN, ich BIN gleich DA.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Tell me something you love lately.",
+      "german": "Erzähl mir, was dich gerade begeistert.",
+      "transliteration": "ER-ZÄHL mir, WAS dich GE-RA-DE be-GEI-STERt.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I want a first kiss moment.",
+      "german": "Ich möchte einen richtigen Kuss-Moment mit dir.",
+      "transliteration": "ICH MÖCH-TE einen RICH-ti-gen KUSS-MO-MENT MIT dir.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Let’s walk and people-watch together.",
+      "german": "Wir gehen spazieren und schauen den Leuten zu.",
+      "transliteration": "WIR ge-hen SPA-ZIE-ren und SCHAU-en den LEU-ten zu.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "You make Mondays feel lighter.",
+      "german": "Du machst meine Montage leichter.",
+      "transliteration": "DU ma-chst MEINE MON-tags LEICH-ter.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I forgive myself, and move on.",
+      "german": "Ich verzeihe mir, und gehe weiter.",
+      "transliteration": "Ich FERZEI-he mir, und GE-he WEI-ter.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "One deep breath, then I begin.",
+      "german": "Ein tiefer Atemzug, dann fange ich an.",
+      "transliteration": "EIN tie-fer A-tem-zug, dann FAN-ge ich an.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I do the next right step.",
+      "german": "Ich mache den nächsten guten Schritt.",
+      "transliteration": "Ich MA-che den NEXT-en GU-ten SCHRITT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "My focus stays on what matters.",
+      "german": "Mein Fokus bleibt bei dem, was zählt.",
+      "transliteration": "MEIN FO-kus BLEIBT bei dem, was ZÄHLT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I let compliments land without doubt.",
+      "german": "Ich lasse Komplimente ankommen, ohne Zweifel.",
+      "transliteration": "Ich LAS-se KOM-pli-men-te AN-kom-men, oh-ne ZWEI-fel.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Today I choose curiosity over certainty.",
+      "german": "Heute wähle ich Neugier statt Gewissheit.",
+      "transliteration": "HEU-te WÄH-le ich NEU-gier STATT GE-wiss-heit.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I say what I need, calmly.",
+      "german": "Ich sage ruhig, was ich brauche.",
+      "transliteration": "Ich SA-ge RU-hig, was ich BRAU-che.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I melt when you text me",
+      "german": "Ich schmelze, wenn du mir schreibst.",
+      "transliteration": "ich SCHMELZE, wenn du mir SCHREIBST.",
+      "category": "Love",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Hold me, I trust you completely",
+      "german": "Halt mich fest, ich vertraue dir völlig.",
+      "transliteration": "halt mich FEST, ich VERTRAUE dir VÖLLIG.",
+      "category": "Love",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Your voice comforts me right now",
+      "german": "Deine Stimme beruhigt mich gerade.",
+      "transliteration": "DEINE STIMME BEruHIGT mich GERADE.",
+      "category": "Love",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "I want you in my everyday",
+      "german": "Ich will dich in meinem Alltag.",
+      "transliteration": "ich WILL dich in MEINEM ALLtag.",
+      "category": "Love",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "We belong, not just we meet",
+      "german": "Wir gehören zusammen, nicht nur für Momente.",
+      "transliteration": "wir GEHÖREN ZU-sam-men, nicht NUR für MOmen-te.",
+      "category": "Love",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Thank you for choosing patience with me",
+      "german": "Danke, dass du Geduld mit mir hast.",
+      "transliteration": "danKE, dass du GE-duld mit mir HAST.",
+      "category": "Love",
+      "generated_at": "2026-12-20T12:36:05.279366"
+    },
+    {
+      "english": "Let’s build something gentle together",
+      "german": "Lass uns etwas Sanftes zusammen aufbauen.",
+      "transliteration": "lass UNS etWAS SANFTES zuSAMmen AUFbau-en.",
+      "category": "Love",
+      "generated_at": "2026-12-20T12:36:05.279366"
     }
   ],
-  "last_updated": "2026-12-19T12:29:49.546343"
+  "last_updated": "2026-12-20T12:36:05.279366"
 }
