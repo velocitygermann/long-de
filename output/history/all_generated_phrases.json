@@ -41217,7 +41217,399 @@
       "transliteration": "Ich KANN PLÖtzlich nicht mehr KLAR spreCHEN.",
       "category": "Emergency & Health",
       "generated_at": "2026-12-21T15:45:27.335057"
+    },
+    {
+      "english": "Where is the ticket office?",
+      "german": "Wo ist der Fahrkartenverkauf?",
+      "transliteration": "VOH ist der FAHR-kah-ten-ver-kauf?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Do you have weekly tickets?",
+      "german": "Gibt es Wochenkarten?",
+      "transliteration": "GIBT es WOH-chen-kahr-ten?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Is there a student discount?",
+      "german": "Gibt es eine Ermäßigung für Studierende?",
+      "transliteration": "GIBT es ei-ne EH-rmäss-i-GUNG für SHTU-di-er-en-de?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Do I need a reservation?",
+      "german": "Brauche ich eine Reservierung?",
+      "transliteration": "BRAU-che ich ei-ne reh-ser-vee-RUNG?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Where can I get help?",
+      "german": "Wo kann ich Hilfe bekommen?",
+      "transliteration": "VOH kann ich HIHL-fe bekkommen?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Does this line have express stops?",
+      "german": "Hat diese Linie Expresshaltestellen?",
+      "transliteration": "HAT DIE-se lin-ee EX-pres-hal-te-STEL-len?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Is this route step-free accessible?",
+      "german": "Ist diese Strecke barrierefrei zugänglich?",
+      "transliteration": "IST DIE-se STRASS-se bah-ri-air-eh-fie zyugäng-lich?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "How do I get to the museum?",
+      "german": "Wie komme ich zum Museum?",
+      "transliteration": "VEE KOMM ich tsum muZAY-um",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Is there a pedestrian crossing nearby?",
+      "german": "Gibt es hier einen Fußgängerübergang?",
+      "transliteration": "gibt es hieR einEN FOOSGENGer-UBerGANG",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Can you tell me the nearest exit?",
+      "german": "Können Sie mir den nächsten Ausgang nennen?",
+      "transliteration": "KERnEN zi miR den NECHsten AUSgang NENN-en",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Which way is downtown from here?",
+      "german": "Wo geht es von hier aus in die Innenstadt?",
+      "transliteration": "vo geht es fon HIER aus in dee INnenSTADT",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Should I turn left at the corner?",
+      "german": "Soll ich an der Ecke links abbiegen?",
+      "transliteration": "zoll ich an der EK-ke LINKS abBIE-gen",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Where can I take the express bus?",
+      "german": "Wo fährt der Expressbus ab?",
+      "transliteration": "vo FAHRT der ex-PRESS-boos AB",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Is this route direct to the center?",
+      "german": "Führt diese Route direkt ins Zentrum?",
+      "transliteration": "FUERT dee-zə ROO-te dikT ins TSEN-trum",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I do ten minutes, then decide.",
+      "german": "Ich mache zehn Minuten, dann entscheide ich.",
+      "transliteration": "ikh MA-kə zehnts MINOO-tən, dan ENt-schei-də ikh",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "No mood, just the next sentence.",
+      "german": "Kein Gefühl, nur der nächste Satz.",
+      "transliteration": "kain GEFūl, nur der NEKste tsats",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I learn while coffee is brewing.",
+      "german": "Ich lerne, während der Kaffee zieht.",
+      "transliteration": "ikh LER-nə, WAI-lent der KAF-fee tsieht",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I set a timer and start now.",
+      "german": "Ich stelle einen Timer, und dann lege ich los.",
+      "transliteration": "ikh SHtelə EINen TIE-mər, unt dan LEH-ge ikh los",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Even mistakes are useful feedback.",
+      "german": "Auch Fehler sind hilfreiches Feedback.",
+      "transliteration": "Akh FEH-ler sind HILF-rei-ches FEEd-bak",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I study like a workout, repeat.",
+      "german": "Ich lerne wie ein Training, immer wieder.",
+      "transliteration": "ikh LER-nə vaim EIN trin-ing, IM-mer WIE-der",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Today I choose consistency over intensity.",
+      "german": "Heute wähle ich Kontinuität statt Intensität.",
+      "transliteration": "HOY-te vEhlə ikh kon-tin-oo-EE-tet statt in-ten-TSI-taet",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I don’t guess, I verify.",
+      "german": "Ich rätsele nicht, ich prüfe es.",
+      "transliteration": "ich RÄTsele nicht, ich PRÜfe es.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I set boundaries without apologizing.",
+      "german": "Ich ziehe Grenzen, ohne mich zu entschuldigen.",
+      "transliteration": "ich ZIEhe GRENzen, OHNE mich zu ENTschuldigen.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I can pause, then decide.",
+      "german": "Ich darf kurz innehalten, dann entscheiden.",
+      "transliteration": "ich DAF kurz INneHALten, dann ENTscheiden.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I keep my promises, even quietly.",
+      "german": "Ich halte meine Zusagen, auch wenn niemand zusieht.",
+      "transliteration": "ich HALte MEIne ZU sagen, AUCH wenn NIEmand ZU sieht.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I ask for help before it breaks me.",
+      "german": "Ich hole mir Hilfe, bevor alles bricht.",
+      "transliteration": "ich HOle mir HILfe, BEVOR ALLES bricht.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I face the hard part first.",
+      "german": "Ich gehe zuerst an das Schwierige.",
+      "transliteration": "ich GEhe ZUERST an das SCHWIERige.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "My pace is steady, not rushed.",
+      "german": "Mein Tempo ist ruhig, nicht gehetzt.",
+      "transliteration": "mein TEMpo ist RUHig, nicht GEhetzt.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Every day, I start with a smile",
+      "german": "Jeden Tag starte ich mit einem Lächeln",
+      "transliteration": "Yed-en Tag STAR-te ich mit ei-nem LÄ-cheln",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I let curiosity drive my questions",
+      "german": "Neugier führt mich, wenn ich frage",
+      "transliteration": "Noy-gir FÜHRT mich, wenn ich FRA-ge",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I borrow strength from my effort",
+      "german": "Ich hole mir Kraft aus meinem Einsatz",
+      "transliteration": "Ich HO-le mir KRAFT aus mei-nem EIN-satz",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Small wins inspire big momentum",
+      "german": "Kleine Erfolge geben mir Schwung",
+      "transliteration": "KLEI-ne ER-fol-ge GE-ben mir SCHWUNG",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I speak like I mean it",
+      "german": "Ich spreche, als würde ich es so meinen",
+      "transliteration": "Ich SPRE-che, ALS WÜR-de ich es so MEI-nen",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Today I choose brave, not perfect",
+      "german": "Heute wähle ich Mut, nicht Perfektion",
+      "transliteration": "HEU-te WÄH-le ich MOOt, nicht per-fekt-ION",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Kind words from strangers lift me",
+      "german": "Nettes Lob von Fremden trägt mich",
+      "transliteration": "NET-tes lob von FREM-den TRÄGT mich",
+      "category": "Inspiration",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I’m calling about the package delivery.",
+      "german": "Ich rufe wegen der Paketlieferung an.",
+      "transliteration": "ikh ROO-fuh vay-geh der PAHk-et-LEE-fuh-rung AN",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Hello, it’s me, calling now.",
+      "german": "Hallo, hier bin ich, ich rufe gerade an.",
+      "transliteration": "HAl-lo, HIER bin ikh, ikh ROO-fuh GAH-rade AN",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Did you get my email too?",
+      "german": "Hast du meine E-Mail auch bekommen?",
+      "transliteration": "Hast du MEY-nuh EE-meyl OOK bekommen",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I left a message, please check.",
+      "german": "Ich habe eine Nachricht hinterlassen, bitte schau nach.",
+      "transliteration": "ikh HAH-buh ey-neh NAHkh-riKt hIn-ter-lAHS-en, BIT-te shau naakh",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "My call dropped, can we try again?",
+      "german": "Mein Anruf ist abgebrochen, können wir es nochmal versuchen?",
+      "transliteration": "mayn AN-ruf ist ab-ge-BROH-khen, KÖN-nen wir es NACH-mall fer-SOO-khen",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Sorry, I’m driving, I’ll call later.",
+      "german": "Entschuldigung, ich fahre gerade, ich rufe später an.",
+      "transliteration": "ent-SCHUL-di-goong ikh FAH-re GAH-rade, ikh ROO-fuh SHPAY-ter an",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Could you send a quick confirmation?",
+      "german": "Kannst du kurz eine Bestätigung schicken?",
+      "transliteration": "KANNst du kurz ay-neh beh-TSHTI-goong shIK-ken",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Can you explain the steps to me?",
+      "german": "Kannst du mir die Schritte erklären, bitte?",
+      "transliteration": "KANNST du mir die SCHRIT-te er-KLÄ-ren, BIT-te?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Is there a special place for this?",
+      "german": "Gibt es dafür einen besonderen Ort?",
+      "transliteration": "GIBT es DA-für ei-nen BE-son-deren ORT?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Do you make something by hand?",
+      "german": "Macht ihr dabei etwas selbst, mit den Händen?",
+      "transliteration": "MACHT ihr da-bei et-was SELBST, mit den HÄn-den?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "What part feels most important to you?",
+      "german": "Welcher Teil ist dir am wichtigsten?",
+      "transliteration": "WEL-cher TEIL ist DIR am WICH-tigs-ten?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "How does it start, like the first moment?",
+      "german": "Wie beginnt es genau, mit welchem Moment?",
+      "transliteration": "WIE be-GINNT es GEN-AU, mit wel-CHEM MO-ment?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "What customs happen after everyone finishes eating?",
+      "german": "Was macht ihr danach, wenn alle fertig gegessen haben?",
+      "transliteration": "WAS macht ihr DA- nach, WENN al-le FER-tig ge-ES-sen ha-ben?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "Do people bring homemade items, or shop?",
+      "german": "Bringt man eher selbstgemachte Sachen, oder kauft man?",
+      "transliteration": "BRINGT man E-her selbst-ge-MACHTE SA-chen, O-der KAUFT man?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "i m down, but give me context",
+      "german": "Ich bin dabei, aber gib mir kurz den Kontext.",
+      "transliteration": "Ich bin DABEI, aber gib mir kurz den KONtext.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "no cap, that was actually good",
+      "german": "Ohne Scheiß, das war echt gut.",
+      "transliteration": "Ohne SCHEIß, das war echt GUT.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "keep it real with me for once",
+      "german": "Halte es mal ehrlich, bitte.",
+      "transliteration": "Halte es mal EHRlich, BITte.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "i m not trying to start drama",
+      "german": "Ich will kein Drama anheizen.",
+      "transliteration": "Ich will KEIN DRAMa anHEIzen.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "that s wild, i m speechless",
+      "german": "Krass, ich bin echt sprachlos.",
+      "transliteration": "KRASS, ich bin echt SPRACHlos.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "i m gonna need proof",
+      "german": "Ich brauch dafür einen Beleg.",
+      "transliteration": "Ich BRAUCH dafür eiNEN BELEG.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "sounds like bs to me",
+      "german": "Das klingt für mich nach Quatsch.",
+      "transliteration": "Das KLINGt für mich nach QUATSCH.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T14:20:30.833112"
     }
   ],
-  "last_updated": "2026-12-21T15:45:27.335057"
+  "last_updated": "2026-12-22T14:20:30.833112"
 }
