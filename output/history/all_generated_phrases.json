@@ -41609,7 +41609,399 @@
       "transliteration": "Das KLINGt für mich nach QUATSCH.",
       "category": "Common Native Slang",
       "generated_at": "2026-12-22T14:20:30.833112"
+    },
+    {
+      "english": "I learn fast from what fails.",
+      "german": "Ich lerne schnell aus dem Scheitern.",
+      "transliteration": "ich LERNE SCHNELL aus dem SCHEITERN",
+      "category": "Success",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I show up, even on low days.",
+      "german": "Ich erscheine, auch an schlechten Tagen.",
+      "transliteration": "ich ERSCHEINE, auch an SCHLECHTEN TAGEN",
+      "category": "Success",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I start small, then scale up.",
+      "german": "Ich beginne klein, dann skaliere ich.",
+      "transliteration": "ich BEGINNE KLEIN, dann SKALIER ich",
+      "category": "Success",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Consistency beats intensity, day after day.",
+      "german": "Konsequenz schlägt Intensität, Tag für Tag.",
+      "transliteration": "kon-SE-QUENZ SCHLÄGT in-ten-SI-TÄT, tag für tag",
+      "category": "Success",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I ask one good question today.",
+      "german": "Ich stelle heute nur eine gute Frage.",
+      "transliteration": "ich stel-le HEUTE nur EI-ne gu-te FRAGE",
+      "category": "Success",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I turn feedback into my next move.",
+      "german": "Ich mache aus Feedback meine nächste Bewegung.",
+      "transliteration": "ich ma-che AUS feed-BACK mei-ne NÄCHSTE BEWEGUNG",
+      "category": "Success",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I remove obstacles before they grow.",
+      "german": "Ich räume Hindernisse weg, bevor sie wachsen.",
+      "transliteration": "ich RÄU-ME hin-DER-nis-se WEG, be-VOR sie WACH-sen",
+      "category": "Success",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I let my jaw drop, gently.",
+      "german": "Ich lasse meinen Kiefer los, ganz sanft.",
+      "transliteration": "Ich LASSE meinen KIEFER los, ganz SANFT.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "My chest unclenches, I notice.",
+      "german": "Mein Brustkorb entspannt sich, ich merke es.",
+      "transliteration": "Mein BRUSTKORB entSPANNt sich, ich MERKE es.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I pause, then I choose kindness.",
+      "german": "Ich halte kurz inne, und wähle Güte.",
+      "transliteration": "Ich HALTE kurz INNE, und WÄHLE GÜTE.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Breathe in, and soften the edges.",
+      "german": "Atme ein, und mach die Ränder weich.",
+      "transliteration": "ATME ein, und MACH die RÄNDER weich.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I stop scrolling for a minute.",
+      "german": "Ich höre für eine Minute mit dem Scrollen auf.",
+      "transliteration": "Ich HÖRE für eine MINUTE mit dem SCROLLen auf.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I name one thing I can control.",
+      "german": "Ich nenne eine Sache, die ich beeinflussen kann.",
+      "transliteration": "Ich NENNE eine SACHE, die ich BEINflussen kann.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "When stress rises, I label it.",
+      "german": "Wenn Stress hochkommt, benenne ich ihn.",
+      "transliteration": "Wenn STRESS hochKOMMT, BENENNE ich ihn.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Thanks for listening all the way",
+      "german": "Danke, dass du mir wirklich zuhörst.",
+      "transliteration": "DAH-nke, dass du MIR wirk-lich ZU-HÖRST.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I appreciate your calm, steady tone",
+      "german": "Ich schätze deinen ruhigen, festen Ton.",
+      "transliteration": "ICH SCHÄT-ze dei-nen RU-hi-gen, FEST-en TON.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "That was kind, and it meant a lot",
+      "german": "Das war freundlich, und es hat mir viel bedeutet.",
+      "transliteration": "DAS war FREUND-lich, und es hat MIR VIEL be-DEU-tet.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "You made it easier for me",
+      "german": "Du machst es mir leichter.",
+      "transliteration": "DU machst es MIR LEICH-ter.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I’ll speak kindly, even under stress",
+      "german": "Ich will freundlich sprechen, auch wenn ich gestresst bin.",
+      "transliteration": "ICH will FREUND-lich spre-chen, AUCH wenn ich GE-STRESS-t bin.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Your words felt respectful, genuinely",
+      "german": "Deine Worte klangen respektvoll, wirklich.",
+      "transliteration": "DEI-ne WOR-te KLANG-en res-PEKT-voll, WIRK-lich.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "We can be honest without being harsh",
+      "german": "Wir können ehrlich sein, ohne hart zu sein.",
+      "transliteration": "WIR kön-nen EH-Rlich sein, OH-ne hart zu SEIN.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I keep the habit, not the mood.",
+      "german": "Ich halte die Gewohnheit fest, nicht die Stimmung.",
+      "transliteration": "ich HALTE die GEWOHNHEIT fest, nicht die STIMMUNG",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "When I stumble, I continue anyway.",
+      "german": "Wenn ich stolpere, mache ich trotzdem weiter.",
+      "transliteration": "wenn ich STOLPERE, MAche ich TROTZDEM WEITER",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I set a timer, then just start.",
+      "german": "Ich stelle einen Timer, und dann starte ich einfach.",
+      "transliteration": "ich STELLE einen TAI-mer, und dann STARte ich EINFACH",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I do it messy, then improve.",
+      "german": "Ich mache es erst mal chaotisch, dann wird es besser.",
+      "transliteration": "ich ma-che es ERST mal CHAOTisch, dann WIRD es BESSER",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I show up early, even nervous.",
+      "german": "Ich komme früh, auch wenn ich nervös bin.",
+      "transliteration": "ich KOMme FRÜH, auch wenn ich NÄRVÖS bin",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I practice the next rep, not the outcome.",
+      "german": "Ich trainiere die nächste Wiederholung, nicht das Ergebnis.",
+      "transliteration": "ich TRAIniere die NÄCHSTE WIEDERholung, nicht das ERGEBNIS",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "No big speech, just one steady step.",
+      "german": "Keine große Rede, nur ein ruhiger Schritt nach vorn.",
+      "transliteration": "KEI-ne GROSse REde, nur ein RUHiger SCHRITT nach VORN",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Thanks for saying you understand",
+      "german": "Danke, dass du es jetzt verstehst.",
+      "transliteration": "DAHN-keh, dass du es JEHTZt ver-SHTEHST.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I appreciate your honesty, truly",
+      "german": "Ich schätze deine Ehrlichkeit, wirklich.",
+      "transliteration": "ikh SHÄT-tshe deh-EHR-lich-kait, VIRK-lich.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I’m ready to unclench now",
+      "german": "Ich bin bereit, die Fäuste loszulassen.",
+      "transliteration": "ikh bin beh-REIT, dee FÄOOS-teh LOS-zoo-LAH-sen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Can we reset our tone together?",
+      "german": "Können wir unseren Ton zusammen neu einstellen?",
+      "transliteration": "KÖN-nen wir un-SER-en Tone ZOO-sah-men EIN-stel-len?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I forgive you, but boundaries stay",
+      "german": "Ich verzeihe dir, aber Grenzen bleiben.",
+      "transliteration": "ikh ver-ZEI-he dir, A-ber GREN-tsehn BLEI-ben.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Let’s move slowly, step by step",
+      "german": "Lass uns langsam machen, Schritt für Schritt.",
+      "transliteration": "LAS uns LANG-sam mah-chen, SHRIHT for SHRIHT.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I heard you, and I accept",
+      "german": "Ich habe dich gehört, und ich akzeptiere es.",
+      "transliteration": "ikh HA-bhe dih G-HÖRT, oond ikh ak-TSAP-tie-reh es.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I wait, but I stay engaged.",
+      "german": "Ich warte, aber ich bleibe dran.",
+      "transliteration": "ICH warte, aber ich BLEIBE dran.",
+      "category": "Patience",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Slowly, my confidence grows again.",
+      "german": "Langsam wächst mein Selbstvertrauen wieder.",
+      "transliteration": "LANGsam wächst mein SELBSTvertrauen wieDER.",
+      "category": "Patience",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I can handle a long pause.",
+      "german": "Ich halte auch eine lange Pause aus.",
+      "transliteration": "ICH halte AUCH eine LANGE PauSE aus.",
+      "category": "Patience",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Let it be imperfect, I continue.",
+      "german": "Es darf unperfekt sein, ich mache weiter.",
+      "transliteration": "ES darf unPERFekt sein, ich maCHE WEIter.",
+      "category": "Patience",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I breathe out, then choose next.",
+      "german": "Ich atme aus, dann entscheide ich den nächsten Schritt.",
+      "transliteration": "ICH atme AUS, dann ENTscheide ich den NÄCHsten Schritt.",
+      "category": "Patience",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I don’t react fast, I listen first.",
+      "german": "Ich reagiere nicht sofort, ich höre erst zu.",
+      "transliteration": "ICH reAGIere nicht SOFORT, ich HÖRE erst zu.",
+      "category": "Patience",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Even delays mean progress, sometimes.",
+      "german": "Manchmal sind Verzögerungen auch Fortschritt.",
+      "transliteration": "MAchmal sind VERZögerungen AUCH FORtschritt.",
+      "category": "Patience",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Joy shows up when I say yes",
+      "german": "Freude kommt, wenn ich Ja sage.",
+      "transliteration": "FREU-de komT, wenn ich JA sa-ge.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "A small compliment makes me glow",
+      "german": "Ein kleines Lob lässt mich strahlen.",
+      "transliteration": "ein klei-nes lob LÄSST mich STRAH-len.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I feel joy in my morning",
+      "german": "Ich spüre Freude in meinem Morgen.",
+      "transliteration": "ich SPÜ-re FREU-de in mei-nem MOR-gen.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Joy finds me in the in-between",
+      "german": "Freude findet mich in den Pausen.",
+      "transliteration": "FREU-de fin-det mich in den pau-sen.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "My laugh surprises me in a good way",
+      "german": "Mein Lachen überrascht mich auf gute Weise.",
+      "transliteration": "mein LA-chen ü-ber-rascht mich auf gu-te WEI-se.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "I breathe out, and joy stays",
+      "german": "Ich atme aus, und die Freude bleibt.",
+      "transliteration": "ich AT-me aus, un di FREU-de bleibt.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Even dishes feel lighter today",
+      "german": "Selbst beim Abwasch fühlt sich alles leichter an.",
+      "transliteration": "ZELBST beim AB-wasch fühlt sich AL-les LICH-ter an.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Pick one kindness, do it now.",
+      "german": "Wähle eine kleine Freundlichkeit, und tu sie jetzt.",
+      "transliteration": "WÄH-le ei-ne KLEI-ne FREUND-lich-KEIT, und TU sie JETZT.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Tighten your routine, not your heart.",
+      "german": "Mach deine Routine fester, und dein Herz weicher.",
+      "transliteration": "Mach dei-ne RU-ti-ne FES-ter, und DEIN HERZ WEI-cher.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Write the next step, not the plan.",
+      "german": "Schreib den nächsten Schritt auf, nicht den ganzen Plan.",
+      "transliteration": "SCHREIB den NÄCHST-en SCHRITT AUF, nicht den GAN-zen PLAN.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Move for ten breaths, just starting.",
+      "german": "Mach zehn Atemzüge lang Bewegung, ganz klein anfangen.",
+      "transliteration": "Mach ZEHN A-tEM-zü-ge LANG BeWE-gung, ganz KLEIN AN-fan-gen.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Ask, what am I avoiding today?",
+      "german": "Frag dich, was ich heute vermeide, und schau drauf.",
+      "transliteration": "FRAG dich, WAS ich HEU-te ver-MEi-de, und SCHAU drauf.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Change one environment, change your habits.",
+      "german": "Ändere eine Umgebung, und deine Gewohnheiten folgen.",
+      "transliteration": "ÄN-de-re ei-ne UN-ge-bung, und DEI-ne GE-wohn-hei-ten FOL-gen.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Say it aloud, I can learn.",
+      "german": "Sprich laut, ich kann lernen, Schritt für Schritt.",
+      "transliteration": "SPRECH laut, ich KANN ler-nen, SCHRITT für SCHRITT.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-23T14:01:56.781291"
     }
   ],
-  "last_updated": "2026-12-22T14:20:30.833112"
+  "last_updated": "2026-12-23T14:01:56.781291"
 }
