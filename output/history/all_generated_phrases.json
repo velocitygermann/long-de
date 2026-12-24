@@ -42001,7 +42001,399 @@
       "transliteration": "SPRECH laut, ich KANN ler-nen, SCHRITT für SCHRITT.",
       "category": "Self Improvement",
       "generated_at": "2026-12-23T14:01:56.781291"
+    },
+    {
+      "english": "Can you check the pantry?",
+      "german": "Kannst du bitte den Vorratsschrank checken?",
+      "transliteration": "KANnst du BITte den VORratsschrank CHECKen?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I’ll vacuum the hallway, you rest.",
+      "german": "Ich sauge die Diele durch, du kannst dich ausruhen.",
+      "transliteration": "ICH SAUGE die DIELe DURCH, du KANNst dich AUSruhen.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Night routine starts in ten minutes.",
+      "german": "Der Abendablauf fängt in zehn Minuten an.",
+      "transliteration": "DER ABendABLAUF fängt in ZEHN MinuTen an.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Lights off, phones away for sleep.",
+      "german": "Licht aus, Handys weg für die Ruhe.",
+      "transliteration": "LICHT AUS, HANDYs WEG für die RUHE.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Did you feed the cat already?",
+      "german": "Hast du die Katze schon gefüttert?",
+      "transliteration": "HAST du die KATze SCHON geFÜTtert?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I’ll start laundry, you sort socks.",
+      "german": "Ich starte die Wäsche, du sortierst die Socken.",
+      "transliteration": "ICH STARte die WÄSche, du sorTIERst die SOCKen.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Let’s call it a calm evening.",
+      "german": "Lass uns einen ruhigen Abend daraus machen.",
+      "transliteration": "LASS uns einen RUHigen ABend daraUS MAchen.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Notice what you can control today.",
+      "german": "Beobachte, was du heute kontrollieren kannst.",
+      "transliteration": "BE-ob-ach-te, was DU heu-te kon-TROL-lie-ren KANNST.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Let actions match your values, quietly.",
+      "german": "Lass Taten zu deinen Werten passen, ganz still.",
+      "transliteration": "LASS Ta-ten zu DEI-nen WER-ten PAS-sen, ganz STILL.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Choose one small repair, then stop.",
+      "german": "Wähle eine kleine Reparatur, dann hör auf.",
+      "transliteration": "WÄH-le ei-ne KLEI-ne re-pa-ra-TUR, dann HÖR AUF.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "When you spiral, name the feeling.",
+      "german": "Wenn du dich verlierst, benenne das Gefühl.",
+      "transliteration": "WENN du dich ver-LIErst, BEN-ne das GE-FÜHL.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "You can be firm and still warm.",
+      "german": "Du kannst bestimmt sein und trotzdem warm bleiben.",
+      "transliteration": "Du KANNST be-STIMMT sein und TROTZ-dem warm BLEi-ben.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Ask for what you need, clearly.",
+      "german": "Frag nach dem, was du brauchst, ganz klar.",
+      "transliteration": "FRAG nach dem, was du BRAUCHST, ganz KLAR.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Not every thought deserves airtime.",
+      "german": "Nicht jeder Gedanke verdient Aufmerksamkeit.",
+      "transliteration": "NICHT je-der GE-dan-ke ver-DIENT AUF-merk-sam-KEIT.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I can start, then adjust.",
+      "german": "Ich kann anfangen, und dann anpassen.",
+      "transliteration": "Ich KANN ANFANGEN, und dann ANPassen.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I don’t rush, I choose clarity.",
+      "german": "Ich eile nicht, ich wähle Klarheit.",
+      "transliteration": "Ich EILE nicht, ich WÄHLE KLARHEIT.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I trust my effort, not hype.",
+      "german": "Ich vertraue meiner Arbeit, nicht dem Hype.",
+      "transliteration": "Ich VERtraue MEINER ARbeit, nicht dem HYPE.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I can be nervous and still win.",
+      "german": "Ich kann nervös sein, und trotzdem gewinnen.",
+      "transliteration": "Ich KANN NERVös sein, und TROTzdem GEWINNEN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I answer slowly when needed.",
+      "german": "Ich antworte langsam, wenn es nötig ist.",
+      "transliteration": "Ich ANtWORTE LANGsam, wenn es NÖtig ist.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Today I believe my own plan.",
+      "german": "Heute glaube ich an meinen Plan.",
+      "transliteration": "HEUTE glaube ich AN meinen PLAN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I set one tiny goal right now.",
+      "german": "Ich setze mir jetzt ein kleines Ziel.",
+      "transliteration": "Ich SETze mir JETZT ein KLEINES ZIEL.",
+      "category": "Confidence",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "What’s my real reason behind this?",
+      "german": "Was ist mein echter Zweck dahinter?",
+      "transliteration": "Was ist mein ECHTER Zweck DAHINTER?",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Let this be purposeful, not frantic.",
+      "german": "Lass es sinnvoll sein, nicht hektisch.",
+      "transliteration": "Lass es SINNVOLL sein, nicht HEKTISCH.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "How does this serve my life?",
+      "german": "Wie dient das meinem Leben?",
+      "transliteration": "Wie DIENT das meinem LEBEN?",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Choose actions that fit my why.",
+      "german": "Wähle Handlungen, die zu meinem Zweck passen.",
+      "transliteration": "WÄHle HANDLUNgen, die zu meiNEM Zweck PASSen.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I want clarity, then committed action.",
+      "german": "Ich will Klarheit, dann entschlossenes Handeln.",
+      "transliteration": "Ich will KLARheit, dann ENTschlossenes HANdeln.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "This has a job to do.",
+      "german": "Das hat seinen Zweck, ganz klar.",
+      "transliteration": "Das HAT seinen ZWECK, ganz KLAR.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I’m designing my day for meaning.",
+      "german": "Ich gestalte meinen Tag mit Sinn.",
+      "transliteration": "Ich GESTALte meinen TAG mit SINN.",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I train my focus daily, calmly.",
+      "german": "Ich trainiere meinen Fokus täglich, ruhig.",
+      "transliteration": "Ich TRAINIERE meinen FOKUS TÄGLICH, RUHIG.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I celebrate improvements, even when tiny.",
+      "german": "Ich feiere Verbesserungen, auch wenn sie klein sind.",
+      "transliteration": "Ich FEIERE VERBESSERUNGEN, auch wenn sie KLEIN sind.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I choose one priority, then act.",
+      "german": "Ich wähle eine Priorität, und dann handele ich.",
+      "transliteration": "Ich WÄHLE eine PRIorität, und dann HANDELE ich.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I learn by doing, not guessing.",
+      "german": "Ich lerne durch Tun, nicht durch Raten.",
+      "transliteration": "Ich LERNE durch TUN, nicht durch RATEN.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "My habits get easier with repetition.",
+      "german": "Meine Gewohnheiten werden mit Wiederholung leichter.",
+      "transliteration": "Meine GEWOHNHEITEN werden mit WIEDERHOLUNG LEICHTER.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I replace excuses with specific actions.",
+      "german": "Ich ersetze Ausreden durch konkrete Schritte.",
+      "transliteration": "Ich ERSETZE AUSeDEn durch KONKRETE SCHRITTE.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I ask, then I listen for answers.",
+      "german": "Ich frage, und dann höre ich wirklich zu.",
+      "transliteration": "Ich FRAge, und dann HÖRE ich WIRKLICH ZU.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Yes, I agree, especially on that.",
+      "german": "Ja, ich stimme zu, vor allem dabei.",
+      "transliteration": "Ja, ich stimme ZU, VOR allem DAb ei.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "That sounds good, but I have a question.",
+      "german": "Das klingt gut, aber ich habe eine Frage.",
+      "transliteration": "Das klingt GUT, aber ich HAb e NE F RAge.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I’m comfortable with this plan.",
+      "german": "Mit diesem Plan fühle ich mich wohl.",
+      "transliteration": "Mit DIEsem PLAN fühle ich mich WOHL.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I agree, and we should act quickly.",
+      "german": "Ich bin dafür, und wir sollten zügig handeln.",
+      "transliteration": "ICH bin daFÜR, und WIR sollten ZÜGig HANdeln.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "No, I can’t go along with that.",
+      "german": "Nein, das kann ich so nicht mitmachen.",
+      "transliteration": "Nein, das KANN ich SO nicht MITma chen.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I get it, but I disagree on one point.",
+      "german": "Ich verstehe das, aber ich sehe das anders bei einem Punkt.",
+      "transliteration": "Ich VERstehe das, aber ich SEHE das ANDers bei ei-nem PUNKT.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I’m with you, that’s the sensible choice.",
+      "german": "Ich bin bei dir, das ist die vernünftige Wahl.",
+      "transliteration": "Ich BIN bei dir, das IST die verNÜnftige WAHL.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Hey, I'm glad you made it.",
+      "german": "Hey, schön dass du da bist.",
+      "transliteration": "Hey, SCHÖN dass du da BIST.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Welcome, great to meet you here.",
+      "german": "Willkommen, schön, dass wir uns hier treffen.",
+      "transliteration": "WILLKOMMEN, schön, dass WIR uns HIER treffen.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "How do you want to be called?",
+      "german": "Wie möchtest du genannt werden?",
+      "transliteration": "Wie MÖCHTEST du GENANNT werden?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "First time here, right?",
+      "german": "Bist du zum ersten Mal hier?",
+      "transliteration": "BIST du zum ERSTEN Mal HIER?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "I like your smile, it helps.",
+      "german": "Dein Lächeln ist ansteckend.",
+      "transliteration": "DEIN LÄCHELN ist anSTECKEND.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "What brings you to this event?",
+      "german": "Was führt dich zu dieser Veranstaltung?",
+      "transliteration": "Was FÜHRT dich zu DIESER Veranstaltung?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Let’s start simple, what’s your focus?",
+      "german": "Lass uns einfach anfangen, worauf konzentrierst du dich?",
+      "transliteration": "LASS uns EINfach ANfangen, worauf konZENTrierst du dich?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Is the forecast reliable today?",
+      "german": "Ist die Wettervorhersage heute zuverlässig?",
+      "transliteration": "Ist die Wettervorhersage HEUTE zuverLAESSig?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "What’s the temperature like right now?",
+      "german": "Wie warm oder kalt ist es gerade?",
+      "transliteration": "Wie WAERM oder KALT ist es GERAde?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Looks like sunset clouds are coming.",
+      "german": "Die Wolken zum Abend sehen spannend aus.",
+      "transliteration": "Die WOLken zum ABend sehen SPANNend aus.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Do you think the sun will break through?",
+      "german": "Glaubst du, die Sonne kommt noch durch?",
+      "transliteration": "Glaubst DU, die SONne kommt noch DURCH?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "My umbrella just barely fits.",
+      "german": "Mein Regenschirm passt fast gar nicht.",
+      "transliteration": "Mein REgenSCHIRM passt fast gar NICHT.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "The sky’s a little too gray.",
+      "german": "Der Himmel ist gerade ziemlich grau.",
+      "transliteration": "Der HIMmel ist GERAde ziemLICH grau.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Are we in for strong winds?",
+      "german": "Müssen wir mit starkem Wind rechnen?",
+      "transliteration": "MUESsen wir mit STARKem Wind REchnen?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T14:04:57.352480"
     }
   ],
-  "last_updated": "2026-12-23T14:01:56.781291"
+  "last_updated": "2026-12-24T14:04:57.352480"
 }
