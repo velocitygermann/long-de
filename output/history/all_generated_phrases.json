@@ -42393,7 +42393,399 @@
       "transliteration": "MUESsen wir mit STARKem Wind REchnen?",
       "category": "Weather & Small Talk",
       "generated_at": "2026-12-24T14:04:57.352480"
+    },
+    {
+      "english": "Which line is for passport control?",
+      "german": "Welche Linie ist für die Passkontrolle?",
+      "transliteration": "VEL- che LIN-ee ist FEER dee pass-KONT-role?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I think my flight is delayed, right?",
+      "german": "Ich glaube, mein Flug hat sich verspätet, stimmt das?",
+      "transliteration": "ICH GLAU-be, mein FLOOK hat sich fer-SPÄ-tet, STIMMT das?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Where can I change some money?",
+      "german": "Wo kann ich Geld wechseln?",
+      "transliteration": "VO kann ich GELLT WECHEL-n?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Can I get a gate map please?",
+      "german": "Können Sie mir bitte eine Gate-Map geben?",
+      "transliteration": "KÄN-nen ZEE mir BIT-tei eine gate-map geben?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I need a trolley for my bags.",
+      "german": "Ich brauche einen Gepäckwagen.",
+      "transliteration": "ICH BRUUK-eh ei-nen GE-päck-wah-gen.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Where is the pharmacy in the terminal?",
+      "german": "Wo ist hier die Apotheke?",
+      "transliteration": "VO ist hier dee ap-oh-THE-ke?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Do you have help for families?",
+      "german": "Gibt es Unterstützung für Familien?",
+      "transliteration": "GIBT es UN-ter-stüt-tsung FEER FA-mi-lee-en?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Can I pause my card now?",
+      "german": "Kann ich meine Karte jetzt sperren?",
+      "transliteration": "Kann ich MEINE KAR-te jetzt SPER-ren?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I lost my card, help!",
+      "german": "Ich habe meine Karte verloren, bitte helfen Sie!",
+      "transliteration": "ich HA-be MEI-ne KAR-te ver-LO-ren, bit-te HEL-fen Sie!",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Is this fee charged per month?",
+      "german": "Gilt diese Gebühr pro Monat?",
+      "transliteration": "GILT die-se GEBuhr pro MO-nat?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Why was my payment declined?",
+      "german": "Warum wurde meine Zahlung abgelehnt?",
+      "transliteration": "WAR-um WUR-de mei-ne ZAHL-ung ab-ge-LEHNT?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Can you resend my PIN?",
+      "german": "Können Sie mir meine PIN neu zusenden?",
+      "transliteration": "KÖN-nen Sie mir mei-ne PIN neu zu-SEN-den?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "What is your daily transfer limit?",
+      "german": "Wie hoch ist Ihr tägliches Überweisungslimit?",
+      "transliteration": "Wie HOCH ist IHR TÄG-li-ches ü-ber-WEIS-ungs-li-mit?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I want a receipt for that transfer.",
+      "german": "Ich möchte eine Bestätigung für diese Überweisung.",
+      "transliteration": "ich MÖCH-te ei-ne BE-stä-ti-gung für DIE-se ü-ber-WEIS-ung.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "What are your most popular dishes?",
+      "german": "Was sind eure beliebtesten Gerichte?",
+      "transliteration": "VAS sind EURE beliebtesten GEriHte?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Can I see the allergy options?",
+      "german": "Kann ich mir die Allergene anschauen?",
+      "transliteration": "KANN ich MIR die ALlerGEne ANschauEN?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Is there a lower-salt option?",
+      "german": "Gibt es eine Variante mit weniger Salz?",
+      "transliteration": "GIBT es eiNE VARianTE mit WENiger SALTs?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Could I get a small portion?",
+      "german": "Kann ich eine kleine Portion bekommen?",
+      "transliteration": "KANN ich eiNE KLEine PORtioN BEkomMEN?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "What do you recommend for first-timers?",
+      "german": "Was empfehlen Sie für Erstbesucher?",
+      "transliteration": "WAS empFEhLEn ZIE für ERSTbeSUCHer?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Do you have any fresh seasonal specials?",
+      "german": "Gibt es frische saisonale Spezialitäten?",
+      "transliteration": "GIBT es FRische saISoNAle SPEziaLitäten?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Can I switch the drink to tea?",
+      "german": "Kann ich das Getränk gegen Tee tauschen?",
+      "transliteration": "KANN ich das GEtränk gegen TEE tausCHen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Say yes to rest without guilt.",
+      "german": "Sag Ja zu Ruhe ohne schlechtes Gewissen.",
+      "transliteration": "Sag JA zu RUHE ohne SCHLECHTES G-EWISSEN.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Notice three things that feel good.",
+      "german": "Bemerke drei Dinge, die sich gut anfühlen.",
+      "transliteration": "BEMERKE drei DINGE, die sich GUT ANFÜHLEN.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Write down one good moment now.",
+      "german": "Schreib jetzt einen guten Moment auf.",
+      "transliteration": "SCHREIB jetzt einen GUTEN MOMENT AUF.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Take a slow shower, breathe steam.",
+      "german": "Nimm dir eine langsame Dusche, atme den Dampf.",
+      "transliteration": "NIMM dir eine LANGSAME DUSCHE, ATM-E den DAMPF.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Let your shoes hit the pavement.",
+      "german": "Lass deine Schuhe auf dem Boden laufen.",
+      "transliteration": "LASS deine SCHUHE auf dem BOden LAUFEN.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Open your fridge, choose what nourishes.",
+      "german": "Öffne den Kühlschrank, nimm dir was, das dich nährt.",
+      "transliteration": "ÖFFNE den KÜHLschrank, NIMM dir WAS, das DICH NÄHRT.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Text, then walk away from the screen.",
+      "german": "Schick die Nachricht ab, und geh dann weg vom Bildschirm.",
+      "transliteration": "SCHICK die NACHricht ab, und GEH dann WEG vom BILDSCHIRM.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I do it, even if it hurts.",
+      "german": "Ich mach das, auch wenn es wehtut.",
+      "transliteration": "Ich mach DAS, auch WENN es WEHTUT.",
+      "category": "Courage",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I stay steady when I feel shaky.",
+      "german": "Ich bleib ruhig, auch wenn mir mulmig ist.",
+      "transliteration": "Ich BLEIB RUHIG, auch WENN mir MULMIG ist.",
+      "category": "Courage",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I say it once, then let it go.",
+      "german": "Ich sag es einmal, dann lass ich los.",
+      "transliteration": "Ich SAG es EINmal, DANN lass ich LOS.",
+      "category": "Courage",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I ask the question I’m avoiding.",
+      "german": "Ich frag das, was ich sonst vermeide.",
+      "transliteration": "Ich FRAG das, was ich sonst VERMEIDE.",
+      "category": "Courage",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I can change my mind in public.",
+      "german": "Ich kann meinen Standpunkt ändern, mitten im Gespräch.",
+      "transliteration": "Ich KANN meinen STANDpunkt ÄNDern, MITten im GE-spräch.",
+      "category": "Courage",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I don’t over-explain, I choose clarity.",
+      "german": "Ich erklär nicht zu viel, ich wähle Klarheit.",
+      "transliteration": "Ich ERKLÄR nicht ZU VIEL, ich WÄHle KLAReit.",
+      "category": "Courage",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I make the call, no more waiting.",
+      "german": "Ich ruf jetzt an, ich warte nicht mehr.",
+      "transliteration": "Ich RUF JETZT an, ich WARTE nicht MEHR.",
+      "category": "Courage",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I make my bed right away.",
+      "german": "Ich mache mein Bett gleich fertig.",
+      "transliteration": "Ich mache mein Bett GLEICH fertig.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I grab my keys and go.",
+      "german": "Ich greife nach meinen Schlüsseln und gehe.",
+      "transliteration": "Ich greife nach meinen SCHLÜSSELN und GEHE.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I open my email, first things first.",
+      "german": "Ich öffne zuerst meine E-Mails.",
+      "transliteration": "Ich ÖFFNE zuerst meine E-mails.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I write one important message.",
+      "german": "Ich schreibe eine wichtige Nachricht.",
+      "transliteration": "Ich SCHREIBE eine WICHtige NACHricht.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I brew fresh coffee, smell first.",
+      "german": "Ich lasse frischen Kaffee laufen, und rieche kurz.",
+      "transliteration": "Ich LASSE frischen KAFfee lauFEN, und RIEChe kurz.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I eat toast with jam quickly.",
+      "german": "Ich esse Toast mit Marmelade schnell.",
+      "transliteration": "Ich ESSE Toast mit MARmeLade SCHNELL.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I check the weather before heading out.",
+      "german": "Ich schaue kurz aufs Wetter, bevor ich losfahre.",
+      "transliteration": "Ich SCHAUe kurz AUFS WetTER, bevor ich LOSfahre.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Do you have free fitness trials?",
+      "german": "Habt ihr kostenlose Probetrainings?",
+      "transliteration": "Habt iHRe KOStenlose Probetrainings?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Where are the stretching mats?",
+      "german": "Wo finde ich die Stretching-Matten?",
+      "transliteration": "Wo FINde ich die STRETching-MATten?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Is there a class for beginners?",
+      "german": "Gibt es einen Kurs für Anfänger?",
+      "transliteration": "GIBt es eiNen KURS für ANfänGer?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Do you have a climbing wall?",
+      "german": "Gibt es hier eine Kletterwand?",
+      "transliteration": "GIBt es HIER eiNE KLETTERwand?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Where can I try rowing machines?",
+      "german": "Wo kann ich Rudergeräte testen?",
+      "transliteration": "Wo KANN ich RUDERgeRÄte TESten?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "How do I warm up properly?",
+      "german": "Wie wärme ich mich richtig auf?",
+      "transliteration": "WIE WÄRme ich mich RICHtig AUf?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Do you offer nutrition advice?",
+      "german": "Bietet ihr Ernährungsberatung an?",
+      "transliteration": "BieTET ihr ERNÄhrungsbeRATung AN?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I m on my way to the office",
+      "german": "Ich bin gleich im Büro.",
+      "transliteration": "Ich bin GLEICH im Bü-ro.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Please put this on my desk",
+      "german": "Bitte legen Sie das auf meinen Schreibtisch.",
+      "transliteration": "BIT-te LE-gen Sie das auf MEi-nen SCHREIB-tisch.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Can you send me the agenda?",
+      "german": "Könntest du mir die Tagesordnung schicken?",
+      "transliteration": "KÖNn-test du mir die TA-ge-sord-nung SCHI-cken?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I need a quick status update now",
+      "german": "Ich brauche jetzt ein kurzes Update zum Status.",
+      "transliteration": "Ich BRAU-che JE-tzt ein KUR-zes UP-date zum STA-tus.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Could you prepare a summary for me",
+      "german": "Kannst du mir eine Zusammenfassung vorbereiten?",
+      "transliteration": "KANNst du mir ei-ne ZUSAM-men-fas-sung VOR-be-rei-ten?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "I d like to discuss priorities",
+      "german": "Ich würde gern die Prioritäten besprechen.",
+      "transliteration": "Ich WÜR-de gern die PRI-or-i-tä-ten be-spre-chen.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T14:01:38.539295"
+    },
+    {
+      "english": "Is this the right version?",
+      "german": "Ist das die richtige Version?",
+      "transliteration": "IST das die RICh-ti-ge VER-si-on?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-25T14:01:38.539295"
     }
   ],
-  "last_updated": "2026-12-24T14:04:57.352480"
+  "last_updated": "2026-12-25T14:01:38.539295"
 }
