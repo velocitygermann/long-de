@@ -43177,7 +43177,399 @@
       "transliteration": "wenn du in der NÄ-he bist, FÜh-le ich mich SI-cher,",
       "category": "Feelings & Emotions",
       "generated_at": "2026-12-26T13:25:36.102120"
+    },
+    {
+      "english": "Do you have fresh oat milk?",
+      "german": "Habt ihr frische Hafermilch?",
+      "transliteration": "Habt ihr FRISCHE HAFERmilch?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Is the carrot cake still warm?",
+      "german": "Ist der Karottenkuchen noch warm?",
+      "transliteration": "Ist der KAROTTENKUCHEN noch WARM?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Can I get a decaf tea too?",
+      "german": "Kann ich dazu auch einen koffeinfreien Tee bekommen?",
+      "transliteration": "Kann ich DAZU auch einen KOFFEINFREIEN TEE bekommen?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "What’s your fresh cinnamon roll called?",
+      "german": "Wie heißt euer frische Zimtschnecke?",
+      "transliteration": "Wie heißt euER FRISCHE ZIMTSCHNECKE?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Do you have vegan muffins today?",
+      "german": "Habt ihr heute vegane Muffins?",
+      "transliteration": "Habt ihr HEUTE VEGANE MUFFINS?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I’ll take a croissant, plain?",
+      "german": "Ich hätte gern ein Croissant, pur, bitte.",
+      "transliteration": "Ich HÄTTE gern ein CROISSANT, PUR, BITTE.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Is there a breakfast special today?",
+      "german": "Gibt es heute ein Frühstücksspecial?",
+      "transliteration": "GIBT es HEUTE ein FRÜHSTÜCKSSPECIAL?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "What is the final total here?",
+      "german": "Wie hoch ist der Gesamtpreis hier?",
+      "transliteration": "vee HOOCH ist der GE-SAmt-prees hier",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Is tax included in that price?",
+      "german": "Ist in dem Preis die Steuer schon drin?",
+      "transliteration": "ist in dem prees die STEU-er schon drin",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Is the receipt included with purchase?",
+      "german": "Gibt es den Bon automatisch dazu?",
+      "transliteration": "gibt es den bon au-to-MA-tish DA-zu",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Do you charge for bags here?",
+      "german": "Macht das hier extra eine Tüte kosten?",
+      "transliteration": "ma-cht das HIER EX-tra ei-ne TÜ-teh kos-ten",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "How much is delivery in total?",
+      "german": "Was kostet der Versand insgesamt?",
+      "transliteration": "vas kos-tet der FER-sant ins-ge-samt",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Are there any add-on costs?",
+      "german": "Kommt noch etwas an Zusatzkosten dazu?",
+      "transliteration": "kommt noch eTwas an ZU-satz-kos-ten da-zu",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Is this price per item or set?",
+      "german": "Gilt der Preis pro Stück oder als Set?",
+      "transliteration": "gilt der prees pro shtook oder als set",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "What should I bring for drinks?",
+      "german": "Was soll ich für Getränke mitbringen?",
+      "transliteration": "vas soll ich für GERÄNKE mitbringen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Can we do a surprise reveal?",
+      "german": "Können wir eine Überraschung machen?",
+      "transliteration": "können wir eine ÜBERRASCHUNG MACHEN?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I’ll handle the party favors.",
+      "german": "Ich übernehme die Gastgeschenke.",
+      "transliteration": "ich ÜBERNEHME die GASTGESHENKE.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Where’s the best spot to sit?",
+      "german": "Wo ist der beste Platz zum Sitzen?",
+      "transliteration": "wo ist der BESTE PLATZ zum SITZEN?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Do you need help with party favors?",
+      "german": "Braucht ihr Hilfe bei den Gastgeschenken?",
+      "transliteration": "braucht ihr HILFE bei den GASTGESHENKEN?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Can I bring my friend along?",
+      "german": "Darf ich meinen Freund mitbringen?",
+      "transliteration": "darf ich meinen FREUND mitbringen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Let’s start with some music requests.",
+      "german": "Lasst uns mit Musik-Wünschen anfangen.",
+      "transliteration": "lasst uns mit MUSIK-WÜNSCHEN ANFANGEN.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Hope is here, even right now.",
+      "german": "Hoffnung ist da, sogar jetzt gleich.",
+      "transliteration": "Hoffnung ist da, SOGAR jetzt gleich.",
+      "category": "Hope",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I practice hope, not pressure.",
+      "german": "Ich übe Hoffnung, keinen Druck.",
+      "transliteration": "Ich ÜBE Hoffnung, keinen DRUCK.",
+      "category": "Hope",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I choose hopeful honesty with myself.",
+      "german": "Ich wähle hoffnungsvolle Ehrlichkeit mit mir selbst.",
+      "transliteration": "Ich wähle hoffnungsvolle EH RICH KEIT mit mir SELBST.",
+      "category": "Hope",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "When I fall, hope still catches.",
+      "german": "Wenn ich falle, fängt die Hoffnung mich.",
+      "transliteration": "Wenn ich FALLE, fängt die HOFFnung mich.",
+      "category": "Hope",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I keep a tiny light in mind.",
+      "german": "Ich halte einen winzigen Lichtfunken im Kopf.",
+      "transliteration": "Ich HALTE einen WINZigen LICHTfunken im KOPF.",
+      "category": "Hope",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I ask for help with hope.",
+      "german": "Ich bitte um Hilfe, und dabei bleibt Hoffnung.",
+      "transliteration": "Ich BITTE um HILFE, und da bei bleibt HOFFnung.",
+      "category": "Hope",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Hope turns tomorrow into a possibility.",
+      "german": "Hoffnung macht aus morgen eine Möglichkeit.",
+      "transliteration": "Hoffnung MACHT aus MORgen eine MÖGlichkeit.",
+      "category": "Hope",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I sketch ideas in cafés.",
+      "german": "Ich skizziere Ideen in Cafés.",
+      "transliteration": "ikh skETsie-re i-DEEn in ka-FEHs",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I try knitting while watching TV.",
+      "german": "Ich stricke beim Fernsehen.",
+      "transliteration": "ikh SHTRI-ke beiM FEERN-zehn",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I cycle to clear my head.",
+      "german": "Ich fahre Fahrrad, um den Kopf frei zu bekommen.",
+      "transliteration": "ikh FAH-re FAH-rat, um deN koff frei tsu-be-KOM-men",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I go kayaking when it’s calm.",
+      "german": "Ich gehe kajaken, wenn das Wasser ruhig ist.",
+      "transliteration": "ikh-GEH ka-YA-ken, vEHn das VA-ser ROOH-ig ist",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I read in the park on Sundays.",
+      "german": "Ich lese sonntags im Park.",
+      "transliteration": "ikh LEH-ze SON-taks im paRK",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I take a long bath on weekends.",
+      "german": "Am Wochenende gönne ich mir ein langes Bad.",
+      "transliteration": "am WOH-chen-enDEh GÖN-neh ikh mir aIn LANG-es bat",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I practice drums with simple beats.",
+      "german": "Ich übe Trommeln mit einfachen Rhythmen.",
+      "transliteration": "ikh YEW-be TROH-meln mit EIn-fakh-en RY-th-men",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Center yourself, then speak kindly.",
+      "german": "Bring dich in die Mitte, dann sprich freundlich.",
+      "transliteration": "bring DICH in die MITTE, dann SPRICH freundLICH",
+      "category": "Balance",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Squeeze less, breathe more, always.",
+      "german": "Weniger pressen, mehr atmen, immer.",
+      "transliteration": "WEniGER PRESsen, MEHR atmen, imMER",
+      "category": "Balance",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Uncross your arms, let shoulders drop.",
+      "german": "Schlag die Arme nicht, lass die Schultern sinken.",
+      "transliteration": "SCHLAG die ARMe nicht, lass die SCHULtern SINken",
+      "category": "Balance",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Before meetings, straighten spine, soften face.",
+      "german": "Vor Meetings richte die Wirbelsäule auf und mache das Gesicht weich.",
+      "transliteration": "VOR MEETings RICHte die wirBELsäule AUf und maCHE das GESICHT weich",
+      "category": "Balance",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Choose one priority, release the rest.",
+      "german": "Wähle eine Priorität, und lass den Rest los.",
+      "transliteration": "VÄHle eiNE prioRITÄT, und LASS den REST los",
+      "category": "Balance",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Do one small reset, then continue.",
+      "german": "Mach ein kleines Reset, dann geht es weiter.",
+      "transliteration": "mach ein KLEines reSET, dann GEHT es WEIter",
+      "category": "Balance",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Notice tension, then relax a single muscle.",
+      "german": "Spür die Spannung, und entspanne genau eine Muskelgruppe.",
+      "transliteration": "SPÜR die SPANNung, und entSPAnne GENAU eiNE musKELgrUPpe",
+      "category": "Balance",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I might faint, can you stay with me?",
+      "german": "Ich könnte gleich ohnmächtig werden, bleiben Sie bitte bei mir.",
+      "transliteration": "Ich KÖNN-te gleich OHN-mäch-tig WER-den, BLEI-ben Sie BIT-te bei MIR.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "My vision is blurry and I feel weak.",
+      "german": "Meine Sicht ist verschwommen, und ich fühle mich schwach.",
+      "transliteration": "MEI-ne SICHT ist ver-schWOM-men, und ich füh-le mich SCHWACH.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I think I have a fever, what now?",
+      "german": "Ich glaube, ich habe Fieber, was sollen wir jetzt tun?",
+      "transliteration": "Ich GLAU-be, ich HA-be FIE-ber, WAS sol-len WIR jetzt TUN?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I’m burning when I pee, help please.",
+      "german": "Ich habe brennenden Schmerz beim Wasserlassen, können Sie mir bitte helfen?",
+      "transliteration": "Ich HA-be BRENN-en-den SCHMERZ beim WAS-ser-LAS-sen, KÖnnen Sie MIR BIT-te HEL-fen?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "My urine looks very dark, is that normal?",
+      "german": "Mein Urin ist sehr dunkel, ist das normal?",
+      "transliteration": "MEIN Ur-in ist SEHR DUNK-el, ist das NOR-mal?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Severe allergy? My eyes are swelling shut.",
+      "german": "Starke Allergie? Meine Augen schwellen zu.",
+      "transliteration": "STAR-ke ALL-er-gie? MEI-ne AU-gen schwellen ZU.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "I got burned by hot liquid, it hurts.",
+      "german": "Ich habe mich mit heißer Flüssigkeit verbrannt, es tut weh.",
+      "transliteration": "Ich HA-be mich mit HEIS-ser FLÜS-sig-keit ver-BRANN-t, es TUT weh.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Where can I park my car?",
+      "german": "Wo kann ich hier parken, bitte?",
+      "transliteration": "vo kann ich hier PARK-en, BIT-te?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Do you have late breakfast today?",
+      "german": "Gibt es heute länger Frühstück?",
+      "transliteration": "gibt es heu-te LEN-ger FRÜH-stück?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Can I check in early?",
+      "german": "Könnte ich bitte früher einchecken?",
+      "transliteration": "KÖN-n'te ich BIT-te FRÜH-er EIN-chek-en?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "How do I get my room key?",
+      "german": "Wo bekomme ich meinen Zimmerschlüssel?",
+      "transliteration": "vo BE-kom-me ich mei-nen ZIM-mer-schluessel?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Is there room service available?",
+      "german": "Gibt es einen Zimmerservice?",
+      "transliteration": "gibt es ei-nen ZIM-mer-ser-vice?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Is there a luggage porter here?",
+      "german": "Können Sie mir beim Gepäck helfen?",
+      "transliteration": "KÖN-nen zi mir beim GE-paeck HEL-fen?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Do you have an airport shuttle?",
+      "german": "Bietet ihr einen Shuttle zum Flughafen an?",
+      "transliteration": "bie-tet ihr ei-nen SHUT-tle zum FLU-gha-fen an?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T13:36:36.874375"
     }
   ],
-  "last_updated": "2026-12-26T13:25:36.102120"
+  "last_updated": "2026-12-27T13:36:36.874375"
 }
