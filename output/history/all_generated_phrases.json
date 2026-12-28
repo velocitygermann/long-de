@@ -43569,7 +43569,399 @@
       "transliteration": "bie-tet ihr ei-nen SHUT-tle zum FLU-gha-fen an?",
       "category": "Hotel & Accommodation",
       "generated_at": "2026-12-27T13:36:36.874375"
+    },
+    {
+      "english": "Can I pause before reacting?",
+      "german": "Kann ich kurz innehalten, bevor ich reagiere?",
+      "transliteration": "Kann ich KURZ innehaltEN, bevor ich reAGIere?",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I return to the present moment.",
+      "german": "Ich kehre in diesen Augenblick zurück.",
+      "transliteration": "Ich KEHRe in dieSEN AUgenBLICK zuRÜCK.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Where does my attention feel tight?",
+      "german": "Wo fühlt sich meine Aufmerksamkeit eng an?",
+      "transliteration": "WO fühlt sich MEIne AUFmerkSAMkeit eng AN?",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Let my shoulders drop a little.",
+      "german": "Lass meine Schultern ein Stück sinken.",
+      "transliteration": "LASS MEINE SCHULtern EIN Stück SINKen.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I soften, without trying to fix.",
+      "german": "Ich werde weich, ohne es lösen zu müssen.",
+      "transliteration": "ICH werDE weich, OHNE es löSen zu MÜSSEN.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "What’s one honest feeling right now?",
+      "german": "Welches ehrliche Gefühl ist gerade da?",
+      "transliteration": "WELCHES EHREnliche GEFÜHL ist GEraDE da?",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I notice tension, then breathe around it.",
+      "german": "Ich bemerke Spannung, und atme darum herum.",
+      "transliteration": "ICH beMERKE SPANNung, und ATME daRUM herUM.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Thank you for listening without judging.",
+      "german": "Danke, dass du mir zuhörst, ohne zu urteilen.",
+      "transliteration": "Danke, dass du mir zuHÖRST, OHNE zu URTeilen.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I appreciate your honesty with compassion.",
+      "german": "Ich danke dir für deine ehrliche Art, mit Mitgefühl.",
+      "transliteration": "Ich DANKE dir für DEINE EH RLICHE Art, MIT MITGEFÜHL.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Thanks for checking my back today.",
+      "german": "Danke, dass du heute hinter mir stehst.",
+      "transliteration": "Danke, dass du HEUTE HINTER mir STEHST.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Your help saved me real time.",
+      "german": "Deine Hilfe hat mir echt Zeit gespart.",
+      "transliteration": "DeiNE HILFE hat MIR echt ZEIT geSPART.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I’m grateful you stayed kind under pressure.",
+      "german": "Ich bin dir dankbar, dass du unter Druck freundlich geblieben bist.",
+      "transliteration": "Ich bin dir DANKbar, dass du UNTER DRUCK FReundlich GEbLIEBEN bist.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Thank you for the thoughtful reminder.",
+      "german": "Danke für die durchdachte Erinnerung.",
+      "transliteration": "Danke für die DURCHdachte EInnerung.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "That small message meant a lot.",
+      "german": "Diese kurze Nachricht hat viel bedeutet.",
+      "transliteration": "DieSE KURZE Nachricht hat VIEL beDEUtet.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I tried calling, it went to voicemail",
+      "german": "Ich habe versucht anzurufen, es ging auf die Mailbox.",
+      "transliteration": "Ich hAbe versucht anzurufen, es ging auf die MAILBOX.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Please hold on, I am checking",
+      "german": "Bitte kurz halten, ich schau gerade nach.",
+      "transliteration": "BITte kurz HALten, ich SCHAU gerade NACH.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Did you get my new voicemail?",
+      "german": "Hast du meine neue Sprachnachricht bekommen?",
+      "transliteration": "HAST du MEINE neue SPRACHnachricht BEKOMmen?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I will be free after the meeting",
+      "german": "Ich bin nach dem Meeting wieder frei.",
+      "transliteration": "Ich bin NACH dem MEETing wieder FREI.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Sorry, I got disconnected mid-call",
+      "german": "Entschuldigung, wir wurden mitten im Gespräch getrennt.",
+      "transliteration": "EntSCHULdigung, wir wurDEN MITten im GEspräch GETrennt.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Let me know when you get this",
+      "german": "Sag mir kurz Bescheid, wenn du das bekommst.",
+      "transliteration": "Sag mir KURZ BeSCHEID, WENN du das BEKOMMST.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Can you repeat that number for me?",
+      "german": "Kannst du mir die Nummer bitte nochmal sagen?",
+      "transliteration": "KANNst du MIR die NUMmer BITte nochmal SAGEN?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Tell me, what do people wear?",
+      "german": "Welche Kleidung trägt man dazu, ganz genau?",
+      "transliteration": "WEL-che Klei-DUNG TRÄGT man DAzu, GANZ ge-nau?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I hear there’s a raffle sometimes, right?",
+      "german": "Gibt es dabei manchmal auch eine Verlosung?",
+      "transliteration": "GIBT es DAbei manch-mAL AUCH ei-ne VER-lo-sung?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Do they hang decorations at home?",
+      "german": "Darf man daheim auch Deko aufhängen?",
+      "transliteration": "DARF man da-HEIM AUCH DE-ko auf-HÄN-gen?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Is there a craft table for adults?",
+      "german": "Gibt es eine Mitmach-Ecke für Erwachsene?",
+      "transliteration": "GIBT es ei-ne MIT-mach-ECKE für ER-wach-sene?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Can I take photos of the event?",
+      "german": "Ist Fotografieren dort erlaubt, auch unterwegs?",
+      "transliteration": "IST FO-to- gra-fie-ren dort ER-LAUBT, AUCH un-ter-WEGS?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "What’s the typical music you hear there?",
+      "german": "Welche Musik läuft bei euch meist im Hintergrund?",
+      "transliteration": "WEL-che MU-sik LÄUFT bei euCH MEIST im HIN-ter-GRUND?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Do kids get their own little tasks?",
+      "german": "Haben Kinder dabei auch kleine Aufgaben?",
+      "transliteration": "HAben KIN-der da-BEI AUCH KLEI-ne AUF-ga-ben?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I protect my energy, kindly.",
+      "german": "Ich schütze meine Energie, ganz freundlich.",
+      "transliteration": "ikh SHUET-tse my-neh EH-ner-gee, ganz FREUNd-lich.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I don’t let fear drive.",
+      "german": "Ich lasse nicht zu, dass Angst lenkt.",
+      "transliteration": "ikh LAS-se nicht zu, dass ANGST lentskt.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I choose boundaries, not burnout.",
+      "german": "Ich wähle Grenzen statt Ausbrennen.",
+      "transliteration": "ikh VEH-le GREN-tsen stat ATZ-bren-nen.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I ask for clarity without shame.",
+      "german": "Ich frage nach Klarheit, ohne mich zu schämen.",
+      "transliteration": "ikh FRAH-ge nah KHAR-heit, OH-ne mish tsu SHEY-men.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "My strength is steady, not loud.",
+      "german": "Meine Stärke ist beständig, nicht laut.",
+      "transliteration": "MEY-neh SHtAR-ke ist BEH-shtän-dig, nicht LAWt.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I can be honest and still safe.",
+      "german": "Ich kann ehrlich sein, und trotzdem sicher.",
+      "transliteration": "ikh KAN eh-RLikh zain, und TROTZ-dem ZIK-er.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I say no when my body says no.",
+      "german": "Ich sage Nein, wenn mein Körper Nein sagt.",
+      "transliteration": "ikh ZAH-ge NINE, wenn main KER-per NINE zakt.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Is there a way around traffic?",
+      "german": "Gibt es einen Weg um den Verkehr herum?",
+      "transliteration": "Gibt es einen Weg um den VERKEHR herum?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "How far is this walk, roughly?",
+      "german": "Wie weit ist das zu Fuß, ungefähr?",
+      "transliteration": "Wie WEIT ist das zu FUSS, unGEFÄHR?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Which exit is for downtown?",
+      "german": "Welche Ausfahrt ist für die Innenstadt?",
+      "transliteration": "Welche AUF-fahrt ist für die INNEN-stadt?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Can I get there by metro?",
+      "german": "Kann ich dort mit der U-Bahn hinfahren?",
+      "transliteration": "Kann ich DORT mit der U-BAHN hinFAH-ren?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Where’s the closest entrance to the park?",
+      "german": "Wo ist der nächste Eingang zum Park?",
+      "transliteration": "Wo ist der NÄCHSTE EIN-gang zum PARK?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Does this street have bike lanes?",
+      "german": "Hat diese Straße Fahrradspuren?",
+      "transliteration": "Hat diese STRAße FAHR-rad-spu-ren?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "How do I reach the river path?",
+      "german": "Wie komme ich zum Uferweg?",
+      "transliteration": "Wie KOM-me ich zum UF-er-weg?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I turn fear into one step",
+      "german": "Ich verwandle Angst in einen Schritt,",
+      "transliteration": "Ich VERWANdle Angst in EINen Schritt,",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "A good question opens new doors",
+      "german": "Eine gute Frage öffnet neue Türen,",
+      "transliteration": "EIne GUTE FRAge öFFnet NEUE TÜren,",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Today, I let my voice lead",
+      "german": "Heute lasse ich meine Stimme führen,",
+      "transliteration": "HEUte LASse ich MEine STIMme FÜhREN,",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Kindness starts inside my own words",
+      "german": "Freundlichkeit beginnt in meinen eigenen Worten,",
+      "transliteration": "FREUNDlichkeit BEginnt in MEInen EIgenen WORten,",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I write it first, then speak it",
+      "german": "Ich schreibe es erst auf, dann sage ich es,",
+      "transliteration": "Ich SCHREIbe es ERST auf, dann SAge ich es,",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Small effort, big inspiration today",
+      "german": "Kleine Mühe, große Inspiration heute,",
+      "transliteration": "KLEIne MÜhe, GROSse INspiRATION HEUte,",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "I borrow calm from the moment",
+      "german": "Ich nehme mir Ruhe aus dem Moment,",
+      "transliteration": "Ich NEHme mir RUhe AUS dem MOment,",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "How late do buses run tonight?",
+      "german": "Bis wie spät fährt der Bus heute Abend?",
+      "transliteration": "Bis wIE SPÄT FÄHRT der BUs HEute AbenD?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Which platform is this train leaving from?",
+      "german": "Von welchem Gleis fährt dieser Zug ab?",
+      "transliteration": "Von WEL-chem GLais fährt DIe-ser TSUG ab?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Where do I stamp my ticket?",
+      "german": "Wo kann ich das Ticket entwerten?",
+      "transliteration": "Wo kann ich das TIcket ENTwer-ten?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "What line can I take for the airport?",
+      "german": "Welche Linie fährt zum Flughafen?",
+      "transliteration": "Wel-che LI-nie FÄHRT zum FLUGHafen?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Do you have student monthly passes?",
+      "german": "Gibt es Studententickets für den Monat?",
+      "transliteration": "GIBT es STU-den-ten-tiCKets für den MO-nat?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Can I pay with my phone on board?",
+      "german": "Kann ich mit dem Handy im Bus bezahlen?",
+      "transliteration": "KANN ich mit dem HANdy im BUS beZAHLen?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "Is there a spare seat available now?",
+      "german": "Haben Sie noch einen freien Sitzplatz?",
+      "transliteration": "HAben Sie NOCH ei-nen FREI-en SITZ-plats?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T16:58:36.659648"
     }
   ],
-  "last_updated": "2026-12-27T13:36:36.874375"
+  "last_updated": "2026-12-28T16:58:36.659648"
 }
