@@ -43961,7 +43961,399 @@
       "transliteration": "HAben Sie NOCH ei-nen FREI-en SITZ-plats?",
       "category": "Public Transportation",
       "generated_at": "2026-12-28T16:58:36.659648"
+    },
+    {
+      "english": "For real, what's the deal?",
+      "german": "Ehrlich, was geht hier ab?",
+      "transliteration": "ehrlich, WAS geht hier AB",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "That crossed a line, wow.",
+      "german": "Das ist echt drüber, ey.",
+      "transliteration": "das ist ECHT drüber, EY",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Talk to me, don’t tease.",
+      "german": "Sag’s mir einfach, hör auf zu kitzeln.",
+      "transliteration": "sag’s mir EINfach, HÖR auf zu KITZeln",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I’m barely keeping it together.",
+      "german": "Ich halt mich gerade so zusammen.",
+      "transliteration": "ich halt mich GEraDe so ZUsam-men",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Wait, explain that in plain terms.",
+      "german": "Moment, erklär das mal ganz einfach.",
+      "transliteration": "MOMent, ERklär das mal GANZ EINfach",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "You’re acting sus again, low-key.",
+      "german": "Du bist schon wieder komisch unterwegs.",
+      "transliteration": "du BIST schon WIEder KOMisch unTERwegs",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "That’s hilarious, I can’t.",
+      "german": "Ich brech echt ab vor Lachen.",
+      "transliteration": "ich BRECH ECHT ab vor laCHen",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I celebrate tiny wins today.",
+      "german": "Ich feiere meine kleinen Siege heute.",
+      "transliteration": "ich FEIERE meine KLEINEN siege HEUTE",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Motivation is my next spoken sentence.",
+      "german": "Motivation ist der nächste Satz, den ich spreche.",
+      "transliteration": "motiVAtion ist der NÄCHSTE satz, den ich SPRECHE",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I pick one word and use it.",
+      "german": "Ich wähle ein Wort aus, und benutze es sofort.",
+      "transliteration": "ich WÄHLE ein WORT aus, und BENUTZE es SOFORT",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I turn excuses into a two-minute start.",
+      "german": "Ich mache aus Ausreden einen Start von zwei Minuten.",
+      "transliteration": "ich maCHE aus AU Sreden einen START von ZWEI MINUten",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I study in the gap between tasks.",
+      "german": "Ich lerne in den Pausen zwischen meinen Aufgaben.",
+      "transliteration": "ich LERNE in den PAUSEN zwischen meiNEN AUFgaben",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I message a friend in German.",
+      "german": "Ich schreibe meinem Freund kurz auf Deutsch.",
+      "transliteration": "ich SCHREIBE meiNEM FREUND kurz AUF deutsch",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I repeat what I just heard.",
+      "german": "Ich wiederhole genau das, was ich gerade gehört habe.",
+      "transliteration": "ich WIEderHOLE GENAU das, was ich GE RAde GEHÖRT habe",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I set a gentle timer for calm.",
+      "german": "Ich stelle mir einen sanften Timer für Ruhe.",
+      "transliteration": "ich STE-Lə mir ei-nen SANf-ten TI-mer für RU-he",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "My breath is the anchor today.",
+      "german": "Mein Atem ist heute mein Anker.",
+      "transliteration": "mein A-tem ist HEU-te mein AN-ker",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I soften my gaze, not my standards.",
+      "german": "Ich entspanne meinen Blick, ohne nachzugeben.",
+      "transliteration": "ich enTSPAN-ne MEI-nen blick, OH-ne nach-ge-BEN",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I walk slower, and my mind follows.",
+      "german": "Ich gehe langsamer, und mein Kopf kommt mit.",
+      "transliteration": "ich GE-he lang-sa-mer, und mein kOPF kommt mit",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I pause before I answer or react.",
+      "german": "Ich mache eine kurze Pause, bevor ich antworte.",
+      "transliteration": "ich MA-che ei-ne KUR-ze PAU-se, be-VOR ich ANT-wor-te",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I let the day be messy.",
+      "german": "Der Tag darf chaotisch sein, ich bleibe ruhig.",
+      "transliteration": "der TAG DARF CHA-o-tisch sein, ich BLEI-be RU-hig",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I choose one task, then one more.",
+      "german": "Ich wähle nur die nächste Aufgabe, ganz bewusst.",
+      "transliteration": "ich WÄH-le nur die NÄCH-ste AUF-ga-be, ganz be-WUSSt",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Tiny wins, I trust myself.",
+      "german": "Kleine Siege, ich vertraue mir.",
+      "transliteration": "Kleine SIEGE, ich VERTRAUE mir.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Set a timer, then begin messy.",
+      "german": "Stell einen Timer, dann fange chaotisch an.",
+      "transliteration": "Stell EINEN Timer, dann FANge CHAOTISCH an.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Ask, what matters most today?",
+      "german": "Frag dich, was heute wirklich zählt.",
+      "transliteration": "Frag DICH, was HEUTE wirklich ZÄHLT.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Turn doubt into one test.",
+      "german": "Mach aus Zweifel einen kleinen Test.",
+      "transliteration": "Mach aus ZWEIFEL einen KLEINEN TEST.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I’ll write it ugly, then refine.",
+      "german": "Ich schreib es hässlich und verbessere dann.",
+      "transliteration": "Ich SCHREIB es HÄSSLICH und VERBESSere dann.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Before I talk, I breathe once.",
+      "german": "Bevor ich rede, atme ich einmal.",
+      "transliteration": "BeVOR ich REDE, atme ich EINmal.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Make a boundary, and stick kindly.",
+      "german": "Setz eine Grenze, und bleib freundlich dabei.",
+      "transliteration": "Setz eine GRENZE, und BLEIB freundlich daBEI.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Joy, I’m letting it linger.",
+      "german": "Freude, ich lasse sie noch kurz bleiben.",
+      "transliteration": "FRÖY-de, ich LAS-se sie NOCH kurz BLI-ben.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "A grin shows up before I think.",
+      "german": "Ein Grinsen kommt, bevor ich nachdenke.",
+      "transliteration": "EIN GRIN-sen KOMMT, be-VOR ich NACH-den-ke.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I choose gentle kindness, and I beam.",
+      "german": "Ich wähle sanfte Freundlichkeit, und ich strahle.",
+      "transliteration": "ich VÄH-le SANF-te FREUNt-lich-keit, UND ich STRAHL-e.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Good news reaches me, and I glow.",
+      "german": "Gute Nachrichten erreichen mich, und ich leuchte.",
+      "transliteration": "GU-te NACH-rich-ten ER-rei-chen mich, UND ich LEUCH-te.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Joy rides in my steps today.",
+      "german": "Freude sitzt heute in meinen Schritten.",
+      "transliteration": "FRÖY-de SITZt HEU-te in MEI-nen SHRI-ten.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "My heart feels open, not guarded.",
+      "german": "Mein Herz ist offen, nicht verschlossen.",
+      "transliteration": "MEIN herz ist OF-fen, nicht ver-SCHLOS-sen.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I hear my own laughter, soft and real.",
+      "german": "Ich höre mein Lachen, weich und echt.",
+      "transliteration": "ich HÖ-re MEIN LA-chen, WEICH und EHKT.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I forgive you, but please be kind.",
+      "german": "Ich verzeihe dir, aber bitte sei freundlich.",
+      "transliteration": "ich ferZY-e dir, aber BIT-te sei FREUND-lich",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "No blame from me today, okay?",
+      "german": "Kein Vorwurf von mir heute, okay?",
+      "transliteration": "kein VOR-wurf von MIR HEU-te, OH-kay",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I’m ready to start fresh together.",
+      "german": "Ich bin bereit, ganz frisch mit dir zu starten.",
+      "transliteration": "ich BIN beREIT, GANZ frisch MIT dir zu STAR-ten",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Let’s not reopen this tonight.",
+      "german": "Lass uns das heute Abend nicht wieder aufmachen.",
+      "transliteration": "lass uns das heu-te ABend NICHT wie-der AUF-ma-chen",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "We can breathe, and move on.",
+      "german": "Wir können durchatmen, und dann weitermachen.",
+      "transliteration": "wir KÖn-nen DURCH-at-men, UND dann WEI-ter-ma-chen",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I’m choosing calm, not arguments.",
+      "german": "Ich wähle Ruhe statt Streit.",
+      "transliteration": "ich VÄH-le RU-he STATT STREIT",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Thanks for listening, I feel lighter.",
+      "german": "Danke, dass du zuhörst, ich fühle mich leichter.",
+      "transliteration": "danKE, dass du ZU-hörst, ich FÜH-le mich LICH-ter",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I return, even if I'm annoyed.",
+      "german": "Ich komme zurück, auch wenn ich genervt bin.",
+      "transliteration": "ikh KOM-me RUK-tsuk, AUCH wenn ikh ge-NEUV-ert bin",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Bad day, same effort.",
+      "german": "Schlechter Tag, gleiche Anstrengung.",
+      "transliteration": "SHLEK-ter TAK, GLEI-khe AN-STRENG-ung",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I show up, then adjust as I go.",
+      "german": "Ich bin da, und passe mich unterwegs an.",
+      "transliteration": "ikh bin da, UNT pas-se mish UN-ter-wegs an",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I breathe, then continue quietly.",
+      "german": "Ich atme durch, und mache leise weiter.",
+      "transliteration": "ikh AHT-me DURCH, unt MA-khe LEI-ze VEI-ter",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Progress counts, even when messy.",
+      "german": "Fortschritt zählt, auch wenn es chaotisch ist.",
+      "transliteration": "FORTS-Gritt ZÄHLT, AUCH wenn es khay-O-tish ist",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I don't quit at the halfway point.",
+      "german": "Ich höre nicht bei der Hälfte auf.",
+      "transliteration": "ikh HUR-e KHNIHt bei deR HÄL-fte AF",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I break it down, then move.",
+      "german": "Ich teile es auf, dann lege ich los.",
+      "transliteration": "ikh TAI-le es AUF, dann LEH-ge ikh los",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "That helps more than you know.",
+      "german": "Das hilft mir mehr, als du denkst.",
+      "transliteration": "Das HILFT mir MEHR, als DU denkst.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I’m glad you said it gently.",
+      "german": "Ich bin froh, dass du es so freundlich sagst.",
+      "transliteration": "Ich BIN froh, dass DU es so FREUNDlich SAGST.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "You’re making this easier for me.",
+      "german": "Du machst das für mich leichter, danke.",
+      "transliteration": "Du MACHST das für MICH LEICHTER, DANKE.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "No worries, I’ve got your back.",
+      "german": "Keine Sorge, ich hab dich im Blick.",
+      "transliteration": "KEINE SorGE, ich HAB dich IM BLICK.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "Let’s keep it respectful, even here.",
+      "german": "Wir bleiben respektvoll, auch wenn es eng wird.",
+      "transliteration": "Wir BLEIBEN REspektvoll, AUCH wenn es ENG wird.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I appreciate the way you listen.",
+      "german": "Danke, dass du so aufmerksam zuhörst.",
+      "transliteration": "DANKE, dass DU so AUFmerksam zuHÖRST.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "You handled that with real patience.",
+      "german": "Du hattest da echte Geduld, das merkt man.",
+      "transliteration": "Du HATtest da ECHTE GeDULD, das MERKT man.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T15:18:28.827609"
     }
   ],
-  "last_updated": "2026-12-28T16:58:36.659648"
+  "last_updated": "2026-12-29T15:18:28.827609"
 }
