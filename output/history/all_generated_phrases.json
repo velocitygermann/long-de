@@ -44353,7 +44353,399 @@
       "transliteration": "Du HATtest da ECHTE GeDULD, das MERKT man.",
       "category": "Kindness",
       "generated_at": "2026-12-29T15:18:28.827609"
+    },
+    {
+      "english": "I can breathe through the awkward wait.",
+      "german": "Ich kann die unbequeme Wartezeit gut atmen.",
+      "transliteration": "Ich kann die unBEQUEME WarteZEIT gut atmen.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I don’t force answers to show up.",
+      "german": "Ich drücke keine Antworten heraus.",
+      "transliteration": "Ich drücke KEINE ANtWORten heraus.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "When stuck, I pause and soften.",
+      "german": "Wenn ich feststecke, halte ich kurz inne, und werde sanfter.",
+      "transliteration": "Wenn ich FESTstecke, halte ich kurz INNE, und werde SANFTER.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I let my pace be kinder.",
+      "german": "Mein Tempo darf sanft sein.",
+      "transliteration": "Mein TEMpo darf SANFT sein.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I stay calm while I search for words.",
+      "german": "Ich bleibe ruhig, während ich nach Worten suche.",
+      "transliteration": "Ich BLEIBE ruhig, wähREND ich nach WORTen suCHE.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Good things arrive when I’m ready.",
+      "german": "Gutes kommt, wenn es an der Zeit ist.",
+      "transliteration": "GUtes kommt, wenn es an der ZEIT ist.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I can wait, even if I’m annoyed.",
+      "german": "Ich kann warten, auch wenn ich gerade genervt bin.",
+      "transliteration": "Ich kann WARTen, auch wenn ich geRAde GENERVt bin.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I act on today’s insight, now.",
+      "german": "Ich handle nach meiner Eingebung, sofort.",
+      "transliteration": "ikh HAN-dle NACH mi-ner EIN-ge-bung, SOFORT",
+      "category": "Success",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I turn plans into real, small steps.",
+      "german": "Ich mache aus Plänen echte kleine Schritte.",
+      "transliteration": "ikh MA-khe aus PLÄ-nen EHk-te Klei-ne SHrit-te",
+      "category": "Success",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I ask myself, what matters most today?",
+      "german": "Ich frage mich, was heute wirklich zählt.",
+      "transliteration": "ikh FRA-ge mich, VAS HEU-te wirk-lich ZAHLT",
+      "category": "Success",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I start, even if it’s imperfect.",
+      "german": "Ich beginne, auch wenn es noch nicht perfekt ist.",
+      "transliteration": "ikh be-GIN-ne, AUCH wenn es NORCH nicht PERfekt ist",
+      "category": "Success",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I choose one priority and go deep.",
+      "german": "Ich wähle eine Priorität und gehe hinein ins Detail.",
+      "transliteration": "ikh WÄH-le ei-ne prio-ri-TÄT unt GHEH-e HEIN-ein ins de-TAIL",
+      "category": "Success",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I stay curious, then I iterate.",
+      "german": "Ich bleibe neugierig, dann verbessere ich.",
+      "transliteration": "ikh BLEI-be NAY-gier-ig, dann ver-BE-ser-e ikh",
+      "category": "Success",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I build momentum with a quick win.",
+      "german": "Ich baue Schwung auf mit einem schnellen Erfolg.",
+      "transliteration": "ikh BAU-e SHVUNG auf mi-t ei-ner SCHNEL-len ER-folg",
+      "category": "Success",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I need a reason worth doing",
+      "german": "Ich brauche einen sinnvollen Grund, loszulegen.",
+      "transliteration": "Ich BRAUche einen SINNvollen GRUND, loszuleGEN.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "This matters, not just looks busy",
+      "german": "Das ist wichtig, nicht nur beschäftigt aussehen.",
+      "transliteration": "Das ist WICHtig, nicht nur BEschäftigt ausSEHEN.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "My purpose is service today",
+      "german": "Mein Zweck ist heute Dienst an anderen.",
+      "transliteration": "Mein ZWECK ist HEUTE DIENST an ANderen.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I do it to feel aligned",
+      "german": "Ich tue es, damit ich stimmig handle.",
+      "transliteration": "Ich TUE es, daMIT ich STIMmig HANdele.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Let me choose the right intention",
+      "german": "Ich will die passende Absicht wählen, jetzt.",
+      "transliteration": "Ich WILL die PASsende ABsicht WÄHlen, JEZT.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I want my day to add value",
+      "german": "Ich möchte, dass mein Tag wirklich etwas bringt.",
+      "transliteration": "Ich MÖCHte, dass mein TAG wirkLich etWAS bringt.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I make room for what works",
+      "german": "Ich lasse Platz für das, was Zweck erfüllt.",
+      "transliteration": "Ich LASse PLATZ für das, was ZWECK erFÜLLT.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I agree, especially with your reasoning",
+      "german": "Ich stimme zu, besonders mit deiner Begründung.",
+      "transliteration": "ik STIMM-uh tsu, BES-onders mit DEIN-er BE-Grün-dung",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "That’s fair, I can live with it",
+      "german": "Das ist fair, damit kann ich leben.",
+      "transliteration": "das ist fair, da-mit KANN ich LE-ben",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Yes, agreed, but we must be clear",
+      "german": "Ja, einverstanden, aber wir müssen es klar regeln.",
+      "transliteration": "ja, EIN-ver-stan-den, aber wir MÜSsEN es KLAR re-geln",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I’m with you, and I’ll commit",
+      "german": "Ich bin bei dir, und ich mache das mit.",
+      "transliteration": "ik BIN bei dir, und ich MA-che das mit",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I like it, but not at this cost",
+      "german": "Ich finde das gut, aber nicht zu diesem Preis.",
+      "transliteration": "ik FIN-de das gut, aber nicht tsu DIE-sem preis",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "No thanks, that doesn’t work for me",
+      "german": "Nein, danke, das funktioniert nicht für mich.",
+      "transliteration": "nain, DAN-ke, das funk-tsioniert NICHT für mich",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I disagree, because that risks delays",
+      "german": "Ich bin dagegen, denn das führt zu Verzögerungen.",
+      "transliteration": "ik BIN DA-ge-gen, denn das FÜHRT tsu fer-tsö-ge-run-gen",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Could we do a quick reset, please?",
+      "german": "Können wir einen schnellen Reset machen, bitte?",
+      "transliteration": "KÖnnen wir einen SChnellEN Reset maCHen, BItte?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I can make dinner, you rest.",
+      "german": "Ich kann das Abendessen machen, du kannst dich ausruhen.",
+      "transliteration": "ICh KANN das Abendessen maCHen, du KANNst dich AUSruhen.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Where are the spare batteries?",
+      "german": "Wo sind die Ersatzbatterien?",
+      "transliteration": "WO sind die ERsatzbatteRIen?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Let s do a short family walk.",
+      "german": "Lass uns einen kurzen Familienrundgang machen.",
+      "transliteration": "Lass uns EInen kurZEn FAmiLIEnRUNdgang maCHen.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I m washing dishes, join me?",
+      "german": "Ich spüle das Geschirr, kommst du kurz mit?",
+      "transliteration": "ICh spÜle das GESchirR, kommst DU kurz MIT?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Can you help me find my keys?",
+      "german": "Kannst du mir helfen, meine Schlüssel zu finden?",
+      "transliteration": "KANNst du mir HElfen, MEIne SCHLÜssel zu FINden?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Please knock before you come in.",
+      "german": "Bitte klopf, bevor du reinkommst.",
+      "transliteration": "BITte KLOPF, beVOR du reinKOMMST.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Hi, I'm glad we finally met.",
+      "german": "Hi, ich freue mich, dass wir uns endlich begegnen.",
+      "transliteration": "Hi, ich FREUE mich, dass wir uns ENtlich BEGEGnen.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I love your energy, how’s your day?",
+      "german": "Ich mag deine Energie, wie läuft dein Tag?",
+      "transliteration": "Ich mag DEINE ENeRgie, wie LÄUFT dein TAG?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Have you been here before?",
+      "german": "Bist du schon mal hier gewesen?",
+      "transliteration": "BIST du schon mal hiER geweSEn?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "How do you like this event so far?",
+      "german": "Wie gefällt dir die Veranstaltung bisher?",
+      "transliteration": "Wie geFÄLLT dir die VerANstalTUNG BIShER?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Do you mind if I join you?",
+      "german": "Ist es okay, wenn ich mich zu dir setze?",
+      "transliteration": "IST es OKay, wenn ich mich zu DIR seTZE?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Nice to meet you, I’m really curious.",
+      "german": "Schön, dich kennenzulernen, ich bin wirklich neugierig.",
+      "transliteration": "SCHÖN, dich KENnenZULERnen, ich BIN wirkLICH NEUgierig.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "We should exchange business cards, maybe?",
+      "german": "Wir können gern unsere Visitenkarten tauschen.",
+      "transliteration": "Wir KÖNnen gern unSEre VISitenKARten tausCHEN.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Trade urgency for meaningful effort.",
+      "german": "Tausche Dringlichkeit gegen sinnvolle Mühe.",
+      "transliteration": "TauSChE DringlichKEIT gegen SINnvolle Mühe.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Learn to pause before defending.",
+      "german": "Lerne, vor der Verteidigung zu pausieren.",
+      "transliteration": "LerNE, vor der VerTEIDIgung zu PAUSieRen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Choose honesty, even when it hurts.",
+      "german": "Wähle Ehrlichkeit, auch wenn es weh tut.",
+      "transliteration": "WÄHle EHRlichkeit, auch wenn es weh tut.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Let your mistakes teach, not shame.",
+      "german": "Lass deine Fehler dich lehren, nicht schämen.",
+      "transliteration": "Lass deiNE FEhler dich lehREN, nicht SCHÄmen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Ask, what would I respect most?",
+      "german": "Frag dich, was ich am meisten respektieren würde.",
+      "transliteration": "Frag dich, was ich am meisTen reSPEkTIEren WÜrde.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Be brave enough to ask again.",
+      "german": "Sei mutig genug, noch einmal nachzufragen.",
+      "transliteration": "Sei muTIG geNUG, noch EINmal nachZUfraGen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "Keep promises you can actually keep.",
+      "german": "Halte Zusagen, die du wirklich einhalten kannst.",
+      "transliteration": "HalTe ZuSAgen, die du wirkLich EINHalTen kannst.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "My confidence grows with practice.",
+      "german": "Mein Selbstvertrauen wächst mit Übung.",
+      "transliteration": "Mein SELBSTverTRAUen wächst mit ÜBung.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I trust my questions, too.",
+      "german": "Ich vertraue auch meinen Fragen.",
+      "transliteration": "Ik VERtraue auch meiNen FRAgen.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I take feedback, not shame.",
+      "german": "Ich nehme Feedback, statt Scham.",
+      "transliteration": "Ik NEhme FEEDback, statt SHAM.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I can say what I mean.",
+      "german": "Ich kann sagen, was ich meine.",
+      "transliteration": "Ik kann SAgen, was Ik MEine.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I start talking before I overthink.",
+      "german": "Ich fange an zu sprechen, bevor ich zu viel denke.",
+      "transliteration": "Ik FANge an zu SPRECHen, BEvor ik zu VIL denke.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I choose brave words over silence.",
+      "german": "Ich wähle mutige Worte statt Stille.",
+      "transliteration": "Ik VÄHle MUtige WORte statt STILle.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I recover quickly from awkward moments.",
+      "german": "Ich komme schnell zurück nach peinlichen Momenten.",
+      "transliteration": "Ik KOMme SCHNELL zuRÜCK nach PEINlichen MOmen-ten.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T14:33:10.312177"
     }
   ],
-  "last_updated": "2026-12-29T15:18:28.827609"
+  "last_updated": "2026-12-30T14:33:10.312177"
 }
