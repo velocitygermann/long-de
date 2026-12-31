@@ -44745,7 +44745,399 @@
       "transliteration": "Ik KOMme SCHNELL zuRÜCK nach PEINlichen MOmen-ten.",
       "category": "Confidence",
       "generated_at": "2026-12-30T14:33:10.312177"
+    },
+    {
+      "english": "I measure progress weekly, not daily.",
+      "german": "Ich messe meinen Fortschritt wöchentlich, nicht täglich.",
+      "transliteration": "IKh mesSE meinen FORtschritt WÖchentlich, nicht TÄGlich.",
+      "category": "Growth",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I start small, then increase time.",
+      "german": "Ich fange klein an, dann steigere ich die Zeit.",
+      "transliteration": "IKh FANGE klein AN, dann STEIGere IKh die ZEIT.",
+      "category": "Growth",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I review my wins, even hidden ones.",
+      "german": "Ich schaue meine Erfolge an, auch die versteckten.",
+      "transliteration": "IKh SCHAUe meiNe ERfolGE an, AUch die VERstEckten.",
+      "category": "Growth",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I ask, what can I try today?",
+      "german": "Ich frage mich, was ich heute ausprobieren kann.",
+      "transliteration": "IKh FRAGE mich, WAS ich HEUte AUZproBIeren KANN.",
+      "category": "Growth",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I learn from mistakes without self-talk.",
+      "german": "Ich lerne aus Fehlern, ohne mich selbst fertigzumachen.",
+      "transliteration": "IKh LERne AUS FEHLern, OHne mich SELBST FERtigzumAchen.",
+      "category": "Growth",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I make the next step obvious.",
+      "german": "Ich mache den nächsten Schritt ganz klar.",
+      "transliteration": "IKh MAche den NÄCHsten SCHRITT GANZ KLAR.",
+      "category": "Growth",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I keep going when the first try fails.",
+      "german": "Ich mache weiter, auch wenn der erste Versuch scheitert.",
+      "transliteration": "IKh MAche WEIter, AUch wenn der ERste VERsuch SCHEItert.",
+      "category": "Growth",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "What a gorgeous sunset sky!",
+      "german": "Was für ein wunderschöner Sonnenuntergang!",
+      "transliteration": "VAS fuer ein wundERSchoener SONnenuntergang!",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Any fog in your area?",
+      "german": "Gibt es bei dir auch Nebel?",
+      "transliteration": "GIBT es bei DIR auch NEbel?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "The sun feels warm already.",
+      "german": "Die Sonne fühlt sich schon richtig warm an.",
+      "transliteration": "di SONne FEHLT sich schon RICHTig warm AN",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "It smells like rain coming soon.",
+      "german": "Man merkt richtig, dass gleich Regen kommt.",
+      "transliteration": "man MERKT richtig, dass GLEICH reGEN KOMMT",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Is it getting less windy now?",
+      "german": "Wird der Wind gerade schwächer?",
+      "transliteration": "wird der WIND GEraDe SCHWAECHer?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I forgot my sunglasses today.",
+      "german": "Ich habe meine Sonnenbrille vergessen.",
+      "transliteration": "ICH haBE meine SONnenBRILLE verGESSen",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Do you hear any thunder?",
+      "german": "Hörst du irgendwo Donner?",
+      "transliteration": "HOERST du irGEndwo DONner?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I make my morning list in notes.",
+      "german": "Ich mache meine Morgenliste in den Notizen.",
+      "transliteration": "ich MAH-che MEI-ne MOR-gen-LIS-te in dehn NO-tit-sen",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I take a slow bathroom reset.",
+      "german": "Ich mache im Bad einen kurzen Neustart, ganz entspannt.",
+      "transliteration": "ich MAH-che im bat enen KUR-tsen NOY-start, GANZ ent-SPANNT",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I quickly feed the plants by water.",
+      "german": "Ich gieße kurz die Pflanzen, dann bin ich durch.",
+      "transliteration": "ich GIE-se KURTS die PFLAN-tsen, dann bin ich DURCH",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I grab a snack for later.",
+      "german": "Ich nehme mir einen kleinen Snack für später mit.",
+      "transliteration": "ich NEH-me mir ei-nen KLEI-nen snack fÜR SPÄ-ter mit",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I check my keys, wallet, and card.",
+      "german": "Ich prüfe kurz Schlüssel, Geldbörse und Karte.",
+      "transliteration": "ich PRÜ-fe KURTS SCHLÜS-sel, GELD-bör-se un KAR-te",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I breathe, then answer messages at work.",
+      "german": "Ich atme kurz durch, dann beantworte ich die Nachrichten.",
+      "transliteration": "ich AH-tme KURTS durch, dann BE-ANT-wor-te ich deh NAH-rikh-ten",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I start with the hardest task first.",
+      "german": "Ich fange mit der schwierigsten Aufgabe zuerst an.",
+      "transliteration": "ich FAN-ge mit dehr SCHWIH-rihk-sten UF-gah-be ZU-erst an",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I’ll tell you what I really need.",
+      "german": "Ich sag dir, was ich wirklich brauche.",
+      "transliteration": "ikh sag dir, was ikh WIRKlich BRAu-che.",
+      "category": "Courage",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I can walk away without a fight.",
+      "german": "Ich kann einfach gehen, ohne zu kämpfen.",
+      "transliteration": "ikh KANn ein-fach GEH-en, OH-ne zu KÄmp-fen.",
+      "category": "Courage",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I’ll speak up, even if it’s awkward.",
+      "german": "Ich spreche mich ein, auch wenn es peinlich ist.",
+      "transliteration": "ikh SPRE-che mich EIN, AUCH wenn es PEIN-lich ist.",
+      "category": "Courage",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Today I choose the honest hard thing.",
+      "german": "Heute wähle ich das ehrliche, schwierige Ding.",
+      "transliteration": "HEUTE VÄH-le ikh das EH Rli-che, SHWIERi-ge ding.",
+      "category": "Courage",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I ask for help before I burn out.",
+      "german": "Ich bitte um Hilfe, bevor ich ausbrenne.",
+      "transliteration": "ikh BIT-te um HIL-fe, BE-for ikh AUS-bren-ne.",
+      "category": "Courage",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I won’t shrink, I’ll be clear.",
+      "german": "Ich werde nicht klein, ich bleibe klar.",
+      "transliteration": "ikh WER-de nicht KLEIN, ikh BLEI-be KLAR.",
+      "category": "Courage",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I can say no, and be polite.",
+      "german": "Ich kann nein sagen, und trotzdem freundlich bleiben.",
+      "transliteration": "ikh KANn NEIN sa-gen, und TROTZ-dem FREUND-lich BLEI-ben.",
+      "category": "Courage",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Send one thank you, today.",
+      "german": "Schick heute eine kurze Dankesnachricht.",
+      "transliteration": "Shick HEUTE eine kur-ze DAN-kes-nach-richt",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Be proud, even for small wins.",
+      "german": "Sei stolz, auch auf kleine Erfolge.",
+      "transliteration": "ZEI stolz, AUCH auf KLEI-ne ER-FOL-ge",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Let silence help your thoughts settle.",
+      "german": "Lass Stille zu, damit deine Gedanken landen.",
+      "transliteration": "LASS STIL-le zu, da-mit dei-ne GE-dan-ken LAN-den",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Choose one cozy corner to reset.",
+      "german": "Such dir eine gemütliche Ecke zum Runterkommen.",
+      "transliteration": "SUCH dir ei-ne ge-MÜT-li-che ECKE zum RUN-ter-KOM-men",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Warm up with something familiar.",
+      "german": "Gönn dir etwas Vertrautes, ganz ohne Eile.",
+      "transliteration": "GÖNN dir ET-was VERT-Rau-tes, ganz OH-ne EI-le",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Say out loud, I can handle this.",
+      "german": "Sag laut, ich schaffe das.",
+      "transliteration": "SAG LAUT, ich SHAF-fe das",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Call a friend, just to check in.",
+      "german": "Ruf eine Freundin oder einen Freund an, nur um zu hören.",
+      "transliteration": "RUF ei-ne FREUN-din o-der ei-nen FREUND an, nur um zu HÖ-ren",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "How do I pause my card?",
+      "german": "Wie kann ich meine Karte sperren?",
+      "transliteration": "vi KANN ich meine KAR-te SPER-ren?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I want a faster bank transfer.",
+      "german": "Ich möchte eine schnellere Überweisung.",
+      "transliteration": "ikh MÖCH-te ein SCHNELL-e-re Ü-ber-WEI-sung",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "What is the withdrawal limit here?",
+      "german": "Wie hoch ist das Bargeld-Limit?",
+      "transliteration": "vi HOCH ist das BAR-geld LI-mit?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "My card was used without my permission.",
+      "german": "Meine Karte wurde ohne meine Zustimmung benutzt.",
+      "transliteration": "MEI-ne KAR-te WUR-de oh-ne MEI-ne Zu-stim-mung BENUTZT",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Can I dispute this transaction?",
+      "german": "Kann ich diese Transaktion anfechten?",
+      "transliteration": "kann ikh DIE-se TRANS-ak-tion AN-fech-ten?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I need the Swift code for this.",
+      "german": "Ich brauche den Swift-Code für diese Zahlung.",
+      "transliteration": "ikh BRAUCH-e den swift-KO-de für DIE-se ZAH-lung",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Where can I find my account IBAN?",
+      "german": "Wo finde ich meine Konto-IBAN?",
+      "transliteration": "vo FIN-de ikh MEI-ne KON-to i-BAN?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Is there a wait for tables?",
+      "german": "Gibt es eine Wartezeit für einen Tisch?",
+      "transliteration": "GIBT es EI-ne WAR-te-zeit für EI-nen TISCH?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Do you have a table for two?",
+      "german": "Haben Sie einen Tisch für zwei Personen frei?",
+      "transliteration": "HA-ben Sie EI-nen TISCH für ZWEI Per-sonen FREI?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Could we start with appetizers?",
+      "german": "Dürfen wir mit Vorspeisen anfangen?",
+      "transliteration": "DÜR-fen wir mit VOR-sprei-zen an-FAN-gen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "How long until our food arrives?",
+      "german": "Wie lange dauert es, bis unser Essen kommt?",
+      "transliteration": "Wie LAN-ge dAUERT es, bis un-ser ES-sen KOMMT?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Do you serve breakfast all day?",
+      "german": "Gibt es Frühstück auch den ganzen Tag?",
+      "transliteration": "GIBT es FRÜH-stück AUCH den GAN-zen Tag?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Can I get my drink in a glass?",
+      "german": "Kann ich mein Getränk bitte im Glas bekommen?",
+      "transliteration": "Kann ich mein GE-tränk BITTE im GLAS be-KOM-men?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Is tap water free here?",
+      "german": "Ist Leitungswasser hier kostenlos?",
+      "transliteration": "IST LEI-tungs-WA-ser hier KOSten-los?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I need this ready by 3pm.",
+      "german": "Ich brauche das bis 15 Uhr fertig.",
+      "transliteration": "ikh BRAH-khe das bis FUNF-zehn uhr FER-tikh.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Who owns this task?",
+      "german": "Wer ist für diese Aufgabe zuständig?",
+      "transliteration": "VEHR ist FEHR diese AUF-gah-be zuSTÄN-dig?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Can you share the file link?",
+      "german": "Kannst du mir den Link zur Datei schicken?",
+      "transliteration": "KANnst doo meer den LINK tsuhr DAY-tai shik-ken?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Could we move it to Friday?",
+      "german": "Können wir das auf Freitag verschieben?",
+      "transliteration": "KEHn-en wir das auf FREI-tag ver-SCHIE-ben?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "I sent it to the right inbox.",
+      "german": "Ich habe es an das richtige Postfach geschickt.",
+      "transliteration": "ikh HAB-e es an das RICH-tig-eh POST-fakh shik-kht.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Please keep me in the loop.",
+      "german": "Bitte halte mich auf dem Laufenden.",
+      "transliteration": "BIT-te HAL-te miCH auf dem LOU-fen-den.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Can we set a weekly cadence?",
+      "german": "Wollen wir einen wöchentlichen Rhythmus festlegen?",
+      "transliteration": "VOl-len wir EIn-en VOekh-enTLI-khen RHIT-mus fest-LE-gen?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-31T14:44:25.481618"
     }
   ],
-  "last_updated": "2026-12-30T14:33:10.312177"
+  "last_updated": "2026-12-31T14:44:25.481618"
 }

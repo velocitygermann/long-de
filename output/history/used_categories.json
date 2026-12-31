@@ -1703,7 +1703,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T14:33:10.344101"
+  "last_updated": "2026-12-31T14:44:25.506322"
 }
