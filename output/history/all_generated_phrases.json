@@ -45137,7 +45137,399 @@
       "transliteration": "VOl-len wir EIn-en VOekh-enTLI-khen RHIT-mus fest-LE-gen?",
       "category": "Work & Office",
       "generated_at": "2026-12-31T14:44:25.481618"
+    },
+    {
+      "english": "Where can I get my luggage cart?",
+      "german": "Wo bekomme ich einen Gepäckwagen?",
+      "transliteration": "vo KOMME ich EINEN GEpäck-wagen",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Can I rebook my flight here?",
+      "german": "Kann ich meinen Flug hier umbuchen?",
+      "transliteration": "KANn ich MEInen FLUG hier UMbu-chen",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Which airline is this check-in for?",
+      "german": "Für welche Airline ist das Check-in?",
+      "transliteration": "FÜR wel-che AIRline IST das CHECK-in",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Where is the baggage scale?",
+      "german": "Wo ist die Gepäckwaage?",
+      "transliteration": "wo IST die GEpäck-waage",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Do you accept cash for baggage fees?",
+      "german": "Nehmen Sie Barzahlung für Gepäckgebühren?",
+      "transliteration": "neh-men ZIE BARzah-lung FÜR GEpäck-ge-büh-ren",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "My passport is damaged, help please.",
+      "german": "Mein Reisepass ist beschädigt, können Sie helfen?",
+      "transliteration": "MEIN REIse-pass IST beSCHÄDIGT, KÖNnen SIE HELfen",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "How do I reach the transfer desk?",
+      "german": "Wie komme ich zum Transfer-Schalter?",
+      "transliteration": "wie KOMme ich ZUM TRANS-fer-schalter",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "What’s the loudest time here?",
+      "german": "Wann ist es hier am lautesten?",
+      "transliteration": "VAHN ist es hier AM lautesten?",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Can I book a slot online?",
+      "german": "Kann ich hier online einen Termin buchen?",
+      "transliteration": "KANN ich hier onLINE einen TERmin BUU-chen?",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Do you have lockers for day use?",
+      "german": "Gibt es Schließfächer für den Tag?",
+      "transliteration": "GIBT es SCHLIEß-fä-cher für den TAG?",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Where can I get a towel?",
+      "german": "Wo bekomme ich hier ein Handtuch?",
+      "transliteration": "WO BEKOMme ich hier ein HANDtuch?",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Is the studio air-conditioned?",
+      "german": "Ist der Kursraum klimatisiert?",
+      "transliteration": "IST der KURS-raum kliMA-ti-siert?",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Do I need a gym membership today?",
+      "german": "Brauche ich heute eine Mitgliedschaft?",
+      "transliteration": "BrauchE ich HEUTE eine MITGLIEDschaft?",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "How do I adjust the bike resistance?",
+      "german": "Wie stelle ich den Widerstand am Bike ein?",
+      "transliteration": "WIE stelLE ich den WIderstand am BIKE ein?",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Make it, then make it kinder",
+      "german": "Mach es zuerst, dann mach es freundlicher.",
+      "transliteration": "Mach es ZUERST, dann mach es FREUNDlicher.",
+      "category": "Creativity",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Draw it fast, don’t overthink",
+      "german": "Zeichne es schnell, nicht zu viel nachdenken.",
+      "transliteration": "ZEICHNE es SCHNELL, nicht zu VIEL NACHdenken.",
+      "category": "Creativity",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Steal a rhythm from a song",
+      "german": "StehL dir den Rhythmus eines Songs, dann baue daraus etwas Neues.",
+      "transliteration": "STEUHL dir den RHYTHmus eines SONS, dann BAAUE daraus et-was NEUES.",
+      "category": "Creativity",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Explain it like I’m five",
+      "german": "Erklär es mir, als wär ich fünf Jahre alt.",
+      "transliteration": "Er-KLÄR es mir, als WÄR ich FÜNF JAHre alt.",
+      "category": "Creativity",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Turn a mess into a sketch",
+      "german": "Mach aus dem Chaos eine Skizze, ganz ohne Druck.",
+      "transliteration": "Mach aus dem CHAOS eine SKIZZE, ganz OHNE DRUCK.",
+      "category": "Creativity",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Change one rule, keep the goal",
+      "german": "Ändere eine Regel, behalte das Ziel.",
+      "transliteration": "Än-DERe ei-ne REgel, be-HALte das ZIEL.",
+      "category": "Creativity",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Ask, what if it’s reversible",
+      "german": "Frag dich, was passiert, wenn du es rückgängig machst.",
+      "transliteration": "Frag dich, WAS pasSIERT, wenn du es RÜCKgängig machst.",
+      "category": "Creativity",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I need a vaccination appointment",
+      "german": "Ich brauche einen Termin für eine Impfung.",
+      "transliteration": "ikh BRAUCH-e einen TERMIN für ayna IMP-fung.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Is this available without prescription?",
+      "german": "Gibt es das auch ohne Rezept?",
+      "transliteration": "gibt es das AUCH oh-ne RE-zePT?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I have my insurance card with me",
+      "german": "Ich habe meine Versicherungskarte dabei.",
+      "transliteration": "ikh HAH-be MEI-ne fer-SICH-er-ungs-KAR-te da-BEI.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Can you check the expiry date?",
+      "german": "Können Sie das Verfallsdatum prüfen?",
+      "transliteration": "KÖN-nen zii das fer-FALLS-da-tum PRÜ-fen?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Do I need a blood pressure check?",
+      "german": "Muss ich meinen Blutdruck messen lassen?",
+      "transliteration": "MUSS ikh MEI-nen BLUT-druck MES-sen LASS-en?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I want a second opinion, please",
+      "german": "Ich möchte gern eine zweite Meinung.",
+      "transliteration": "ikh MÖCH-te gern ai-ne ZWEI-te MEI-nung.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Can I speak to the pharmacy manager?",
+      "german": "Kann ich kurz mit der Apothekenleitung sprechen?",
+      "transliteration": "kann ikh kurz mit der ap-o-thek-en-lei-tung SPRE-chen?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "You check in, even if short.",
+      "german": "Du meldest dich, auch wenn es kurz ist.",
+      "transliteration": "Du MELDEST dich, AUCH wenn es KURZ ist.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "We protect each other’s peace.",
+      "german": "Wir schützen den Frieden des anderen.",
+      "transliteration": "WIR SCHÜTZEN den FRIeden des ANDEREN.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "You stay steady when I’m not.",
+      "german": "Du bleibst ruhig, wenn ich wanke.",
+      "transliteration": "Du BLEIBST RUHIG, wenn ICH WANKE.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Your laugh makes everything lighter.",
+      "german": "Dein Lachen macht alles leichter.",
+      "transliteration": "DEIN LAchen macht ALLES LEICHter.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "We tell jokes, then handle life.",
+      "german": "Wir scherzen erst, dann packen wir’s an.",
+      "transliteration": "WIR SCHERzen ERST, dann PACKEN wir’s AN.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "You remember my rhythms, not just dates.",
+      "german": "Du merkst dir meine Rhythmen, nicht nur Termine.",
+      "transliteration": "Du MERKst dir MEINE RHYTHmen, nicht NUR TERmine.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "You never rush my feelings.",
+      "german": "Du drängst mich nie, wenn ich fühle.",
+      "transliteration": "Du DRÄNGST mich NIE, wenn ich FÜHle.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I’m angry, but I want peace.",
+      "german": "Ich bin wütend, aber ich will Frieden.",
+      "transliteration": "ikh bin VUE-tent, aber ikh will FRI-den",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I feel lonely even with people.",
+      "german": "Ich fühle mich trotz Menschen einsam.",
+      "transliteration": "ikh FEU-hle mich TROTS men-shen EIN-zam",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I’m relieved it was just a glitch.",
+      "german": "Zum Glück war es nur ein Fehler.",
+      "transliteration": "tsum GLUK war es nur ein FEH-ler",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Your calm voice steadied me.",
+      "german": "Deine ruhige Stimme hat mich beruhigt.",
+      "transliteration": "Dai-ne ROO-hi-ge SHtim-me hat mich beruHIGT",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I’m scared of failing this time.",
+      "german": "Ich hab Angst, dieses Mal zu scheitern.",
+      "transliteration": "ikh hab ANGST, dieses MAL tsu SHai-tern",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I feel proud of my effort.",
+      "german": "Ich bin stolz auf meinen Einsatz.",
+      "transliteration": "ikh bin stolz auf MEIN-en EIN-sats",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I’m jealous of your confidence.",
+      "german": "Ich beneide dich um deine Sicherheit.",
+      "transliteration": "ikh BEN-ai-de dih um DEIN-e zi-SER-heit",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Your presence grounds me instantly.",
+      "german": "Deine Nähe holt mich sofort zurück.",
+      "transliteration": "dai-nuh nah-eh holt mikh zo-fort rikk",
+      "category": "Love",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I choose you, even on hard days.",
+      "german": "Ich wähle dich, auch an schweren Tagen.",
+      "transliteration": "ikh vää-le dih, aukh an SHWe-ren TA-gen",
+      "category": "Love",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Come closer, I feel your calm.",
+      "german": "Komm näher, ich spüre deine Ruhe.",
+      "transliteration": "komm NÄH-er, ikh SPÜ-re dei-ne ROO-eh",
+      "category": "Love",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I love how you make space for me.",
+      "german": "Ich liebe, wie du Platz für mich schaffst.",
+      "transliteration": "ikh LEE-be, wie do PLatS für mikh SHAF-fst",
+      "category": "Love",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Let’s keep choosing us, daily.",
+      "german": "Lass uns jeden Tag uns wählen.",
+      "transliteration": "lass uns JE-den TAG uns VÄH-len",
+      "category": "Love",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I’m softer because you’re here.",
+      "german": "Ich bin sanfter, seit du da bist.",
+      "transliteration": "ikh bin SANF-ter, seit du dah bist",
+      "category": "Love",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "You make ordinary moments feel special.",
+      "german": "Mit dir werden kleine Momente kostbar.",
+      "transliteration": "mit dir VER-den Klii-ne MO-men-te kosT-bar",
+      "category": "Love",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I’ll coordinate with everyone today",
+      "german": "Ich koordiniere das heute mit allen Beteiligten.",
+      "transliteration": "Ich koORDiniere das HEUte mit ALlen BETEiligten.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "What’s the earliest we can start?",
+      "german": "Was wäre der früheste Start möglich?",
+      "transliteration": "Was WÄRE der FRÜHeste START MÖGlich?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Let’s decide on a budget cap",
+      "german": "Wir sollten eine Budget-Obergrenze festlegen.",
+      "transliteration": "Wir SOllten eiNE BudGET-Obergrenze FESTlegen.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Can you suggest two date options?",
+      "german": "Kannst du mir zwei Terminoptionen vorschlagen?",
+      "transliteration": "Kannst du MIR zwei TERminoptionen VORschlagen?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "I want to plan it around weather",
+      "german": "Ich plane es so, dass wir wetterfest sind.",
+      "transliteration": "Ich PLAne es so, dass WIR WETterfest sind.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Let’s keep it flexible, not rushed",
+      "german": "Lass uns flexibel bleiben, ohne Zeitdruck.",
+      "transliteration": "Lass uns FLEKsi-bel blei-ben, OHne ZEITdruck.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T15:08:56.008955"
+    },
+    {
+      "english": "Should we meet before the crowd?",
+      "german": "Wollen wir lieber vor dem großen Ansturm starten?",
+      "transliteration": "WolLen wir lie-ber VOR dem GROßen ANsturm STARten?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-01T15:08:56.008955"
     }
   ],
-  "last_updated": "2026-12-31T14:44:25.481618"
+  "last_updated": "2027-01-01T15:08:56.008955"
 }

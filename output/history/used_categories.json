@@ -1735,7 +1735,39 @@
     {
       "category": "Work & Office",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Creativity",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Friendship",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Love",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T14:44:25.506322"
+  "last_updated": "2027-01-01T15:08:56.032742"
 }
